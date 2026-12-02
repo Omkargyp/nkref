@@ -3,675 +3,608 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NKR Equipment Catalogue</title>
+<title>New Kanpur Refrigeration — Display Counters &amp; Commercial Kitchen Equipment Manufacturer</title>
+<meta name="description" content="Manufacturer of sweet display counters, bakery counters, gas ranges, ovens and commercial kitchen equipment. Factory-direct from Deoria, UP. Made to size, delivered and installed across UP and Bihar.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#FAFAF8; --card:#ECE9E4; --line:#E2DED8; --line-2:#CFCAC2;
-  --ink:#141414; --ink-2:#55524D; --ink-3:#8C8881;
-  --accent:#F2501F; --dark:#161616;
-  --sans:"Inter",system-ui,sans-serif; --display:"Inter Tight","Inter",sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
-  --wrap:1360px; --gut:32px;
+  --bg:#FFFFFF; --soft:#F6F6F4; --photo:#E2E2E2; --line:#E5E5E2; --line-2:#D4D4D0;
+  --ink:#121212; --ink-2:#4F4F4C; --ink-3:#86857F;
+  --accent:#E8501F; --wa:#15803D; --wa-h:#116B33;
+  --sans:"Inter",system-ui,sans-serif; --head:"Inter Tight","Inter",sans-serif;
+  --wrap:1280px; --gut:40px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);font:400 15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.6 var(--sans);-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
-.mono{font-family:var(--mono);font-size:11px;letter-spacing:.04em;text-transform:uppercase}
+.wrap{max-width:calc(var(--wrap) + var(--gut)*2);margin:0 auto;padding:0 var(--gut)}
+.label{font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
 .muted{color:var(--ink-3)}
-.dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent);margin-right:8px;vertical-align:middle}
+.wa-ico{width:18px;height:18px;flex:none}
 
-/* utility bar */
-.util{background:var(--dark);color:#BDB8B0}
-.util .wrap{display:flex;justify-content:space-between;align-items:center;height:36px;gap:24px}
-.util span+span::before{content:"/";margin:0 12px;color:#4a4744}
-.util a:hover{color:#fff}
-.util .r{display:flex;gap:22px}
-
-/* header */
-header{border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:20}
-.hdr{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:40px;height:76px}
-.logo{display:flex;align-items:center;gap:12px;font:500 19px/1 var(--display);letter-spacing:-.01em}
-.logo i{width:34px;height:34px;border-radius:8px;background:var(--ink);position:relative;flex:none}
-.logo i::after{content:"";position:absolute;left:8px;right:8px;bottom:8px;height:9px;background:var(--accent);border-radius:2px}
-.logo b{font-weight:500}.logo em{font-style:normal;color:var(--ink-3)}
-.search{display:flex;align-items:center;height:46px;border:1px solid var(--line-2);border-radius:999px;padding:0 6px 0 20px;background:#fff;max-width:620px;width:100%;justify-self:center}
-.search input{flex:1;border:0;outline:0;font:inherit;background:none;min-width:0}
-.search input::placeholder{color:var(--ink-3)}
-.search .k{font-family:var(--mono);font-size:11px;color:var(--ink-3);border:1px solid var(--line);border-radius:6px;padding:3px 7px;margin-right:8px}
-.search button{height:34px;padding:0 16px;border-radius:999px;background:var(--ink);color:#fff;font-size:13px}
-.hdr-r{display:flex;align-items:center;gap:10px}
-.btn{display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 20px;border-radius:999px;font:500 14px/1 var(--sans);border:1px solid var(--line-2);white-space:nowrap;transition:background .15s,border-color .15s}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:46px;padding:0 22px;border-radius:6px;font:500 14.5px/1 var(--sans);border:1px solid var(--line-2);background:#fff;white-space:nowrap;transition:background .15s,border-color .15s,color .15s}
 .btn:hover{border-color:var(--ink)}
-.btn.solid{background:var(--ink);border-color:var(--ink);color:#fff}
-.btn.solid:hover{background:#000}
-.btn.accent{background:var(--accent);border-color:var(--accent);color:#fff}
-.count{font-family:var(--mono);font-size:11px;min-width:22px;height:22px;border-radius:11px;display:inline-grid;place-items:center;background:var(--accent);color:#fff;padding:0 6px}
-.count[data-n="0"]{background:var(--card);color:var(--ink-3)}
-.depts{border-top:1px solid var(--line)}
-.depts .wrap{display:flex;gap:28px;height:46px;align-items:center;overflow-x:auto;scrollbar-width:none}
-.depts a{font-size:13.5px;color:var(--ink-2);white-space:nowrap;padding:13px 0;border-bottom:1.5px solid transparent}
-.depts a:hover,.depts a.on{color:var(--ink);border-color:var(--ink)}
-.depts a sup{font-family:var(--mono);font-size:10px;color:var(--ink-3);margin-left:3px}
-.depts .sp{flex:1}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn.dark:hover{background:#000}
+.btn.wa{background:var(--wa);border-color:var(--wa);color:#fff}
+.btn.wa:hover{background:var(--wa-h);border-color:var(--wa-h)}
+.btn.sm{height:38px;padding:0 14px;font-size:13.5px}
+.btn.block{width:100%}
 
-/* hero — catalogue cover */
-.cover{padding:56px 0 0}
-.cover-grid{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:end}
-.vol{display:flex;justify-content:space-between;border-top:1px solid var(--ink);padding-top:12px;margin-bottom:44px}
-h1{font:500 clamp(38px,4.2vw,62px)/1 var(--display);letter-spacing:-.035em}
-h1 span{color:var(--ink-3)}
-.lede{max-width:440px;color:var(--ink-2);font-size:16px;margin:28px 0 32px}
-.cta-row{display:flex;gap:10px;flex-wrap:wrap}
-.facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:48px}
-.facts div{padding:16px 0 0}
-.facts b{display:block;font:500 28px/1 var(--display);letter-spacing:-.02em}
-.facts small{font-size:12px;color:var(--ink-3);line-height:1.35;display:block;margin-top:6px}
-.mosaic{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:10px;height:620px}
-.tile{background:var(--card);border-radius:4px;overflow:hidden;position:relative}
-.tile img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
-.tile:hover img{transform:scale(1.03)}
-.tile:first-child{grid-row:span 2}
-.tile .tag{position:absolute;left:14px;top:12px;font-family:var(--mono);font-size:10.5px;letter-spacing:.04em;color:var(--ink-2)}
-.tile .cap{position:absolute;left:14px;bottom:12px;right:14px;display:flex;justify-content:space-between;font-size:13px}
-.tile .cap em{font-style:normal;color:var(--ink-3)}
+/* top bar + header */
+.top{border-bottom:1px solid var(--line);font-size:12.5px;color:var(--ink-2)}
+.top .wrap{display:flex;justify-content:space-between;height:38px;align-items:center}
+.top .l,.top .r{display:flex;gap:28px}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.hdr{display:flex;align-items:center;height:76px;gap:48px}
+.logo{display:flex;align-items:center;gap:12px;font:600 18px/1.1 var(--head);letter-spacing:-.01em}
+.logo i{width:36px;height:36px;border-radius:7px;background:var(--ink);position:relative;flex:none}
+.logo i span{position:absolute;left:8px;right:8px;bottom:8px;height:9px;background:var(--accent);border-radius:2px}
+.logo small{display:block;font:400 11.5px/1.3 var(--sans);color:var(--ink-3);letter-spacing:0;margin-top:2px}
+nav.main{display:flex;gap:30px;font-size:14.5px;color:var(--ink-2)}
+nav.main a:hover{color:var(--ink)}
+.hdr .sp{flex:1}
+.hdr .call{font-size:14px;color:var(--ink-2);text-align:right;line-height:1.3}
+.hdr .call b{display:block;color:var(--ink);font-weight:600;font-size:15px}
 
-/* shop by business */
-.biz{margin-top:56px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.biz .wrap{display:grid;grid-template-columns:180px repeat(6,1fr);align-items:stretch}
-.biz .lab{padding:22px 0;display:flex;align-items:center}
-.biz a{padding:22px 20px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:4px;transition:background .15s}
-.biz a:hover{background:#fff}
-.biz a b{font:500 15px/1.2 var(--display)}
-.biz a small{font-size:12px;color:var(--ink-3)}
+/* hero */
+.hero{padding:64px 0 72px;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:0 32px;align-items:center}
+.hero-txt{grid-column:1 / span 5}
+.hero h1{font:600 52px/1.05 var(--head);letter-spacing:-.03em;margin:18px 0 22px}
+.hero p.lede{font-size:17px;color:var(--ink-2);max-width:470px}
+.hero .ctas{display:flex;gap:12px;margin-top:32px}
+.hero ul{list-style:none;margin-top:36px;display:grid;gap:10px;font-size:14px;color:var(--ink-2)}
+.hero li{display:flex;gap:12px;align-items:center}
+.hero li::before{content:"";width:14px;height:1px;background:var(--ink)}
+.hero-img{grid-column:7 / span 6;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hero-img a{background:var(--photo);border-radius:6px;overflow:hidden;position:relative;aspect-ratio:1/1}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+.hero-img span{position:absolute;left:14px;bottom:12px;font-size:12.5px;color:var(--ink-2)}
 
-/* section head */
+/* facts */
+.facts{border-bottom:1px solid var(--line)}
+.facts .wrap{display:grid;grid-template-columns:repeat(5,1fr)}
+.facts div{padding:26px 0 26px 24px;border-left:1px solid var(--line)}
+.facts div:first-child{border-left:0;padding-left:0}
+.facts b{display:block;font:600 24px/1.1 var(--head);letter-spacing:-.02em}
+.facts span{font-size:13px;color:var(--ink-3)}
+
+/* sections */
 section{padding:96px 0 0}
-.sh{display:grid;grid-template-columns:5fr 7fr;gap:48px;margin-bottom:40px;align-items:end}
-h2{font:500 clamp(30px,3.2vw,44px)/1.04 var(--display);letter-spacing:-.03em}
-.sh p{color:var(--ink-2);max-width:520px}
+.sh{display:grid;grid-template-columns:repeat(12,1fr);gap:0 32px;align-items:end;margin-bottom:40px}
+.sh .t{grid-column:1 / span 6}
+.sh .t h2{font:600 38px/1.1 var(--head);letter-spacing:-.025em;margin-top:12px}
+.sh p{grid-column:8 / span 5;color:var(--ink-2)}
 
-/* catalogue browser */
-.browser{display:grid;grid-template-columns:240px 1fr;gap:40px;border-top:1px solid var(--ink);padding-top:20px}
-.filters{position:sticky;top:140px;align-self:start}
-.fg{border-bottom:1px solid var(--line);padding:16px 0}
-.fg:first-child{padding-top:0}
-.fg h4{font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);margin-bottom:10px}
-.fg label{display:flex;justify-content:space-between;align-items:center;font-size:13.5px;padding:5px 0;cursor:pointer;color:var(--ink-2)}
-.fg label:hover{color:var(--ink)}
-.fg label span{display:flex;align-items:center;gap:10px}
-.fg input[type=checkbox],.fg input[type=radio]{appearance:none;width:14px;height:14px;border:1px solid var(--line-2);border-radius:3px;background:#fff;display:grid;place-items:center;margin:0}
-.fg input[type=radio]{border-radius:50%}
-.fg input:checked{background:var(--ink);border-color:var(--ink);box-shadow:inset 0 0 0 3px #fff}
-.fg label em{font-style:normal;font-family:var(--mono);font-size:11px;color:var(--ink-3)}
-.pills{display:flex;flex-wrap:wrap;gap:6px}
-.pill{font-size:12.5px;height:30px;padding:0 12px;border:1px solid var(--line-2);border-radius:999px;display:inline-flex;align-items:center;color:var(--ink-2);background:#fff}
-.pill.on,.pill:hover{border-color:var(--ink);color:var(--ink)}
-.pill.on{background:var(--ink);color:#fff}
-
-.toolbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;gap:16px;flex-wrap:wrap}
-.toolbar .l{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.chip-x{font-size:12.5px;height:30px;padding:0 10px 0 12px;border-radius:999px;background:#fff;border:1px solid var(--line);display:inline-flex;gap:8px;align-items:center}
-.chip-x i{font-style:normal;color:var(--ink-3)}
-.toolbar select{font:inherit;font-size:13px;height:34px;border:1px solid var(--line-2);border-radius:999px;padding:0 14px;background:#fff}
-
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 20px}
-.card{display:flex;flex-direction:column}
-.card .ph{aspect-ratio:1/1;background:var(--card);border-radius:4px;overflow:hidden;position:relative}
-.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
-.card:hover .ph img{transform:scale(1.035)}
-.card .sku{position:absolute;left:12px;top:10px;font-family:var(--mono);font-size:10.5px;color:var(--ink-2)}
-.card .stock{position:absolute;right:12px;top:10px;font-size:11px;color:var(--ink-2);display:flex;align-items:center;gap:6px}
-.card .stock::before{content:"";width:6px;height:6px;border-radius:50%;background:#2F9E5B}
-.card .stock.mto::before{background:#C9A227}
-.card .cmp{position:absolute;right:12px;bottom:10px;font-size:11.5px;color:var(--ink-2);display:flex;gap:6px;align-items:center;opacity:0;transition:opacity .2s}
-.card:hover .cmp{opacity:1}
-.card .body{padding:14px 2px 0;display:flex;flex-direction:column;gap:6px;flex:1}
-.card .cat{font-family:var(--mono);font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-3)}
-.card h3{font:500 17px/1.25 var(--display);letter-spacing:-.01em}
-.card .spec{font-size:13px;color:var(--ink-2)}
-.var{display:flex;gap:5px;margin-top:6px;flex-wrap:wrap}
-.var button{font-family:var(--mono);font-size:11px;height:26px;min-width:38px;padding:0 8px;border:1px solid var(--line-2);border-radius:5px;background:#fff;color:var(--ink-2)}
-.var button.on{border-color:var(--ink);color:var(--ink);box-shadow:inset 0 0 0 .5px var(--ink)}
-.var .more{border-style:dashed;color:var(--ink-3)}
-.card .foot{display:flex;justify-content:space-between;align-items:flex-end;margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
-.price b{font:500 17px/1 var(--display)}
-.price small{display:block;font-size:11.5px;color:var(--ink-3);margin-top:5px}
-.add{height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--ink);font-size:13px;font-weight:500;display:inline-flex;align-items:center;gap:6px;transition:all .15s}
-.add:hover{background:var(--ink);color:#fff}
-.add.done{background:var(--ink);color:#fff}
-.card .meta{display:flex;gap:14px;font-size:11.5px;color:var(--ink-3);margin-top:8px}
+/* catalogue */
+.tabs{display:flex;gap:28px;border-bottom:1px solid var(--line);margin-bottom:32px}
+.tabs button{padding:0 0 14px;font-size:14.5px;color:var(--ink-3);border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap}
+.tabs button span{font-size:12px;margin-left:6px;color:var(--ink-3)}
+.tabs button:hover{color:var(--ink)}
+.tabs button.on{color:var(--ink);border-color:var(--ink);font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:40px 24px}
+.card{display:flex;flex-direction:column;cursor:pointer}
+.card .ph{background:var(--photo);aspect-ratio:1/1;border-radius:6px;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.card .code{font-size:12px;color:var(--ink-3);margin-top:16px}
+.card h3{font:600 17px/1.3 var(--head);letter-spacing:-.01em;margin-top:4px}
+.card .sizes{font-size:13.5px;color:var(--ink-2);margin-top:6px}
+.card .price{font-size:14px;margin-top:10px}
+.card .price b{font-weight:600}
+.card .price small{color:var(--ink-3);font-size:12.5px}
+.card .acts{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:16px}
+.card .acts .btn{height:40px;font-size:13.5px}
+.card .acts .btn.wa{width:40px;padding:0}
+.card:hover h3{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 .card[hidden]{display:none}
-.loadmore{display:flex;justify-content:space-between;align-items:center;margin-top:40px;padding-top:18px;border-top:1px solid var(--line)}
+.more{display:flex;justify-content:space-between;align-items:center;margin-top:48px;padding-top:24px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-2)}
 
-/* configurator */
-.config{display:grid;grid-template-columns:7fr 5fr;gap:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff}
-.config .pv{background:var(--card);position:relative;min-height:640px}
-.config .pv img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
-.config .pv .thumbs{position:absolute;left:16px;bottom:16px;display:flex;gap:8px}
-.config .pv .thumbs span{width:56px;height:56px;border-radius:4px;background:#fff center/cover;border:1px solid rgba(0,0,0,.08)}
-.config .pv .thumbs span.on{outline:1.5px solid var(--ink);outline-offset:2px}
-.config .pv .sku{position:absolute;left:18px;top:16px}
-.config .pane{padding:36px 36px 32px;display:flex;flex-direction:column;gap:22px}
-.config h3{font:500 30px/1.05 var(--display);letter-spacing:-.025em}
-.opt h5{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);margin-bottom:10px}
-.opt h5 b{font-weight:500;color:var(--ink)}
-.seg{display:flex;flex-wrap:wrap;gap:6px}
-.seg button{height:38px;padding:0 14px;border:1px solid var(--line-2);border-radius:6px;font-size:13px;color:var(--ink-2);display:flex;align-items:center;gap:8px}
-.seg button.on{border-color:var(--ink);color:var(--ink);box-shadow:inset 0 0 0 .5px var(--ink)}
-.sw{width:14px;height:14px;border-radius:50%;border:1px solid rgba(0,0,0,.15)}
-table{width:100%;border-collapse:collapse;font-size:13px}
-td{padding:9px 0;border-top:1px solid var(--line);vertical-align:top}
-td:first-child{color:var(--ink-3);width:44%}
-.total{display:flex;justify-content:space-between;align-items:flex-end;padding-top:18px;border-top:1px solid var(--ink)}
-.total b{font:500 32px/1 var(--display);letter-spacing:-.02em}
-.total small{display:block;color:var(--ink-3);font-size:12px;margin-top:6px}
+/* industries */
+.ind{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.ind a{display:flex;flex-direction:column}
+.ind .ph{aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:var(--photo)}
+.ind img{width:100%;height:100%;object-fit:cover}
+.ind h3{font:600 17px/1.3 var(--head);margin-top:16px}
+.ind p{font-size:13.5px;color:var(--ink-2);margin-top:4px}
+.ind .go{font-size:13.5px;margin-top:10px;font-weight:500}
+.ind a:hover .go{text-decoration:underline;text-underline-offset:3px}
 
-/* index */
-.index{columns:3;column-gap:48px;border-top:1px solid var(--ink);padding-top:8px}
-.index a{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px solid var(--line);break-inside:avoid;font-size:14.5px}
-.index a:hover{color:var(--accent)}
-.index a .n{font-family:var(--mono);font-size:11px;color:var(--ink-3);width:22px}
-.index a .lead{flex:1;border-bottom:1px dotted var(--line-2);transform:translateY(-4px)}
-.index a .c{font-family:var(--mono);font-size:11px;color:var(--ink-3)}
+/* categories */
+.cats{display:grid;grid-template-columns:repeat(4,1fr);column-gap:32px;border-top:1px solid var(--ink)}
+.cats a{display:flex;justify-content:space-between;align-items:center;height:52px;border-bottom:1px solid var(--line);font-size:14.5px}
+.cats a span{font-size:13px;color:var(--ink-3)}
+.cats a:hover{color:var(--accent)}
 
-/* volume / trade */
-.trade{display:grid;grid-template-columns:5fr 7fr;gap:48px}
-.tiers{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff}
-.tiers div{padding:24px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
-.tiers div:first-child{border-left:0}
-.tiers b{font:500 36px/1 var(--display);letter-spacing:-.03em}
-.tiers .hl{background:var(--dark);color:#fff}
-.tiers .hl small,.tiers .hl .mono{color:#9d978e}
-.tiers small{font-size:13px;color:var(--ink-2)}
-.perks{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;margin-top:28px}
-.perks p{padding:12px 0;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink-2);display:flex;gap:10px}
-.perks p::before{content:"→";color:var(--accent)}
+/* how ordering works */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;border-top:1px solid var(--ink)}
+.steps div{padding-top:24px}
+.steps .n{font:600 14px/1 var(--head);color:var(--accent)}
+.steps h4{font:600 18px/1.3 var(--head);margin:14px 0 8px}
+.steps p{font-size:14px;color:var(--ink-2)}
 
-/* process dark */
-.proc{background:var(--dark);color:#EDEAE4;margin-top:96px;padding:88px 0}
-.proc h2{color:#fff}
-.proc .sh p{color:#9d978e}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.steps div{border-top:1px solid #3a3835;padding-top:18px}
-.steps .num{font:400 40px/1 var(--display);color:var(--accent)}
-.steps h4{font:500 17px/1.3 var(--display);margin:16px 0 6px;color:#fff}
-.steps p{font-size:13.5px;color:#9d978e}
-
-/* reviews + rfq */
-.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.rev{border-top:1px solid var(--ink);padding-top:18px;display:flex;flex-direction:column;gap:14px}
-.rev q{font:400 18px/1.4 var(--display);letter-spacing:-.01em;quotes:none}
-.rev small{color:var(--ink-3);font-size:12.5px}
-.rfq{margin-top:96px;border-top:1px solid var(--line);padding:72px 0 40px}
-.rfq-g{display:grid;grid-template-columns:5fr 7fr;gap:48px}
-.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.form .f{display:flex;flex-direction:column;gap:6px}
-.form .f.full{grid-column:span 2}
-.form label{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
-.form input,.form select,.form textarea{font:inherit;font-size:14px;border:1px solid var(--line-2);background:#fff;border-radius:6px;padding:12px 14px;outline:0}
-.form input:focus,.form textarea:focus,.form select:focus{border-color:var(--ink)}
-footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:12.5px;color:var(--ink-3)}
-footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
-
-/* landing additions */
-.eyebrow{display:flex;align-items:center;color:var(--ink-3);margin-bottom:18px}
-.eyebrow .dot{margin-right:10px}
-.sh>div h2{max-width:560px}
-.tile.dark .tag,.tile.dark .cap,.tile.dark .cap em{color:#fff}
-.tile.dark::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),transparent 30%,transparent 65%,rgba(0,0,0,.45));pointer-events:none}
-.tile.dark .tag,.tile.dark .cap{z-index:1}
-.trust{margin-top:56px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.trust .wrap{display:flex;gap:36px;align-items:center;height:64px;overflow-x:auto;scrollbar-width:none;font:500 14px/1 var(--display);color:var(--ink-2);white-space:nowrap}
-.trust .wrap>span:first-child{margin-right:auto;font-weight:400}
-.ind{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.ic{display:flex;flex-direction:column;gap:8px}
-.ic .ph{aspect-ratio:4/5;border-radius:4px;overflow:hidden;background:var(--card);margin-bottom:8px}
-.ic .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
-.ic:hover .ph img{transform:scale(1.04)}
-.ic .row{display:flex;justify-content:space-between}
-.ic h3{font:500 20px/1.2 var(--display);letter-spacing:-.015em}
-.ic p{font-size:13.5px;color:var(--ink-2)}
-.ic b{font:500 14px/1 var(--display);margin-top:6px;display:flex;justify-content:space-between;padding-top:12px;border-top:1px solid var(--line)}
-.ic b i{font-style:normal;transition:transform .2s}
-.ic:hover b i{transform:translateX(4px);color:var(--accent)}
-.tabs{display:flex;align-items:center;gap:6px;border-top:1px solid var(--ink);padding:16px 0 28px;overflow-x:auto;scrollbar-width:none}
-.tabs button{height:38px;padding:0 16px;border-radius:999px;border:1px solid var(--line-2);font-size:13.5px;color:var(--ink-2);white-space:nowrap;background:#fff}
-.tabs button sup{font-family:var(--mono);font-size:10px;margin-left:4px;color:var(--ink-3)}
-.tabs button:hover{border-color:var(--ink);color:var(--ink)}
-.tabs button.on{background:var(--ink);border-color:var(--ink);color:#fff}
-.tabs button.on sup{color:#9d978e}
-.tabs .sp{flex:1}
-.grid.four{grid-template-columns:repeat(4,1fr)}
-.work{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:300px 300px;gap:10px}
-.work figure{position:relative;border-radius:4px;overflow:hidden;background:var(--card)}
-.work figure:first-child{grid-row:span 2}
-.work figure:nth-child(4){grid-column:span 2}
+/* work */
+.work{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.work figure{display:flex;flex-direction:column}
+.work .ph{aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:var(--photo)}
 .work img{width:100%;height:100%;object-fit:cover}
-.work figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;display:flex;justify-content:space-between;align-items:flex-end;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.55));font-size:13.5px}
-.work figcaption .mono{color:rgba(255,255,255,.75)}
-.rating{display:flex;align-items:baseline;gap:14px}
-.rating b{font:500 64px/1 var(--display);letter-spacing:-.04em}
+.work figcaption{margin-top:14px;font-size:14px}
+.work figcaption span{display:block;color:var(--ink-3);font-size:13px}
 
-/* rfq tray */
-.tray{position:fixed;right:24px;bottom:24px;z-index:30;background:var(--ink);color:#fff;border-radius:14px;padding:14px 14px 14px 18px;display:flex;align-items:center;gap:18px;box-shadow:0 20px 40px -12px rgba(0,0,0,.35);transform:translateY(140%);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
-.tray.show{transform:none}
-.tray .th{display:flex}
-.tray .th span{width:36px;height:36px;border-radius:6px;background:var(--card) center/cover;border:2px solid var(--ink);margin-left:-10px}
-.tray .th span:first-child{margin-left:0}
-.tray small{display:block;color:#9d978e;font-size:11.5px}
-.tray .btn{height:38px;font-size:13px}
+/* bulk + reviews */
+.bulk{background:var(--soft);margin-top:96px;padding:72px 0}
+.bulk .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:0 32px;align-items:start}
+.bulk .t{grid-column:1 / span 5}
+.bulk h2{font:600 34px/1.15 var(--head);letter-spacing:-.02em;margin:12px 0 16px}
+.bulk .t p{color:var(--ink-2);margin-bottom:28px}
+.bulk ul{grid-column:7 / span 6;list-style:none;border-top:1px solid var(--line-2)}
+.bulk li{display:grid;grid-template-columns:220px 1fr;gap:24px;padding:18px 0;border-bottom:1px solid var(--line-2);font-size:14.5px}
+.bulk li b{font-weight:600}
+.bulk li span{color:var(--ink-2)}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;border-top:1px solid var(--ink)}
+.rev{padding-top:24px}
+.rev .stars{color:var(--accent);letter-spacing:2px;font-size:13px}
+.rev p{font-size:16px;line-height:1.55;margin:12px 0 16px}
+.rev small{font-size:13px;color:var(--ink-3)}
 
-@media (max-width:1100px){
-  .cover-grid,.sh,.trade,.rfq-g,.config{grid-template-columns:1fr}
-  .mosaic{height:480px}
-  .browser{grid-template-columns:1fr}
-  .filters{position:static;display:none}
-  .grid,.grid.four{grid-template-columns:repeat(2,1fr)}
-  .ind{grid-template-columns:repeat(2,1fr)}
-  .work{grid-template-columns:1fr 1fr;grid-template-rows:auto}
-  .work figure{aspect-ratio:4/3}.work figure:first-child{grid-row:auto;grid-column:span 2}.work figure:nth-child(4){grid-column:span 2}
-  .biz .wrap{grid-template-columns:repeat(3,1fr)}
-  .biz .lab{grid-column:span 3;padding-bottom:0}
-  .biz a:nth-child(2),.biz a:nth-child(5){border-left:0}
-  .index{columns:2}
-  .steps,.revs{grid-template-columns:1fr 1fr}
-  .hdr{grid-template-columns:auto 1fr;gap:16px}
-  .hdr .search{display:none}
+/* contact */
+.contact{margin-top:96px;border-top:1px solid var(--line);padding:80px 0}
+.contact .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:0 32px}
+.contact .t{grid-column:1 / span 5}
+.contact h2{font:600 38px/1.1 var(--head);letter-spacing:-.025em;margin:12px 0 18px}
+.contact dl{margin-top:32px;display:grid;grid-template-columns:120px 1fr;row-gap:14px;font-size:14.5px}
+.contact dt{color:var(--ink-3)}
+.form{grid-column:7 / span 6;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f.full{grid-column:span 2}
+.f label{font-size:13px;color:var(--ink-2);font-weight:500}
+.f input,.f select,.f textarea{font:inherit;font-size:14.5px;border:1px solid var(--line-2);border-radius:6px;padding:0 14px;height:46px;background:#fff;color:var(--ink);outline:0}
+.f textarea{height:104px;padding:12px 14px;resize:vertical}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--ink)}
+.form .note{grid-column:span 2;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:13px;color:var(--ink-3)}
+footer{border-top:1px solid var(--line);padding:28px 0;font-size:13px;color:var(--ink-3)}
+footer .wrap{display:flex;justify-content:space-between}
+
+/* product sheet */
+.scrim{position:fixed;inset:0;background:rgba(18,18,18,.42);opacity:0;pointer-events:none;transition:opacity .2s;z-index:40}
+.sheet{position:fixed;top:0;right:0;bottom:0;width:min(1040px,100%);background:#fff;z-index:41;transform:translateX(100%);transition:transform .28s cubic-bezier(.2,.8,.2,1);display:grid;grid-template-columns:1fr 480px;overflow:hidden}
+body.open .scrim{opacity:1;pointer-events:auto}
+body.open .sheet{transform:none}
+body.open{overflow:hidden}
+.sheet .gal{background:var(--photo);position:relative;display:flex;flex-direction:column}
+.sheet .gal img{width:100%;flex:1;min-height:0;object-fit:contain}
+.sheet .gal .crumb{position:absolute;left:24px;top:22px;font-size:12.5px;color:var(--ink-2)}
+.sheet .pane{overflow:auto;padding:28px 36px 0;display:flex;flex-direction:column}
+.sheet .x{position:absolute;right:20px;top:18px;width:40px;height:40px;border-radius:6px;display:grid;place-items:center;border:1px solid var(--line);background:#fff;z-index:2}
+.sheet .x:hover{border-color:var(--ink)}
+.sheet .code{font-size:12.5px;color:var(--ink-3);margin-top:6px}
+.sheet h2{font:600 28px/1.15 var(--head);letter-spacing:-.02em;margin-top:6px;padding-right:48px}
+.sheet .desc{font-size:14.5px;color:var(--ink-2);margin-top:12px}
+.sheet .pr{display:flex;align-items:baseline;gap:8px;margin-top:18px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.sheet .pr b{font:600 24px/1 var(--head)}
+.sheet .pr small{font-size:12.5px;color:var(--ink-3)}
+.opt{padding:18px 0 0}
+.opt h5{font-size:13px;font-weight:500;color:var(--ink-2);margin-bottom:10px}
+.opt h5 b{font-weight:600;color:var(--ink)}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{height:38px;padding:0 14px;border:1px solid var(--line-2);border-radius:6px;font-size:13.5px;color:var(--ink-2)}
+.seg button:hover{border-color:var(--ink-2)}
+.seg button.on{border-color:var(--ink);color:var(--ink);background:var(--soft);font-weight:500}
+.spec{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:22px}
+.spec td{padding:9px 0;border-top:1px solid var(--line);vertical-align:top}
+.spec td:first-child{color:var(--ink-3);width:42%}
+.msg{margin-top:22px;background:var(--soft);border-radius:6px;padding:14px 16px;font-size:13px;color:var(--ink-2);white-space:pre-line;line-height:1.55}
+.msg b{display:block;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);margin-bottom:6px}
+.next{margin-top:22px;font-size:13px;color:var(--ink-2);display:grid;gap:8px}
+.next div{display:grid;grid-template-columns:22px 1fr}
+.next span{color:var(--accent);font-weight:600}
+.sheet .foot{position:sticky;bottom:0;background:#fff;border-top:1px solid var(--line);margin:28px -36px 0;padding:16px 36px 20px;display:grid;grid-template-columns:1fr auto;gap:10px}
+.sheet .foot .city{grid-column:span 2;display:flex;gap:10px;align-items:center;font-size:13px;color:var(--ink-2)}
+.sheet .foot .city input{flex:1;height:38px;border:1px solid var(--line-2);border-radius:6px;padding:0 12px;font:inherit;font-size:13.5px;outline:0}
+.sheet .foot .city input:focus{border-color:var(--ink)}
+
+/* mobile action bar */
+.mbar{display:none}
+
+@media (max-width:1080px){
+  :root{--gut:24px}
+  nav.main,.hdr .call{display:none}
+  .hero .wrap,.sh,.bulk .wrap,.contact .wrap{grid-template-columns:1fr}
+  .hero-txt,.hero-img,.sh .t,.sh p,.bulk .t,.bulk ul,.contact .t,.form{grid-column:auto}
+  .hero-img{margin-top:40px}
+  .sh p{margin-top:12px}
+  .bulk ul,.form{margin-top:32px}
+  .grid,.ind{grid-template-columns:repeat(2,1fr)}
+  .cats{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:1fr 1fr}
+  .facts .wrap{grid-template-columns:repeat(3,1fr)}
+  .facts div:nth-child(4){border-left:0;padding-left:0}
+  .sheet{grid-template-columns:1fr;overflow:auto;width:100%}
+  .sheet .gal{height:46vh;flex:none}
+  .sheet .pane{overflow:visible}
 }
 @media (max-width:640px){
   :root{--gut:16px}
-  .util .r,.util span:nth-child(n+2){display:none}
-  .hdr-r .btn:not(.solid){display:none}
-  .mosaic{height:auto;grid-template-columns:1fr 1fr;grid-template-rows:auto}
-  .mosaic .tile{aspect-ratio:1}
-  .tile:first-child{grid-row:auto;grid-column:span 2}
-  .facts{grid-template-columns:1fr 1fr;row-gap:16px}
-  .grid,.grid.four{grid-template-columns:1fr 1fr;gap:20px 12px}
-  .ind{grid-template-columns:1fr 1fr;gap:20px 12px}
-  .ic h3{font-size:17px}
-  .work figure,.work figure:first-child,.work figure:nth-child(4){grid-column:span 2}
-  .card .foot{flex-direction:column;align-items:flex-start;gap:10px}
-  .card .stock{display:none}
-  .biz .wrap{grid-template-columns:1fr 1fr}
-  .biz .lab{grid-column:span 2}
-  .biz a{border-left:0;border-top:1px solid var(--line)}
-  .index{columns:1}
-  .steps,.revs,.tiers,.perks{grid-template-columns:1fr}
-  .tiers div{border-left:0;border-top:1px solid var(--line)}
-  .config .pv{min-height:360px}
-  .form{grid-template-columns:1fr}.form .f.full{grid-column:auto}
-  .tray{left:16px;right:16px;bottom:16px}
+  .top .r,.top .l span:nth-child(n+2){display:none}
+  .hdr{height:64px}
+  .hdr .btn{display:none}
+  .hero{padding:40px 0 48px}
+  .hero h1{font-size:36px}
+  .hero .ctas{flex-direction:column}
+  .facts .wrap{grid-template-columns:1fr 1fr}
+  .facts div{border-left:0;padding-left:0;padding:18px 0}
+  .tabs{overflow-x:auto;scrollbar-width:none;gap:22px}
+  .grid{gap:32px 12px}
+  .card .acts{grid-template-columns:1fr}
+  .card .acts .btn.wa{display:none}
+  .cats,.steps,.revs,.ind{grid-template-columns:1fr}
+  .work{grid-template-columns:1fr;gap:24px}
+  .bulk li{grid-template-columns:1fr;gap:4px}
+  .sh .t h2,.contact h2{font-size:30px}
+  .form{grid-template-columns:1fr}.f.full,.form .note{grid-column:auto}
+  .form .note{flex-direction:column;align-items:stretch}
+  .sheet .pane{padding:22px 16px 0}
+  .sheet .foot{margin:24px -16px 0;padding:12px 16px 16px}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);z-index:30}
+  body{padding-bottom:68px}
 }
 </style>
 </head>
 <body>
 
-<div class="util mono">
+<svg width="0" height="0" style="position:absolute"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47a9.4 9.4 0 0 1 6.7 2.78 9.41 9.41 0 0 1 2.77 6.7c0 5.22-4.25 9.47-9.47 9.47m8.06-17.53A11.32 11.32 0 0 0 12.05.63C5.77.63.66 5.74.66 12.02c0 2.01.52 3.97 1.52 5.7L.56 23.63l6.04-1.58a11.4 11.4 0 0 0 5.45 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.34-8.06"/></symbol></svg>
+
+<div class="top">
   <div class="wrap">
-    <div><span>Manufacturer &amp; supplier since 2006</span><span>Deoria, Uttar Pradesh</span><span>GST registered</span><span>IndiaMART TrustSEAL</span></div>
-    <div class="r"><a href="#">Dealer login</a><a href="#">Catalogue 2026 (PDF, 18 MB)</a><a href="tel:07942598560">079425 98560</a></div>
+    <div class="l"><span>Manufacturer since 2006</span><span>GST registered</span><span>IndiaMART TrustSEAL</span></div>
+    <div class="r"><span>Mon–Sat, 9 am – 8 pm</span><span>Factory: Deoria, Uttar Pradesh</span></div>
   </div>
 </div>
 
 <header>
   <div class="wrap hdr">
-    <a class="logo" href="#"><i></i><span><b>New Kanpur</b> <em>Refrigeration</em></span></a>
-    <form class="search" onsubmit="return false">
-      <input placeholder="Search 412 models by name, SKU or size — e.g. “6 ft sweet counter”">
-      <span class="k">Ctrl K</span>
-      <button>Search</button>
-    </form>
-    <div class="hdr-r">
-      <a class="btn" href="#rfq">RFQ list <span class="count" id="rfqCount" data-n="0">0</span></a>
-      <a class="btn solid" href="#rfq">Request a quote</a>
-    </div>
-  </div>
-  <nav class="depts">
-    <div class="wrap">
+    <a class="logo" href="#"><i><span></span></i><span>New Kanpur Refrigeration<small>Display counters &amp; kitchen equipment</small></span></a>
+    <nav class="main">
+      <a href="#products">Products</a>
       <a href="#industries">Industries</a>
-      <a href="#catalogue">Products<sup>412</sup></a>
-      <a href="#config">Variants</a>
-      <a href="#categories">All categories<sup>22</sup></a>
-      <a href="#process">Process</a>
-      <a href="#work">Work</a>
-      <a href="#trade">Bulk pricing</a>
-      <a href="#reviews">Reviews</a>
-      <span class="sp"></span>
-      <a href="#">Download catalogue (PDF) ↓</a>
-    </div>
-  </nav>
+      <a href="#ordering">How to order</a>
+      <a href="#work">Our work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <span class="sp"></span>
+    <a class="call" href="tel:+917942598560">Call or WhatsApp<b>079425 98560</b></a>
+    <a class="btn wa sm" href="#" data-wa="general"><svg class="wa-ico"><use href="#wa"/></svg>WhatsApp us</a>
+  </div>
 </header>
 
-<!-- COVER -->
-<div class="cover">
-  <div class="wrap cover-grid">
-    <div>
-      <div class="vol mono"><span>Equipment catalogue</span><span class="muted">Vol. 07 — 2026</span></div>
-      <h1>Commercial kitchen &amp; display equipment, <span>built to your floor plan.</span></h1>
-      <p class="lede">412 models across 22 categories — every one made in our Deoria workshop, in the length, finish and cooling your shop needs. Order one counter or fit out forty outlets.</p>
-      <div class="cta-row">
-        <a class="btn solid" href="#catalogue">Browse the catalogue</a>
-        <a class="btn" href="#">Download PDF catalogue ↓</a>
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-txt">
+      <div class="label">Manufacturer · Deoria, Uttar Pradesh</div>
+      <h1>Display counters &amp; commercial kitchen equipment, made to your size.</h1>
+      <p class="lede">Factory-direct from our own workshop. 22 product categories for sweet shops, bakeries, restaurants and food stalls — delivered and installed across UP and Bihar.</p>
+      <div class="ctas">
+        <a class="btn dark" href="#products">View products</a>
+        <a class="btn wa" href="#" data-wa="general"><svg class="wa-ico"><use href="#wa"/></svg>Enquire on WhatsApp</a>
       </div>
-      <div class="facts">
-        <div><b>20 yrs</b><small>building counters and kitchens</small></div>
-        <div><b>412</b><small>models, all made to size</small></div>
-        <div><b>10–21 d</b><small>typical lead time</small></div>
-        <div><b>4.3/5</b><small>from 18 verified buyers</small></div>
-      </div>
+      <ul>
+        <li>Written GST quotation within one working day</li>
+        <li>Drawing shared for approval before fabrication</li>
+        <li>Delivery, installation and 1-year warranty included</li>
+      </ul>
     </div>
-    <div class="mosaic">
-      <a class="tile dark" href="#work"><img src="img/i-sweetshop.jpg" alt="Sweet shop fitted with NKR display counters"><span class="tag">Installed · Gorakhpur, 2026</span><span class="cap"><span>24 ft sweet counter run</span><em>NKR-DC-301</em></span></a>
-      <a class="tile" href="#catalogue"><img src="img/p-sweet.jpg" alt="Three-shelf sweet display counter"><span class="tag">NKR-DC-301</span><span class="cap"><span>Sweet display counter</span><em>4–10 ft</em></span></a>
-      <a class="tile" href="#catalogue"><img src="img/p-range.jpg" alt="Three-burner gas range"><span class="tag">NKR-GR-3B</span><span class="cap"><span>Gas range</span><em>2–4 burner</em></span></a>
-    </div>
-  </div>
-
-  <div class="trust">
-    <div class="wrap">
-      <span class="mono muted">Trusted by 1,400+ food businesses across UP &amp; Bihar</span>
-      <span>IndiaMART TrustSEAL</span><span>GST registered</span><span>ISI-grade SS 304</span><span>Payment protected</span><span>1-year warranty</span>
+    <div class="hero-img">
+      <a href="#" data-open="NKR-DC-301"><img src="img/p-sweet.jpg" alt="Sweet display counter"><span>Sweet display counter</span></a>
+      <a href="#" data-open="NKR-BC-210"><img src="img/p-bakery.jpg" alt="Cake display counter"><span>Cake display counter</span></a>
+      <a href="#" data-open="NKR-WT-DS"><img src="img/p-table.jpg" alt="Double-bowl sink unit"><span>Double-bowl sink unit</span></a>
+      <a href="#" data-open="NKR-RC-2D"><img src="img/p-chiller.jpg" alt="Upright chiller"><span>Upright chiller</span></a>
     </div>
   </div>
 </div>
 
-<!-- 01 INDUSTRIES -->
+<div class="facts">
+  <div class="wrap">
+    <div><b>20 years</b><span>in fabrication</span></div>
+    <div><b>1,400+</b><span>shops and kitchens fitted</span></div>
+    <div><b>22</b><span>product categories</span></div>
+    <div><b>10–21 days</b><span>typical delivery</span></div>
+    <div><b>4.3 / 5</b><span>18 verified IndiaMART buyers</span></div>
+  </div>
+</div>
+
+<!-- PRODUCTS -->
+<section id="products">
+  <div class="wrap">
+    <div class="sh">
+      <div class="t"><div class="label">01 · Products</div><h2>Our products</h2></div>
+      <p>Open any product to see sizes, finishes and specifications. Choose what you need and send it to us on WhatsApp — we reply with photos, a drawing and the price.</p>
+    </div>
+    <div class="tabs" id="tabs">
+      <button class="on" data-c="all">All products</button>
+      <button data-c="display">Display counters</button>
+      <button data-c="cooking">Cooking</button>
+      <button data-c="baking">Baking</button>
+      <button data-c="cold">Refrigeration</button>
+      <button data-c="carts">Food carts</button>
+      <button data-c="prep">Prep &amp; washing</button>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="more">
+      <span>Showing 8 popular products. We build 22 categories in all sizes.</span>
+      <a class="btn" href="#categories">See all categories</a>
+    </div>
+  </div>
+</section>
+
+<!-- INDUSTRIES -->
 <section id="industries">
   <div class="wrap">
     <div class="sh">
-      <div><div class="eyebrow mono"><span class="dot"></span>01 &nbsp;Our clientele</div><h2>Built for every kind of food business.</h2></div>
-      <p>Tell us what you run. We recommend the right counters and equipment — sized to your shop, and priced per running foot so you can plan before you call.</p>
+      <div class="t"><div class="label">02 · Industries</div><h2>Who we build for</h2></div>
+      <p>We recommend the right counters and equipment for your type of business and the size of your shop.</p>
     </div>
     <div class="ind">
-      <a class="ic" href="#catalogue" data-go="display"><div class="ph"><img src="img/i-sweetshop.jpg" alt="Sweet shop interior"></div><div class="row"><span class="mono muted">01</span><span class="mono muted">96 models</span></div><h3>Sweet shops</h3><p>Display counters, Korean acrylic and chilled counters, freezers.</p><b>From ₹9,000 / ft <i>→</i></b></a>
-      <a class="ic" href="#catalogue" data-go="baking"><div class="ph"><img src="img/i-bakery.jpg" alt="Bakery interior"></div><div class="row"><span class="mono muted">02</span><span class="mono muted">71 models</span></div><h3>Bakeries &amp; cake shops</h3><p>Cake and pastry chillers, deck ovens, rack ovens, prep tables.</p><b>From ₹8,000 / ft <i>→</i></b></a>
-      <a class="ic" href="#catalogue" data-go="cooking"><div class="ph"><img src="img/i-kitchen.jpg" alt="Restaurant kitchen line"></div><div class="row"><span class="mono muted">03</span><span class="mono muted">118 models</span></div><h3>Restaurants &amp; hotels</h3><p>Full kitchen lines — ranges, tandoors, hoods, sinks and cold rooms.</p><b>From ₹28,000 <i>→</i></b></a>
-      <a class="ic" href="#catalogue" data-go="carts"><div class="ph"><img src="img/i-street.jpg" alt="Street food counter at dusk"></div><div class="row"><span class="mono muted">04</span><span class="mono muted">46 models</span></div><h3>Fast food &amp; street stalls</h3><p>Chaat, dosa, pav bhaji and shawarma counters, food carts.</p><b>From ₹38,000 <i>→</i></b></a>
+      <a href="#products" data-go="display"><div class="ph"><img src="img/p-korean.jpg" alt="Sweet shop display counter"></div><h3>Sweet shops</h3><p>Display counters, Korean acrylic counters, freezers</p><span class="go">View products →</span></a>
+      <a href="#products" data-go="baking"><div class="ph"><img src="img/p-oven.jpg" alt="Bakery deck oven"></div><h3>Bakeries &amp; cake shops</h3><p>Cake counters, deck ovens, prep tables</p><span class="go">View products →</span></a>
+      <a href="#products" data-go="cooking"><div class="ph"><img src="img/p-range.jpg" alt="Restaurant gas range"></div><h3>Restaurants &amp; hotels</h3><p>Gas ranges, tandoors, hoods, sinks, chillers</p><span class="go">View products →</span></a>
+      <a href="#products" data-go="carts"><div class="ph"><img src="img/p-chaat.jpg" alt="Chaat counter"></div><h3>Food stalls &amp; carts</h3><p>Chaat, dosa, pav bhaji and shawarma counters</p><span class="go">View products →</span></a>
     </div>
   </div>
 </section>
 
-<!-- 02 CATALOGUE -->
-<section id="catalogue">
-  <div class="wrap">
-    <div class="sh">
-      <div><div class="eyebrow mono"><span class="dot"></span>02 &nbsp;Our products</div><h2>The catalogue, in stock and made to size.</h2></div>
-      <p>Pick a category, choose the variant on any card and add it to your RFQ list. We reply with a written GST quotation within one working day.</p>
-    </div>
-    <div class="tabs" id="tabs">
-      <button class="on" data-c="all">All<sup>412</sup></button>
-      <button data-c="display">Display counters<sup>128</sup></button>
-      <button data-c="cooking">Cooking<sup>64</sup></button>
-      <button data-c="baking">Baking<sup>41</sup></button>
-      <button data-c="cold">Refrigeration<sup>57</sup></button>
-      <button data-c="carts">Food carts<sup>46</sup></button>
-      <button data-c="prep">Prep &amp; storage<sup>76</sup></button>
-      <span class="sp"></span>
-      <span class="mono muted" id="showing">8 featured of 412</span>
-    </div>
-    <div class="grid four" id="grid"></div>
-    <div class="loadmore">
-      <span class="mono muted">Prices ex-GST · MOQ 1 · delivery across UP, Bihar &amp; Jharkhand</span>
-      <a class="btn" href="#categories">See all 22 categories →</a>
-    </div>
-  </div>
-</section>
-
-<!-- CONFIGURATOR -->
-<section id="config">
-  <div class="wrap">
-    <div class="sh">
-      <div><div class="eyebrow mono"><span class="dot"></span>03 &nbsp;Variants</div><h2>Every model, in every variant.</h2></div>
-      <p>Configure length, finish and cooling, see the spec and the working price before you enquire. Anything outside these options — we build it too.</p>
-    </div>
-    <div class="config">
-      <div class="pv">
-        <img src="img/p-sweet.jpg" alt="Three-shelf sweet display counter" id="cfgImg">
-        <span class="sku mono">NKR-DC-301 · Configurable</span>
-        <div class="thumbs">
-          <span class="on" style="background-image:url(img/p-sweet.jpg)"></span>
-          <span style="background-image:url(img/p-bakery.jpg)"></span>
-          <span style="background-image:url(img/p-korean.jpg)"></span>
-        </div>
-      </div>
-      <div class="pane">
-        <div>
-          <div class="mono muted" style="margin-bottom:10px">Display counters / Sweet</div>
-          <h3>Three-shelf sweet display counter</h3>
-        </div>
-        <div class="opt" data-k="len">
-          <h5>Length <b id="vLen">6 ft</b></h5>
-          <div class="seg"><button data-v="4" >4 ft</button><button data-v="5">5 ft</button><button data-v="6" class="on">6 ft</button><button data-v="8">8 ft</button><button data-v="10">10 ft</button></div>
-        </div>
-        <div class="opt" data-k="fin">
-          <h5>Frame finish <b id="vFin">Brushed SS 304</b></h5>
-          <div class="seg">
-            <button class="on" data-v="0" data-n="Brushed SS 304"><span class="sw" style="background:linear-gradient(135deg,#d9d9d6,#a9aaa7)"></span>Brushed SS</button>
-            <button data-v="1200" data-n="Gold PVD"><span class="sw" style="background:linear-gradient(135deg,#e3c98a,#b38b3e)"></span>Gold PVD</button>
-            <button data-v="1500" data-n="Matte black"><span class="sw" style="background:#222"></span>Matte black</button>
-          </div>
-        </div>
-        <div class="opt" data-k="cool">
-          <h5>Cooling <b id="vCool">Chilled 2–8 °C</b></h5>
-          <div class="seg">
-            <button data-v="-2500" data-n="Ambient">Ambient</button>
-            <button class="on" data-v="0" data-n="Chilled 2–8 °C">Chilled 2–8 °C</button>
-            <button data-v="1800" data-n="Chilled + front fog-free glass">Fog-free</button>
-          </div>
-        </div>
-        <table>
-          <tr><td>Shelves</td><td>3 × 8 mm toughened glass</td></tr>
-          <tr><td>Lighting</td><td>Warm 3000 K LED, per shelf</td></tr>
-          <tr><td>Compressor</td><td>Emerson / Kirloskar, R290</td></tr>
-          <tr><td>Dimensions</td><td id="vDim">1830 × 760 × 1350 mm</td></tr>
-          <tr><td>Lead time · Warranty</td><td>12–14 days · 1 year</td></tr>
-        </table>
-        <div class="total">
-          <div><small style="margin:0 0 6px">Working price, ex-GST</small><b id="vPrice">₹54,000</b></div>
-          <button class="btn accent" id="cfgAdd">Add to RFQ list</button>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- INDEX -->
+<!-- CATEGORIES -->
 <section id="categories">
   <div class="wrap">
     <div class="sh">
-      <div><div class="eyebrow mono"><span class="dot"></span>04 &nbsp;Full range</div><h2>All 22 product categories.</h2></div>
-      <p>The full range, indexed. Model counts include every standard size; custom builds are quoted separately.</p>
+      <div class="t"><div class="label">03 · Range</div><h2>All 22 product categories</h2></div>
+      <p>Every category is made in standard sizes and to order. Tap a category to ask about it on WhatsApp.</p>
     </div>
-    <div class="index" id="index"></div>
+    <div class="cats" id="cats"></div>
   </div>
 </section>
 
-<!-- TRADE -->
-<section id="trade">
-  <div class="wrap trade">
-    <div>
-      <div class="eyebrow mono"><span class="dot"></span>05 &nbsp;For dealers, chains &amp; project buyers</div>
-      <h2>Better rates the more you fit out.</h2>
-      <p style="color:var(--ink-2);margin-top:18px;max-width:420px">Tiered pricing applies across the catalogue and mixes freely — counters, ranges and cold storage all count towards the same order.</p>
-    </div>
-    <div>
-      <div class="tiers">
-        <div><span class="mono muted">1–4 units</span><b>List</b><small>Standard quotation, 50% advance</small></div>
-        <div class="hl"><span class="mono">5–19 units</span><b>−8%</b><small>Plus free site measurement within 150 km</small></div>
-        <div><span class="mono muted">20+ units</span><b>−14%</b><small>Dedicated project manager, staged billing</small></div>
-      </div>
-      <div class="perks">
-        <p>GST invoice &amp; e-way bill on every order</p>
-        <p>Dispatch across UP, Bihar, Jharkhand &amp; Nepal border</p>
-        <p>Spares and service kept in stock for 7 years</p>
-        <p>Drawings shared for approval before fabrication</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PROCESS -->
-<div class="proc" id="process">
+<!-- HOW TO ORDER -->
+<section id="ordering">
   <div class="wrap">
     <div class="sh">
-      <div><div class="eyebrow mono" style="color:#9d978e"><span class="dot"></span>06 &nbsp;Process</div><h2>From your measurements to a fitted counter.</h2></div>
-      <p><span style="color:var(--accent)">One workshop</span> handles design, fabrication and delivery, so you deal with one team from start to finish.</p>
+      <div class="t"><div class="label">04 · How to order</div><h2>From enquiry to installation</h2></div>
+      <p>One workshop handles design, fabrication, delivery and fitting, so you deal with one team from start to finish.</p>
     </div>
     <div class="steps">
-      <div><div class="num">01</div><h4>Share your size</h4><p>Send your shop's length, width and a few photos on WhatsApp, or add models to your RFQ list.</p></div>
-      <div><div class="num">02</div><h4>Drawing &amp; quote</h4><p>Pick glass, shelves, lighting and cooling. We send a drawing and a written GST quotation.</p></div>
-      <div><div class="num">03</div><h4>Fabrication</h4><p>Built in our Deoria workshop, with progress photos at each stage.</p></div>
-      <div><div class="num">04</div><h4>Delivery &amp; fitting</h4><p>We deliver, install and commission on site — ready to use the same day.</p></div>
+      <div><div class="n">01</div><h4>Send your requirement</h4><p>Choose a product here or send your shop size and photos on WhatsApp.</p></div>
+      <div><div class="n">02</div><h4>Drawing &amp; quotation</h4><p>We share a drawing and a written GST quotation within one working day.</p></div>
+      <div><div class="n">03</div><h4>Fabrication</h4><p>Your order is built in our Deoria workshop, with progress photos on WhatsApp.</p></div>
+      <div><div class="n">04</div><h4>Delivery &amp; fitting</h4><p>We deliver, install and test on site. 1-year warranty and service support.</p></div>
     </div>
   </div>
-</div>
+</section>
 
-<!-- 06 WORK -->
+<!-- WORK -->
 <section id="work">
   <div class="wrap">
     <div class="sh">
-      <div><div class="eyebrow mono"><span class="dot"></span>07 &nbsp;Work</div><h2>Recent installations.</h2></div>
-      <p>A few of the counters, kitchens and stalls we have built for shops in the region — every one from the same catalogue models.</p>
+      <div class="t"><div class="label">05 · Our work</div><h2>Recent installations</h2></div>
+      <p>A few of the shops, bakeries and kitchens we have fitted in the region.</p>
     </div>
     <div class="work">
-      <figure><img src="img/i-sweetshop.jpg" alt="Sweet shop installation" loading="lazy"><figcaption><span>Sweet shop · 24 ft counter run</span><span class="mono">Gorakhpur · NKR-DC-301</span></figcaption></figure>
-      <figure><img src="img/i-bakery.jpg" alt="Bakery installation" loading="lazy"><figcaption><span>Cake studio</span><span class="mono">Deoria</span></figcaption></figure>
-      <figure><img src="img/i-street.jpg" alt="Street food counter" loading="lazy"><figcaption><span>Chaat counter</span><span class="mono">Siwan</span></figcaption></figure>
-      <figure><img src="img/i-kitchen.jpg" alt="Restaurant kitchen line" loading="lazy"><figcaption><span>Restaurant kitchen line · 6 ranges, hood, 4 tables</span><span class="mono">Patna · Turnkey</span></figcaption></figure>
+      <figure><div class="ph"><img src="img/i-sweetshop.jpg" alt="Sweet shop installation"></div><figcaption>Sweet shop — counters, racks and chillers<span>Gorakhpur · 24 ft counter run, fitted in 13 days</span></figcaption></figure>
+      <figure><div class="ph"><img src="img/i-bakery.jpg" alt="Bakery installation"></div><figcaption>Bakery — cake counter and deck oven<span>Deoria · supplied and installed</span></figcaption></figure>
     </div>
   </div>
 </section>
+
+<!-- BULK -->
+<div class="bulk">
+  <div class="wrap">
+    <div class="t">
+      <div class="label">06 · Dealers &amp; bulk orders</div>
+      <h2>Fitting out several outlets or supplying as a dealer?</h2>
+      <p>We work with distributors, hotel groups and project contractors. Send us your list and site details on WhatsApp for a combined quotation.</p>
+      <a class="btn wa" href="#" data-wa="bulk"><svg class="wa-ico"><use href="#wa"/></svg>Send bulk enquiry</a>
+    </div>
+    <ul>
+      <li><b>Volume pricing</b><span>Better rates from 5 units, mixed across categories</span></li>
+      <li><b>Site measurement</b><span>Free within 150 km of Deoria for project orders</span></li>
+      <li><b>Billing</b><span>GST invoice and e-way bill on every order</span></li>
+      <li><b>Delivery area</b><span>Uttar Pradesh, Bihar, Jharkhand and nearby states</span></li>
+      <li><b>After-sales</b><span>Spares and service support for every model we make</span></li>
+    </ul>
+  </div>
+</div>
 
 <!-- REVIEWS -->
 <section id="reviews">
   <div class="wrap">
     <div class="sh">
-      <div><div class="eyebrow mono"><span class="dot"></span>08 &nbsp;Reviews</div><h2>Trusted by shop owners across the region.</h2></div>
-      <div class="rating"><b>4.3</b><span class="muted">/ 5 &nbsp;·&nbsp; 18 verified IndiaMART buyers</span></div>
+      <div class="t"><div class="label">07 · Reviews</div><h2>What our buyers say</h2></div>
+      <p>Rated 4.3 out of 5 by 18 verified buyers on IndiaMART.</p>
     </div>
     <div class="revs">
-      <div class="rev"><q>Two 8 ft sweet counters and a cake chiller, delivered and fitted in 13 days. Cooling is still perfect after a full summer.</q><small>Sweet shop owner · Gorakhpur</small></div>
-      <div class="rev"><q>They built the whole kitchen line for our second outlet from the same drawings. Same quality, better rate.</q><small>Restaurant group · Patna</small></div>
-      <div class="rev"><q>Clear quotation with GST, no surprises. The deck oven runs every day without a problem.</q><small>Bakery · Deoria</small></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>Two 8 ft sweet counters and a cake chiller, delivered and fitted in 13 days. Cooling is still perfect after a full summer.</p><small>Sweet shop owner, Gorakhpur</small></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>They built the whole kitchen line for our second outlet from the same drawings. Same quality, better rate.</p><small>Restaurant owner, Patna</small></div>
+      <div class="rev"><div class="stars">★★★★☆</div><p>Clear quotation with GST, no surprises. The deck oven runs every day without a problem.</p><small>Bakery owner, Deoria</small></div>
     </div>
   </div>
 </section>
 
-<!-- RFQ -->
-<div class="rfq" id="rfq">
-  <div class="wrap rfq-g">
-    <div>
-      <div class="mono muted" style="margin-bottom:18px"><span class="dot"></span>Request for quotation</div>
-      <h2>Send us your list. Get a GST quote in one working day.</h2>
-      <p style="color:var(--ink-2);margin-top:18px;max-width:420px">Or message the workshop directly on WhatsApp with photos of your space.</p>
-      <div class="cta-row" style="margin-top:24px"><a class="btn solid" href="#">WhatsApp the workshop</a><a class="btn" href="tel:07942598560">079425 98560</a></div>
+<!-- CONTACT -->
+<div class="contact" id="contact">
+  <div class="wrap">
+    <div class="t">
+      <div class="label">08 · Contact</div>
+      <h2>Tell us what you need</h2>
+      <p class="muted">Fill this in and tap send — it opens WhatsApp with your message ready, so you can attach photos of your shop.</p>
+      <dl>
+        <dt>Phone</dt><dd>079425 98560</dd>
+        <dt>WhatsApp</dt><dd>079425 98560</dd>
+        <dt>Factory</dt><dd>Deoria, Uttar Pradesh</dd>
+        <dt>Hours</dt><dd>Monday – Saturday, 9 am – 8 pm</dd>
+      </dl>
     </div>
-    <form class="form" onsubmit="return false">
-      <div class="f"><label>Name</label><input placeholder="Your name"></div>
-      <div class="f"><label>Business</label><select><option>Sweet shop</option><option>Bakery</option><option>Restaurant / hotel</option><option>Dealer / distributor</option></select></div>
-      <div class="f"><label>Phone / WhatsApp</label><input placeholder="+91"></div>
-      <div class="f"><label>City</label><input placeholder="e.g. Gorakhpur"></div>
-      <div class="f full"><label>Items in your RFQ list</label><textarea rows="3" id="rfqText" placeholder="Add models from the catalogue, or describe what you need"></textarea></div>
-      <div class="f full" style="flex-direction:row;justify-content:space-between;align-items:center"><span class="mono muted">GSTIN optional · replies 9 am – 8 pm</span><button class="btn solid">Send RFQ</button></div>
+    <form class="form" id="enq">
+      <div class="f"><label for="eName">Your name</label><input id="eName" placeholder="Full name"></div>
+      <div class="f"><label for="eCity">City</label><input id="eCity" placeholder="e.g. Gorakhpur"></div>
+      <div class="f full"><label for="eBiz">Type of business</label><select id="eBiz"><option>Sweet shop</option><option>Bakery / cake shop</option><option>Restaurant / hotel</option><option>Food stall / cart</option><option>Dealer / contractor</option><option>Other</option></select></div>
+      <div class="f full"><label for="eNeed">What do you need?</label><textarea id="eNeed" placeholder="e.g. 2 sweet counters, 6 ft each, chilled. Shop size 20 × 12 ft."></textarea></div>
+      <div class="note"><span>We reply on WhatsApp during working hours.</span><button class="btn wa" type="submit"><svg class="wa-ico"><use href="#wa"/></svg>Send on WhatsApp</button></div>
     </form>
   </div>
 </div>
 
 <footer>
-  <div class="wrap"><span>© 2026 New Kanpur Refrigeration · Deoria, Uttar Pradesh</span><span class="mono">Catalogue Vol. 07 · prices ex-GST, indicative</span></div>
+  <div class="wrap"><span>© 2026 New Kanpur Refrigeration, Deoria, Uttar Pradesh</span><span>Prices shown are indicative and exclude GST</span></div>
 </footer>
 
-<div class="tray" id="tray">
-  <div class="th" id="trayTh"></div>
-  <div><b id="trayN">0 items</b><small>in your RFQ list</small></div>
-  <a class="btn accent" href="#rfq">Get quote</a>
+<div class="mbar">
+  <a class="btn" href="tel:+917942598560">Call</a>
+  <a class="btn wa" href="#" data-wa="general"><svg class="wa-ico"><use href="#wa"/></svg>WhatsApp</a>
 </div>
 
-<script>
-const P=[
- {sku:"NKR-DC-301",cat:"display",cl:"Display / Sweet",n:"Three-shelf sweet display counter",s:"8 mm glass · warm LED · chilled",img:"p-sweet",v:["4 ft","5 ft","6 ft","8 ft"],p:"₹9,000",u:"/ ft",lead:"12–14 d",stock:1},
- {sku:"NKR-BC-210",cat:"display",cl:"Display / Bakery",n:"Curved-glass cake display counter",s:"Fog-free curved glass · 2–8 °C",img:"p-bakery",v:["4 ft","5 ft","6 ft"],p:"₹8,000",u:"/ ft",lead:"10–12 d",stock:1},
- {sku:"NKR-GR-3B",cat:"cooking",cl:"Cooking / Ranges",n:"Three-burner commercial gas range",s:"SS 304 · cast-iron pan supports",img:"p-range",v:["2 B","3 B","4 B"],p:"₹28,000",u:"",lead:"7 d",stock:1},
- {sku:"NKR-OV-DD2",cat:"baking",cl:"Baking / Ovens",n:"Double-deck baking oven",s:"Gas or electric · 2 trays per deck",img:"p-oven",v:["Gas","Elec."],p:"₹50,000",u:"",lead:"14–18 d",stock:0},
- {sku:"NKR-FC-120",cat:"carts",cl:"Food carts / Chaat",n:"Chaat & street-food counter",s:"SS top · sneeze guard · storage",img:"p-chaat",v:["4 ft","5 ft","6 ft"],p:"₹38,000",u:"",lead:"8–10 d",stock:1},
- {sku:"NKR-KA-150",cat:"display",cl:"Display / Korean",n:"Korean acrylic display counter",s:"Corian-look acrylic · backlit plinth",img:"p-korean",v:["4 ft","6 ft","8 ft"],p:"₹11,000",u:"/ ft",lead:"16–21 d",stock:0},
- {sku:"NKR-RC-2D",cat:"cold",cl:"Refrigeration / Upright",n:"Two-door upright reverse chiller",s:"1000 L · glass doors · −2 to 8 °C",img:"p-chiller",v:["2 D","3 D","4 D"],p:"₹62,000",u:"",lead:"10 d",stock:1},
- {sku:"NKR-WT-DS",cat:"prep",cl:"Prep / Work tables",n:"Work table with double sink",s:"16 g SS 304 · undershelf · backsplash",img:"p-table",v:["4 ft","5 ft","6 ft"],p:"₹18,000",u:"",lead:"7 d",stock:1}
-];
-const grid=document.getElementById('grid');
-grid.innerHTML=P.map((p,i)=>`
-<article class="card" data-cat="${p.cat}">
-  <div class="ph"><img src="img/${p.img}.jpg" alt="${p.n}" loading="lazy"><span class="sku">${p.sku}</span><span class="stock ${p.stock?'':'mto'}">${p.stock?'Ready stock':'Made to order'}</span><label class="cmp"><input type="checkbox"> Compare</label></div>
-  <div class="body">
-    <span class="cat">${p.cl}</span>
-    <h3>${p.n}</h3>
-    <span class="spec">${p.s}</span>
-    <div class="var">${p.v.map((v,j)=>`<button class="${j===1||p.v.length<3&&j===0?'on':''}">${v}</button>`).join('')}<button class="more">+ custom</button></div>
-    <div class="meta"><span>MOQ 1</span><span>Lead ${p.lead}</span><span>1 yr warranty</span></div>
-    <div class="foot"><div class="price"><b>${p.p}</b> <span class="muted" style="font-size:13px">${p.u}</span><small>from, ex-GST</small></div><button class="add" data-i="${i}">+ Add to RFQ</button></div>
+<!-- PRODUCT SHEET -->
+<div class="scrim" id="scrim"></div>
+<aside class="sheet" id="sheet" aria-hidden="true" role="dialog" aria-label="Product details">
+  <div class="gal"><span class="crumb" id="sCrumb"></span><img id="sImg" alt=""></div>
+  <div class="pane">
+    <button class="x" id="sClose" aria-label="Close"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M1 1l12 12M13 1L1 13" stroke="#121212" stroke-width="1.6"/></svg></button>
+    <div class="code" id="sCode"></div>
+    <h2 id="sName"></h2>
+    <p class="desc" id="sDesc"></p>
+    <div class="pr"><b id="sPrice"></b><small id="sUnit"></small></div>
+    <div id="sOpts"></div>
+    <table class="spec" id="sSpec"></table>
+    <div class="msg"><b>Your WhatsApp message</b><span id="sMsg"></span></div>
+    <div class="next">
+      <div><span>1</span>WhatsApp opens with this message — add shop photos if you like, then send.</div>
+      <div><span>2</span>We reply with photos, a drawing and the price, usually within a few hours.</div>
+      <div><span>3</span>Confirm the order with an advance; delivery in 10–21 days.</div>
+    </div>
+    <div class="foot">
+      <label class="city">Your city <input id="sCity" placeholder="optional, helps us quote delivery"></label>
+      <a class="btn wa block" id="sWa" href="#" target="_blank" rel="noopener"><svg class="wa-ico"><use href="#wa"/></svg>Get details on WhatsApp</a>
+      <a class="btn" href="tel:+917942598560">Call</a>
+    </div>
   </div>
+</aside>
+
+<script>
+const WA='917942598560';
+const P=[
+ {code:'NKR-DC-301',cat:'display',crumb:'Display counters',name:'Three-shelf sweet display counter',img:'p-sweet',price:'₹9,000',unit:'per running ft, ex-GST',
+  desc:'Chilled glass counter for mithai with three toughened-glass shelves and warm LED lighting on every shelf.',
+  opts:[['Length',['4 ft','5 ft','6 ft','8 ft','10 ft'],2],['Body finish',['SS 304 matt','Gold PVD','Black powder-coat'],0],['Cooling',['Chilled 2–8 °C','Ambient'],0]],
+  spec:[['Shelves','3 × 8 mm toughened glass'],['Lighting','Warm LED, every shelf'],['Compressor','Emerson / Kirloskar'],['Body','SS 304, 18 gauge'],['Delivery','12–14 days'],['Warranty','1 year']]},
+ {code:'NKR-BC-210',cat:'display',crumb:'Display counters',name:'Curved-glass cake display counter',img:'p-bakery',price:'₹8,000',unit:'per running ft, ex-GST',
+  desc:'Refrigerated pastry and cake counter with curved front glass and anti-fog heating.',
+  opts:[['Length',['4 ft','5 ft','6 ft'],1],['Front glass',['Curved','Straight'],0],['Shelves',['2','3'],0]],
+  spec:[['Temperature','2–8 °C'],['Glass','Curved toughened, anti-fog'],['Base','SS 304 with front grille'],['Delivery','10–12 days'],['Warranty','1 year']]},
+ {code:'NKR-GR-3B',cat:'cooking',crumb:'Cooking',name:'Three-burner commercial gas range',img:'p-range',price:'₹28,000',unit:'ex-GST',
+  desc:'Heavy-duty range for restaurant and hotel kitchens, with cast-iron pan supports and a bottom shelf.',
+  opts:[['Burners',['2','3','4'],1],['Burner type',['Cast iron','Brass'],0],['Bottom shelf',['Yes','No'],0]],
+  spec:[['Body','SS 304, 16 gauge'],['Pan support','Cast iron'],['Fuel','LPG or PNG'],['Size (3 burner)','1800 × 750 × 850 mm'],['Delivery','7 days'],['Warranty','1 year']]},
+ {code:'NKR-OV-DD2',cat:'baking',crumb:'Baking',name:'Double-deck baking oven',img:'p-oven',price:'₹50,000',unit:'ex-GST',
+  desc:'Two independently controlled decks for bread, cakes and pizza, with stone base and viewing glass.',
+  opts:[['Fuel',['Gas','Electric'],0],['Trays per deck',['2','3'],0]],
+  spec:[['Decks','2, separate controls'],['Temperature','Up to 350 °C'],['Base','Baking stone'],['Body','SS front, insulated'],['Delivery','14–18 days'],['Warranty','1 year']]},
+ {code:'NKR-FC-120',cat:'carts',crumb:'Food carts',name:'Chaat & street-food counter',img:'p-chaat',price:'₹38,000',unit:'ex-GST',
+  desc:'Stainless steel counter with glass sneeze guard, steel containers and storage below. Wheels optional.',
+  opts:[['Length',['4 ft','5 ft','6 ft'],1],['Wheels',['With wheels','Fixed'],0],['Canopy',['No','Yes'],0]],
+  spec:[['Top','SS 304 with containers'],['Guard','Toughened glass'],['Storage','Lockable shutters'],['Delivery','8–10 days'],['Warranty','1 year']]},
+ {code:'NKR-KA-150',cat:'display',crumb:'Display counters',name:'Korean acrylic display counter',img:'p-korean',price:'₹11,000',unit:'per running ft, ex-GST',
+  desc:'Premium counter in Corian-finish acrylic with curved glass and backlit base, for modern sweet shops.',
+  opts:[['Length',['4 ft','6 ft','8 ft'],1],['Colour',['White','Black','Wood finish'],0],['Cooling',['Chilled','Ambient'],0]],
+  spec:[['Body','Acrylic solid surface'],['Glass','Curved toughened'],['Lighting','Warm LED + base light'],['Delivery','16–21 days'],['Warranty','1 year']]},
+ {code:'NKR-RC-2D',cat:'cold',crumb:'Refrigeration',name:'Two-door upright chiller',img:'p-chiller',price:'₹62,000',unit:'ex-GST',
+  desc:'Glass-door vertical chiller for drinks, dairy and sweets, with adjustable shelves.',
+  opts:[['Doors',['2','3','4'],0],['Temperature',['Chiller 2–8 °C','Freezer −18 °C'],0]],
+  spec:[['Capacity (2 door)','1000 litres'],['Shelves','8, adjustable'],['Body','SS 304 outside'],['Delivery','10 days'],['Warranty','1 year, compressor 3 years']]},
+ {code:'NKR-WT-DS',cat:'prep',crumb:'Prep & washing',name:'Double-bowl sink unit',img:'p-table',price:'₹18,000',unit:'ex-GST',
+  desc:'Commercial sink unit with two deep bowls, backsplash and undershelf on adjustable legs.',
+  opts:[['Length',['4 ft','5 ft','6 ft'],1],['Bowls',['1','2','3'],1]],
+  spec:[['Body','SS 304, 16 gauge'],['Bowl depth','300 mm'],['Legs','Pipe legs, adjustable feet'],['Delivery','7 days'],['Warranty','1 year']]}
+];
+const byCode=Object.fromEntries(P.map(p=>[p.code,p]));
+const waIcon='<svg class="wa-ico"><use href="#wa"/></svg>';
+
+/* cards */
+document.getElementById('grid').innerHTML=P.map(p=>`
+<article class="card" data-cat="${p.cat}" data-open="${p.code}">
+  <div class="ph"><img src="img/${p.img}.jpg" alt="${p.name}"></div>
+  <div class="code">${p.code}</div>
+  <h3>${p.name}</h3>
+  <div class="sizes">${p.opts[0][0]}: ${p.opts[0][1].join(' / ')}</div>
+  <div class="price"><b>From ${p.price}</b> <small>${p.unit.replace(', ex-GST','')}</small></div>
+  <div class="acts"><button class="btn" data-open="${p.code}">View details</button><a class="btn wa" href="#" data-wa-code="${p.code}" aria-label="Ask about ${p.name} on WhatsApp">${waIcon}</a></div>
 </article>`).join('');
 
-grid.addEventListener('click',e=>{
-  const v=e.target.closest('.var button:not(.more)');
-  if(v){v.parentNode.querySelectorAll('button').forEach(b=>b.classList.remove('on'));v.classList.add('on');}
-  const a=e.target.closest('.add'); if(a){toggleRFQ(a)}
-});
-const rfq=new Map();
-function toggleRFQ(a){
-  const p=P[a.dataset.i]; const card=a.closest('.card'); const vr=card.querySelector('.var .on')?.textContent||'';
-  if(rfq.has(p.sku)){rfq.delete(p.sku);a.classList.remove('done');a.textContent='+ Add to RFQ'}
-  else{rfq.set(p.sku,{img:p.img,label:`${p.sku} — ${p.n} (${vr})`});a.classList.add('done');a.textContent='✓ In RFQ'}
-  sync();
-}
-function sync(){
-  const n=rfq.size;const rc=document.getElementById('rfqCount');rc.textContent=n;rc.dataset.n=n;
-  document.getElementById('trayN').textContent=n+(n===1?' item':' items');
-  document.getElementById('trayTh').innerHTML=[...rfq.values()].slice(-4).map(r=>`<span style="background-image:url(img/${r.img}.jpg)"></span>`).join('');
-  document.getElementById('tray').classList.toggle('show',n>0);
-  document.getElementById('rfqText').value=[...rfq.values()].map(r=>'1 × '+r.label).join('\n');
-}
+/* tabs */
 function filterCat(c){
-  const tb=document.querySelector(`#tabs button[data-c="${c}"]`);if(!tb)return;
-  document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b===tb));
-  let n=0;document.querySelectorAll('.card').forEach(el=>{const s=c==='all'||el.dataset.cat===c;el.hidden=!s;n+=s});
-  document.getElementById('showing').textContent=`${n} featured of ${tb.querySelector('sup').textContent}`;
+  document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.c===c));
+  document.querySelectorAll('.card').forEach(el=>el.hidden=!(c==='all'||el.dataset.cat===c));
 }
 document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)filterCat(b.dataset.c)});
 document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',()=>filterCat(a.dataset.go)));
 
-/* configurator */
-const st={len:6,fin:0,cool:0,finN:'Brushed SS 304',coolN:'Chilled 2–8 °C'};
-document.querySelectorAll('.opt').forEach(o=>o.addEventListener('click',e=>{
-  const b=e.target.closest('button');if(!b)return;
-  o.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
-  const k=o.dataset.k;
-  if(k==='len')st.len=+b.dataset.v; if(k==='fin'){st.fin=+b.dataset.v;st.finN=b.dataset.n} if(k==='cool'){st.cool=+b.dataset.v;st.coolN=b.dataset.n}
-  render();
-}));
-function render(){
-  const price=st.len*(9000+st.fin)+st.cool*2;
-  document.getElementById('vLen').textContent=st.len+' ft';
-  document.getElementById('vFin').textContent=st.finN;
-  document.getElementById('vCool').textContent=st.coolN;
-  document.getElementById('vDim').textContent=`${Math.round(st.len*305)} × 760 × 1350 mm`;
-  document.getElementById('vPrice').textContent='₹'+(Math.round(price/100)*100).toLocaleString('en-IN');
-}
-render();
-document.getElementById('cfgAdd').addEventListener('click',e=>{
-  rfq.set('NKR-DC-301-C',{img:'p-sweet',label:`NKR-DC-301 — Sweet display counter, ${st.len} ft, ${st.finN}, ${st.coolN}`});
-  e.target.textContent='✓ Added to RFQ';sync();
+/* categories */
+const C=['Sweet display counters',31,'Bakery & cake counters',24,'Korean acrylic counters',17,'Display counters (general)',44,'Chaat & street-food counters',22,'Food carts & kiosks',24,'Gas cooking ranges',28,'Chinese wok ranges',16,'Tandoors',9,'Dosa & tawa plates',11,'Deck ovens',14,'Rotary & convection ovens',9,'Pizza ovens',6,'Upright chillers',19,'Deep freezers',21,'Visi coolers',17,'Ice-cream counters',12,'Work tables',23,'Sinks & dishwash units',18,'Exhaust hoods',15,'Storage racks',20,'Bain-marie & hot cases',16];
+let ch='';for(let i=0;i<C.length;i+=2)ch+=`<a href="#" data-wa-cat="${C[i]}">${C[i]}<span>${C[i+1]} models</span></a>`;
+document.getElementById('cats').innerHTML=ch;
+
+/* WhatsApp helpers */
+const openWa=t=>window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank','noopener');
+const GEN='Hello New Kanpur Refrigeration,\nI would like to know more about your products. Please share your catalogue and prices.';
+document.addEventListener('click',e=>{
+  const g=e.target.closest('[data-wa]'); if(g){e.preventDefault();openWa(g.dataset.wa==='bulk'?'Hello New Kanpur Refrigeration,\nI have a bulk / dealer requirement. I will share the list and site details here.':GEN);return}
+  const c=e.target.closest('[data-wa-cat]'); if(c){e.preventDefault();openWa(`Hello New Kanpur Refrigeration,\nI am interested in: ${c.dataset.waCat}.\nPlease share models, sizes and prices.`);return}
+  const q=e.target.closest('[data-wa-code]'); if(q){e.preventDefault();e.stopPropagation();openWa(msgFor(byCode[q.dataset.waCode],defaults(byCode[q.dataset.waCode]),''));return}
+  const o=e.target.closest('[data-open]'); if(o){e.preventDefault();openSheet(o.dataset.open)}
 });
 
-/* index */
-const C=["Display counters",44,"Sweet counters",31,"Bakery & cake counters",24,"Korean acrylic counters",17,"Chaat & street-food counters",22,"Food carts & kiosks",24,"Gas cooking ranges",28,"Tandoors",9,"Dosa & tawa plates",11,"Chinese wok ranges",16,"Deck ovens",14,"Rotary & convection ovens",9,"Pizza ovens",6,"Upright chillers",19,"Deep freezers",21,"Visi coolers",17,"Ice-cream counters",12,"Work tables",23,"Sinks & dishwash",18,"Exhaust hoods",15,"Storage racks",20,"Bain-marie & hot cases",16];
-let h='';for(let i=0;i<C.length;i+=2){h+=`<a href="#catalogue"><span class="n">${String(i/2+1).padStart(2,'0')}</span>${C[i]}<span class="lead"></span><span class="c">${C[i+1]}</span></a>`}
-document.getElementById('index').innerHTML=h;
+/* product sheet */
+let cur=null,sel=[];
+const defaults=p=>p.opts.map(o=>o[1][o[2]]);
+function msgFor(p,s,city){
+  return `Hello New Kanpur Refrigeration,\nI am interested in this product:\n• ${p.name} (${p.code})\n`+p.opts.map((o,i)=>`• ${o[0]}: ${s[i]}`).join('\n')+(city?`\n• Delivery city: ${city}`:'')+`\nPlease share the price, photos and delivery time.`;
+}
+function renderSheet(){
+  const p=cur;
+  document.getElementById('sOpts').innerHTML=p.opts.map((o,i)=>`<div class="opt"><h5>${o[0]}: <b>${sel[i]}</b></h5><div class="seg">${o[1].map(v=>`<button data-i="${i}" class="${v===sel[i]?'on':''}">${v}</button>`).join('')}</div></div>`).join('');
+  const m=msgFor(p,sel,document.getElementById('sCity').value.trim());
+  document.getElementById('sMsg').textContent=m;
+  document.getElementById('sWa').href='https://wa.me/'+WA+'?text='+encodeURIComponent(m);
+}
+function openSheet(code){
+  cur=byCode[code]; if(!cur)return; sel=defaults(cur);
+  sImg.src='img/'+cur.img+'.jpg'; sImg.alt=cur.name;
+  sImg.onload=()=>{ // blend the panel into the photo's own backdrop (top and bottom edge colours)
+    try{const c=document.createElement('canvas');c.width=c.height=40;const x=c.getContext('2d');x.drawImage(sImg,0,0,40,40);
+      const px=(y)=>{const d=x.getImageData(0,y,40,1).data;let r=0,g=0,b=0;for(let i=0;i<4;i++){r+=d[i*4];g+=d[i*4+1];b+=d[i*4+2]}return `rgb(${r/4|0},${g/4|0},${b/4|0})`};
+      sImg.parentNode.style.background=`linear-gradient(${px(0)},${px(39)})`;}catch(e){}
+  };
+  sCrumb.textContent='Products / '+cur.crumb; sCode.textContent=cur.code; sName.textContent=cur.name; sDesc.textContent=cur.desc;
+  sPrice.textContent='From '+cur.price; sUnit.textContent=cur.unit;
+  sSpec.innerHTML=cur.spec.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('');
+  renderSheet();
+  document.body.classList.add('open'); sheet.setAttribute('aria-hidden','false');
+  history.replaceState(null,'','#product='+code);
+  sClose.focus();
+}
+function closeSheet(){document.body.classList.remove('open');sheet.setAttribute('aria-hidden','true');history.replaceState(null,'',location.pathname)}
+sOpts.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sel[b.dataset.i]=b.textContent;renderSheet()});
+sCity.addEventListener('input',renderSheet);
+sClose.addEventListener('click',closeSheet); scrim.addEventListener('click',closeSheet);
+addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
+const h=location.hash.match(/product=([\w-]+)/); if(h)openSheet(h[1]);
+
+/* contact form -> WhatsApp */
+enq.addEventListener('submit',e=>{e.preventDefault();
+  const t=`Hello New Kanpur Refrigeration,\nName: ${eName.value||'-'}\nCity: ${eCity.value||'-'}\nBusiness: ${eBiz.value}\nRequirement: ${eNeed.value||'-'}`;
+  openWa(t);
+});
 </script>
 </body>
 </html>

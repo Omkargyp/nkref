@@ -2,655 +2,495 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NKR Landing — Figma import (1440)</title>
+<title>NKR — Landing page (Figma 1440)</title>
+<meta name="description" content="Manufacturer of sweet display counters, bakery counters, gas ranges, ovens and commercial kitchen equipment. Factory-direct from Deoria, UP. Made to size, delivered and installed across UP and Bihar.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&amp;family=Inter:wght@400;500&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Inter+Tight:wght@500;600&amp;display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#FAFAF8; --card:#ECE9E4; --line:#E2DED8; --line-2:#CFCAC2;
-  --ink:#141414; --ink-2:#55524D; --ink-3:#8C8881;
-  --accent:#F2501F; --dark:#161616;
-  --sans:"Inter",system-ui,sans-serif; --display:"Inter Tight","Inter",sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
-  --wrap:1360px; --gut:32px;
+  --bg:#FFFFFF; --soft:#F6F6F4; --photo:#E2E2E2; --line:#E5E5E2; --line-2:#D4D4D0;
+  --ink:#121212; --ink-2:#4F4F4C; --ink-3:#86857F;
+  --accent:#E8501F; --wa:#15803D; --wa-h:#116B33;
+  --sans:"Inter",system-ui,sans-serif; --head:"Inter Tight","Inter",sans-serif;
+  --wrap:1280px; --gut:40px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);font:400 15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.6 var(--sans);-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
-.mono{font-family:var(--mono);font-size:11px;letter-spacing:.04em;text-transform:uppercase}
+.wrap{max-width:calc(var(--wrap) + var(--gut)*2);margin:0 auto;padding:0 var(--gut)}
+.label{font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
 .muted{color:var(--ink-3)}
-.dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent);margin-right:8px;vertical-align:middle}
+.wa-ico{width:18px;height:18px;flex:none}
 
-/* utility bar */
-.util{background:var(--dark);color:#BDB8B0}
-.util .wrap{display:flex;justify-content:space-between;align-items:center;height:36px;gap:24px}
-.util span+span::before{content:"/";margin:0 12px;color:#4a4744}
-.util a:hover{color:#fff}
-.util .r{display:flex;gap:22px}
-
-/* header */
-header{border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:20}
-.hdr{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:40px;height:76px}
-.logo{display:flex;align-items:center;gap:12px;font:500 19px/1 var(--display);letter-spacing:-.01em}
-.logo i{width:34px;height:34px;border-radius:8px;background:var(--ink);position:relative;flex:none}
-.logo i::after{content:"";position:absolute;left:8px;right:8px;bottom:8px;height:9px;background:var(--accent);border-radius:2px}
-.logo b{font-weight:500}.logo em{font-style:normal;color:var(--ink-3)}
-.search{display:flex;align-items:center;height:46px;border:1px solid var(--line-2);border-radius:999px;padding:0 6px 0 20px;background:#fff;max-width:620px;width:100%;justify-self:center}
-.search input{flex:1;border:0;outline:0;font:inherit;background:none;min-width:0}
-.search input::placeholder{color:var(--ink-3)}
-.search .k{font-family:var(--mono);font-size:11px;color:var(--ink-3);border:1px solid var(--line);border-radius:6px;padding:3px 7px;margin-right:8px}
-.search button{height:34px;padding:0 16px;border-radius:999px;background:var(--ink);color:#fff;font-size:13px}
-.hdr-r{display:flex;align-items:center;gap:10px}
-.btn{display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 20px;border-radius:999px;font:500 14px/1 var(--sans);border:1px solid var(--line-2);white-space:nowrap;transition:background .15s,border-color .15s}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:46px;padding:0 22px;border-radius:6px;font:500 14.5px/1 var(--sans);border:1px solid var(--line-2);background:#fff;white-space:nowrap;transition:background .15s,border-color .15s,color .15s}
 .btn:hover{border-color:var(--ink)}
-.btn.solid{background:var(--ink);border-color:var(--ink);color:#fff}
-.btn.solid:hover{background:#000}
-.btn.accent{background:var(--accent);border-color:var(--accent);color:#fff}
-.count{font-family:var(--mono);font-size:11px;min-width:22px;height:22px;border-radius:11px;display:inline-grid;place-items:center;background:var(--accent);color:#fff;padding:0 6px}
-.count[data-n="0"]{background:var(--card);color:var(--ink-3)}
-.depts{border-top:1px solid var(--line)}
-.depts .wrap{display:flex;gap:28px;height:46px;align-items:center;overflow-x:auto;scrollbar-width:none}
-.depts a{font-size:13.5px;color:var(--ink-2);white-space:nowrap;padding:13px 0;border-bottom:1.5px solid transparent}
-.depts a:hover,.depts a.on{color:var(--ink);border-color:var(--ink)}
-.depts a sup{font-family:var(--mono);font-size:10px;color:var(--ink-3);margin-left:3px}
-.depts .sp{flex:1}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn.dark:hover{background:#000}
+.btn.wa{background:var(--wa);border-color:var(--wa);color:#fff}
+.btn.wa:hover{background:var(--wa-h);border-color:var(--wa-h)}
+.btn.sm{height:38px;padding:0 14px;font-size:13.5px}
+.btn.block{width:100%}
 
-/* hero — catalogue cover */
-.cover{padding:56px 0 0}
-.cover-grid{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:end}
-.vol{display:flex;justify-content:space-between;border-top:1px solid var(--ink);padding-top:12px;margin-bottom:44px}
-h1{font:500 clamp(38px,4.2vw,62px)/1 var(--display);letter-spacing:-.035em}
-h1 span{color:var(--ink-3)}
-.lede{max-width:440px;color:var(--ink-2);font-size:16px;margin:28px 0 32px}
-.cta-row{display:flex;gap:10px;flex-wrap:wrap}
-.facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:48px}
-.facts div{padding:16px 0 0}
-.facts b{display:block;font:500 28px/1 var(--display);letter-spacing:-.02em}
-.facts small{font-size:12px;color:var(--ink-3);line-height:1.35;display:block;margin-top:6px}
-.mosaic{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:10px;height:620px}
-.tile{background:var(--card);border-radius:4px;overflow:hidden;position:relative}
-.tile img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
-.tile:hover img{transform:scale(1.03)}
-.tile:first-child{grid-row:span 2}
-.tile .tag{position:absolute;left:14px;top:12px;font-family:var(--mono);font-size:10.5px;letter-spacing:.04em;color:var(--ink-2)}
-.tile .cap{position:absolute;left:14px;bottom:12px;right:14px;display:flex;justify-content:space-between;font-size:13px}
-.tile .cap em{font-style:normal;color:var(--ink-3)}
+/* top bar + header */
+.top{border-bottom:1px solid var(--line);font-size:12.5px;color:var(--ink-2)}
+.top .wrap{display:flex;justify-content:space-between;height:38px;align-items:center}
+.top .l,.top .r{display:flex;gap:28px}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.hdr{display:flex;align-items:center;height:76px;gap:48px}
+.logo{display:flex;align-items:center;gap:12px;font:600 18px/1.1 var(--head);letter-spacing:-.01em}
+.logo i{width:36px;height:36px;border-radius:7px;background:var(--ink);position:relative;flex:none}
+.logo i span{position:absolute;left:8px;right:8px;bottom:8px;height:9px;background:var(--accent);border-radius:2px}
+.logo small{display:block;font:400 11.5px/1.3 var(--sans);color:var(--ink-3);letter-spacing:0;margin-top:2px}
+nav.main{display:flex;gap:30px;font-size:14.5px;color:var(--ink-2)}
+nav.main a:hover{color:var(--ink)}
+.hdr .sp{flex:1}
+.hdr .call{font-size:14px;color:var(--ink-2);text-align:right;line-height:1.3}
+.hdr .call b{display:block;color:var(--ink);font-weight:600;font-size:15px}
 
-/* shop by business */
-.biz{margin-top:56px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.biz .wrap{display:grid;grid-template-columns:180px repeat(6,1fr);align-items:stretch}
-.biz .lab{padding:22px 0;display:flex;align-items:center}
-.biz a{padding:22px 20px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:4px;transition:background .15s}
-.biz a:hover{background:#fff}
-.biz a b{font:500 15px/1.2 var(--display)}
-.biz a small{font-size:12px;color:var(--ink-3)}
+/* hero */
+.hero{padding:64px 0 72px;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:0 32px;align-items:center}
+.hero-txt{grid-column:1 / span 5}
+.hero h1{font:600 52px/1.05 var(--head);letter-spacing:-.03em;margin:18px 0 22px}
+.hero p.lede{font-size:17px;color:var(--ink-2);max-width:470px}
+.hero .ctas{display:flex;gap:12px;margin-top:32px}
+.hero ul{list-style:none;margin-top:36px;display:grid;gap:10px;font-size:14px;color:var(--ink-2)}
+.hero li{display:flex;gap:12px;align-items:center}
+.hero li::before{content:"";width:14px;height:1px;background:var(--ink)}
+.hero-img{grid-column:7 / span 6;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hero-img a{background:var(--photo);border-radius:6px;overflow:hidden;position:relative;aspect-ratio:1/1}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+.hero-img span{position:absolute;left:14px;bottom:12px;font-size:12.5px;color:var(--ink-2)}
 
-/* section head */
+/* facts */
+.facts{border-bottom:1px solid var(--line)}
+.facts .wrap{display:grid;grid-template-columns:repeat(5,1fr)}
+.facts div{padding:26px 0 26px 24px;border-left:1px solid var(--line)}
+.facts div:first-child{border-left:0;padding-left:0}
+.facts b{display:block;font:600 24px/1.1 var(--head);letter-spacing:-.02em}
+.facts span{font-size:13px;color:var(--ink-3)}
+
+/* sections */
 section{padding:96px 0 0}
-.sh{display:grid;grid-template-columns:5fr 7fr;gap:48px;margin-bottom:40px;align-items:end}
-h2{font:500 clamp(30px,3.2vw,44px)/1.04 var(--display);letter-spacing:-.03em}
-.sh p{color:var(--ink-2);max-width:520px}
+.sh{display:grid;grid-template-columns:repeat(12,1fr);gap:0 32px;align-items:end;margin-bottom:40px}
+.sh .t{grid-column:1 / span 6}
+.sh .t h2{font:600 38px/1.1 var(--head);letter-spacing:-.025em;margin-top:12px}
+.sh p{grid-column:8 / span 5;color:var(--ink-2)}
 
-/* catalogue browser */
-.browser{display:grid;grid-template-columns:240px 1fr;gap:40px;border-top:1px solid var(--ink);padding-top:20px}
-.filters{position:sticky;top:140px;align-self:start}
-.fg{border-bottom:1px solid var(--line);padding:16px 0}
-.fg:first-child{padding-top:0}
-.fg h4{font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);margin-bottom:10px}
-.fg label{display:flex;justify-content:space-between;align-items:center;font-size:13.5px;padding:5px 0;cursor:pointer;color:var(--ink-2)}
-.fg label:hover{color:var(--ink)}
-.fg label span{display:flex;align-items:center;gap:10px}
-.fg input[type=checkbox],.fg input[type=radio]{appearance:none;width:14px;height:14px;border:1px solid var(--line-2);border-radius:3px;background:#fff;display:grid;place-items:center;margin:0}
-.fg input[type=radio]{border-radius:50%}
-.fg input:checked{background:var(--ink);border-color:var(--ink);box-shadow:inset 0 0 0 3px #fff}
-.fg label em{font-style:normal;font-family:var(--mono);font-size:11px;color:var(--ink-3)}
-.pills{display:flex;flex-wrap:wrap;gap:6px}
-.pill{font-size:12.5px;height:30px;padding:0 12px;border:1px solid var(--line-2);border-radius:999px;display:inline-flex;align-items:center;color:var(--ink-2);background:#fff}
-.pill.on,.pill:hover{border-color:var(--ink);color:var(--ink)}
-.pill.on{background:var(--ink);color:#fff}
-
-.toolbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;gap:16px;flex-wrap:wrap}
-.toolbar .l{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.chip-x{font-size:12.5px;height:30px;padding:0 10px 0 12px;border-radius:999px;background:#fff;border:1px solid var(--line);display:inline-flex;gap:8px;align-items:center}
-.chip-x i{font-style:normal;color:var(--ink-3)}
-.toolbar select{font:inherit;font-size:13px;height:34px;border:1px solid var(--line-2);border-radius:999px;padding:0 14px;background:#fff}
-
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 20px}
-.card{display:flex;flex-direction:column}
-.card .ph{aspect-ratio:1/1;background:var(--card);border-radius:4px;overflow:hidden;position:relative}
-.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
-.card:hover .ph img{transform:scale(1.035)}
-.card .sku{position:absolute;left:12px;top:10px;font-family:var(--mono);font-size:10.5px;color:var(--ink-2)}
-.card .stock{position:absolute;right:12px;top:10px;font-size:11px;color:var(--ink-2);display:flex;align-items:center;gap:6px}
-.card .stock::before{content:"";width:6px;height:6px;border-radius:50%;background:#2F9E5B}
-.card .stock.mto::before{background:#C9A227}
-.card .cmp{position:absolute;right:12px;bottom:10px;font-size:11.5px;color:var(--ink-2);display:flex;gap:6px;align-items:center;opacity:0;transition:opacity .2s}
-.card:hover .cmp{opacity:1}
-.card .body{padding:14px 2px 0;display:flex;flex-direction:column;gap:6px;flex:1}
-.card .cat{font-family:var(--mono);font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-3)}
-.card h3{font:500 17px/1.25 var(--display);letter-spacing:-.01em}
-.card .spec{font-size:13px;color:var(--ink-2)}
-.var{display:flex;gap:5px;margin-top:6px;flex-wrap:wrap}
-.var button{font-family:var(--mono);font-size:11px;height:26px;min-width:38px;padding:0 8px;border:1px solid var(--line-2);border-radius:5px;background:#fff;color:var(--ink-2)}
-.var button.on{border-color:var(--ink);color:var(--ink);box-shadow:inset 0 0 0 .5px var(--ink)}
-.var .more{border-style:dashed;color:var(--ink-3)}
-.card .foot{display:flex;justify-content:space-between;align-items:flex-end;margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
-.price b{font:500 17px/1 var(--display)}
-.price small{display:block;font-size:11.5px;color:var(--ink-3);margin-top:5px}
-.add{height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--ink);font-size:13px;font-weight:500;display:inline-flex;align-items:center;gap:6px;transition:all .15s}
-.add:hover{background:var(--ink);color:#fff}
-.add.done{background:var(--ink);color:#fff}
-.card .meta{display:flex;gap:14px;font-size:11.5px;color:var(--ink-3);margin-top:8px}
+/* catalogue */
+.tabs{display:flex;gap:28px;border-bottom:1px solid var(--line);margin-bottom:32px}
+.tabs button{padding:0 0 14px;font-size:14.5px;color:var(--ink-3);border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap}
+.tabs button span{font-size:12px;margin-left:6px;color:var(--ink-3)}
+.tabs button:hover{color:var(--ink)}
+.tabs button.on{color:var(--ink);border-color:var(--ink);font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:40px 24px}
+.card{display:flex;flex-direction:column;cursor:pointer}
+.card .ph{background:var(--photo);aspect-ratio:1/1;border-radius:6px;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.card .code{font-size:12px;color:var(--ink-3);margin-top:16px}
+.card h3{font:600 17px/1.3 var(--head);letter-spacing:-.01em;margin-top:4px}
+.card .sizes{font-size:13.5px;color:var(--ink-2);margin-top:6px}
+.card .price{font-size:14px;margin-top:10px}
+.card .price b{font-weight:600}
+.card .price small{color:var(--ink-3);font-size:12.5px}
+.card .acts{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:16px}
+.card .acts .btn{height:40px;font-size:13.5px}
+.card .acts .btn.wa{width:40px;padding:0}
+.card:hover h3{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 .card[hidden]{display:none}
-.loadmore{display:flex;justify-content:space-between;align-items:center;margin-top:40px;padding-top:18px;border-top:1px solid var(--line)}
+.more{display:flex;justify-content:space-between;align-items:center;margin-top:48px;padding-top:24px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-2)}
 
-/* configurator */
-.config{display:grid;grid-template-columns:7fr 5fr;gap:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff}
-.config .pv{background:var(--card);position:relative;min-height:640px}
-.config .pv img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
-.config .pv .thumbs{position:absolute;left:16px;bottom:16px;display:flex;gap:8px}
-.config .pv .thumbs span{width:56px;height:56px;border-radius:4px;background:#fff center/cover;border:1px solid rgba(0,0,0,.08)}
-.config .pv .thumbs span.on{outline:1.5px solid var(--ink);outline-offset:2px}
-.config .pv .sku{position:absolute;left:18px;top:16px}
-.config .pane{padding:36px 36px 32px;display:flex;flex-direction:column;gap:22px}
-.config h3{font:500 30px/1.05 var(--display);letter-spacing:-.025em}
-.opt h5{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);margin-bottom:10px}
-.opt h5 b{font-weight:500;color:var(--ink)}
-.seg{display:flex;flex-wrap:wrap;gap:6px}
-.seg button{height:38px;padding:0 14px;border:1px solid var(--line-2);border-radius:6px;font-size:13px;color:var(--ink-2);display:flex;align-items:center;gap:8px}
-.seg button.on{border-color:var(--ink);color:var(--ink);box-shadow:inset 0 0 0 .5px var(--ink)}
-.sw{width:14px;height:14px;border-radius:50%;border:1px solid rgba(0,0,0,.15)}
-table{width:100%;border-collapse:collapse;font-size:13px}
-td{padding:9px 0;border-top:1px solid var(--line);vertical-align:top}
-td:first-child{color:var(--ink-3);width:44%}
-.total{display:flex;justify-content:space-between;align-items:flex-end;padding-top:18px;border-top:1px solid var(--ink)}
-.total b{font:500 32px/1 var(--display);letter-spacing:-.02em}
-.total small{display:block;color:var(--ink-3);font-size:12px;margin-top:6px}
+/* industries */
+.ind{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.ind a{display:flex;flex-direction:column}
+.ind .ph{aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:var(--photo)}
+.ind img{width:100%;height:100%;object-fit:cover}
+.ind h3{font:600 17px/1.3 var(--head);margin-top:16px}
+.ind p{font-size:13.5px;color:var(--ink-2);margin-top:4px}
+.ind .go{font-size:13.5px;margin-top:10px;font-weight:500}
+.ind a:hover .go{text-decoration:underline;text-underline-offset:3px}
 
-/* index */
-.index{columns:3;column-gap:48px;border-top:1px solid var(--ink);padding-top:8px}
-.index a{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px solid var(--line);break-inside:avoid;font-size:14.5px}
-.index a:hover{color:var(--accent)}
-.index a .n{font-family:var(--mono);font-size:11px;color:var(--ink-3);width:22px}
-.index a .lead{flex:1;border-bottom:1px dotted var(--line-2);transform:translateY(-4px)}
-.index a .c{font-family:var(--mono);font-size:11px;color:var(--ink-3)}
+/* categories */
+.cats{display:grid;grid-template-columns:repeat(4,1fr);column-gap:32px;border-top:1px solid var(--ink)}
+.cats a{display:flex;justify-content:space-between;align-items:center;height:52px;border-bottom:1px solid var(--line);font-size:14.5px}
+.cats a span{font-size:13px;color:var(--ink-3)}
+.cats a:hover{color:var(--accent)}
 
-/* volume / trade */
-.trade{display:grid;grid-template-columns:5fr 7fr;gap:48px}
-.tiers{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff}
-.tiers div{padding:24px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
-.tiers div:first-child{border-left:0}
-.tiers b{font:500 36px/1 var(--display);letter-spacing:-.03em}
-.tiers .hl{background:var(--dark);color:#fff}
-.tiers .hl small,.tiers .hl .mono{color:#9d978e}
-.tiers small{font-size:13px;color:var(--ink-2)}
-.perks{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;margin-top:28px}
-.perks p{padding:12px 0;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink-2);display:flex;gap:10px}
-.perks p::before{content:"→";color:var(--accent)}
+/* how ordering works */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;border-top:1px solid var(--ink)}
+.steps div{padding-top:24px}
+.steps .n{font:600 14px/1 var(--head);color:var(--accent)}
+.steps h4{font:600 18px/1.3 var(--head);margin:14px 0 8px}
+.steps p{font-size:14px;color:var(--ink-2)}
 
-/* process dark */
-.proc{background:var(--dark);color:#EDEAE4;margin-top:96px;padding:88px 0}
-.proc h2{color:#fff}
-.proc .sh p{color:#9d978e}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.steps div{border-top:1px solid #3a3835;padding-top:18px}
-.steps .num{font:400 40px/1 var(--display);color:var(--accent)}
-.steps h4{font:500 17px/1.3 var(--display);margin:16px 0 6px;color:#fff}
-.steps p{font-size:13.5px;color:#9d978e}
-
-/* reviews + rfq */
-.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.rev{border-top:1px solid var(--ink);padding-top:18px;display:flex;flex-direction:column;gap:14px}
-.rev q{font:400 18px/1.4 var(--display);letter-spacing:-.01em;quotes:none}
-.rev small{color:var(--ink-3);font-size:12.5px}
-.rfq{margin-top:96px;border-top:1px solid var(--line);padding:72px 0 40px}
-.rfq-g{display:grid;grid-template-columns:5fr 7fr;gap:48px}
-.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.form .f{display:flex;flex-direction:column;gap:6px}
-.form .f.full{grid-column:span 2}
-.form label{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
-.form input,.form select,.form textarea{font:inherit;font-size:14px;border:1px solid var(--line-2);background:#fff;border-radius:6px;padding:12px 14px;outline:0}
-.form input:focus,.form textarea:focus,.form select:focus{border-color:var(--ink)}
-footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:12.5px;color:var(--ink-3)}
-footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
-
-/* landing additions */
-.eyebrow{display:flex;align-items:center;color:var(--ink-3);margin-bottom:18px}
-.eyebrow .dot{margin-right:10px}
-.sh>div h2{max-width:560px}
-.tile.dark .tag,.tile.dark .cap,.tile.dark .cap em{color:#fff}
-.tile.dark::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),transparent 30%,transparent 65%,rgba(0,0,0,.45));pointer-events:none}
-.tile.dark .tag,.tile.dark .cap{z-index:1}
-.trust{margin-top:56px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.trust .wrap{display:flex;gap:36px;align-items:center;height:64px;overflow-x:auto;scrollbar-width:none;font:500 14px/1 var(--display);color:var(--ink-2);white-space:nowrap}
-.trust .wrap>span:first-child{margin-right:auto;font-weight:400}
-.ind{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.ic{display:flex;flex-direction:column;gap:8px}
-.ic .ph{aspect-ratio:4/5;border-radius:4px;overflow:hidden;background:var(--card);margin-bottom:8px}
-.ic .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
-.ic:hover .ph img{transform:scale(1.04)}
-.ic .row{display:flex;justify-content:space-between}
-.ic h3{font:500 20px/1.2 var(--display);letter-spacing:-.015em}
-.ic p{font-size:13.5px;color:var(--ink-2)}
-.ic b{font:500 14px/1 var(--display);margin-top:6px;display:flex;justify-content:space-between;padding-top:12px;border-top:1px solid var(--line)}
-.ic b i{font-style:normal;transition:transform .2s}
-.ic:hover b i{transform:translateX(4px);color:var(--accent)}
-.tabs{display:flex;align-items:center;gap:6px;border-top:1px solid var(--ink);padding:16px 0 28px;overflow-x:auto;scrollbar-width:none}
-.tabs button{height:38px;padding:0 16px;border-radius:999px;border:1px solid var(--line-2);font-size:13.5px;color:var(--ink-2);white-space:nowrap;background:#fff}
-.tabs button sup{font-family:var(--mono);font-size:10px;margin-left:4px;color:var(--ink-3)}
-.tabs button:hover{border-color:var(--ink);color:var(--ink)}
-.tabs button.on{background:var(--ink);border-color:var(--ink);color:#fff}
-.tabs button.on sup{color:#9d978e}
-.tabs .sp{flex:1}
-.grid.four{grid-template-columns:repeat(4,1fr)}
-.work{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:300px 300px;gap:10px}
-.work figure{position:relative;border-radius:4px;overflow:hidden;background:var(--card)}
-.work figure:first-child{grid-row:span 2}
-.work figure:nth-child(4){grid-column:span 2}
+/* work */
+.work{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.work figure{display:flex;flex-direction:column}
+.work .ph{aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:var(--photo)}
 .work img{width:100%;height:100%;object-fit:cover}
-.work figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;display:flex;justify-content:space-between;align-items:flex-end;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.55));font-size:13.5px}
-.work figcaption .mono{color:rgba(255,255,255,.75)}
-.rating{display:flex;align-items:baseline;gap:14px}
-.rating b{font:500 64px/1 var(--display);letter-spacing:-.04em}
+.work figcaption{margin-top:14px;font-size:14px}
+.work figcaption span{display:block;color:var(--ink-3);font-size:13px}
 
-/* rfq tray */
-.tray{position:fixed;right:24px;bottom:24px;z-index:30;background:var(--ink);color:#fff;border-radius:14px;padding:14px 14px 14px 18px;display:flex;align-items:center;gap:18px;box-shadow:0 20px 40px -12px rgba(0,0,0,.35);transform:translateY(140%);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
-.tray.show{transform:none}
-.tray .th{display:flex}
-.tray .th span{width:36px;height:36px;border-radius:6px;background:var(--card) center/cover;border:2px solid var(--ink);margin-left:-10px}
-.tray .th span:first-child{margin-left:0}
-.tray small{display:block;color:#9d978e;font-size:11.5px}
-.tray .btn{height:38px;font-size:13px}
+/* bulk + reviews */
+.bulk{background:var(--soft);margin-top:96px;padding:72px 0}
+.bulk .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:0 32px;align-items:start}
+.bulk .t{grid-column:1 / span 5}
+.bulk h2{font:600 34px/1.15 var(--head);letter-spacing:-.02em;margin:12px 0 16px}
+.bulk .t p{color:var(--ink-2);margin-bottom:28px}
+.bulk ul{grid-column:7 / span 6;list-style:none;border-top:1px solid var(--line-2)}
+.bulk li{display:grid;grid-template-columns:220px 1fr;gap:24px;padding:18px 0;border-bottom:1px solid var(--line-2);font-size:14.5px}
+.bulk li b{font-weight:600}
+.bulk li span{color:var(--ink-2)}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;border-top:1px solid var(--ink)}
+.rev{padding-top:24px}
+.rev .stars{color:var(--accent);letter-spacing:2px;font-size:13px}
+.rev p{font-size:16px;line-height:1.55;margin:12px 0 16px}
+.rev small{font-size:13px;color:var(--ink-3)}
+
+/* contact */
+.contact{margin-top:96px;border-top:1px solid var(--line);padding:80px 0}
+.contact .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:0 32px}
+.contact .t{grid-column:1 / span 5}
+.contact h2{font:600 38px/1.1 var(--head);letter-spacing:-.025em;margin:12px 0 18px}
+.contact dl{margin-top:32px;display:grid;grid-template-columns:120px 1fr;row-gap:14px;font-size:14.5px}
+.contact dt{color:var(--ink-3)}
+.form{grid-column:7 / span 6;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f.full{grid-column:span 2}
+.f label{font-size:13px;color:var(--ink-2);font-weight:500}
+.f input,.f select,.f textarea{font:inherit;font-size:14.5px;border:1px solid var(--line-2);border-radius:6px;padding:0 14px;height:46px;background:#fff;color:var(--ink);outline:0}
+.f textarea{height:104px;padding:12px 14px;resize:vertical}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--ink)}
+.form .note{grid-column:span 2;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:13px;color:var(--ink-3)}
+footer{border-top:1px solid var(--line);padding:28px 0;font-size:13px;color:var(--ink-3)}
+footer .wrap{display:flex;justify-content:space-between}
+
+/* product sheet */
+.scrim{position:fixed;inset:0;background:rgba(18,18,18,.42);opacity:0;pointer-events:none;transition:opacity .2s;z-index:40}
+.sheet{position:fixed;top:0;right:0;bottom:0;width:min(1040px,100%);background:#fff;z-index:41;transform:translateX(100%);transition:transform .28s cubic-bezier(.2,.8,.2,1);display:grid;grid-template-columns:1fr 480px;overflow:hidden}
+body.open .scrim{opacity:1;pointer-events:auto}
+body.open .sheet{transform:none}
+body.open{overflow:hidden}
+.sheet .gal{background:var(--photo);position:relative;display:flex;flex-direction:column}
+.sheet .gal img{width:100%;flex:1;min-height:0;object-fit:contain}
+.sheet .gal .crumb{position:absolute;left:24px;top:22px;font-size:12.5px;color:var(--ink-2)}
+.sheet .pane{overflow:auto;padding:28px 36px 0;display:flex;flex-direction:column}
+.sheet .x{position:absolute;right:20px;top:18px;width:40px;height:40px;border-radius:6px;display:grid;place-items:center;border:1px solid var(--line);background:#fff;z-index:2}
+.sheet .x:hover{border-color:var(--ink)}
+.sheet .code{font-size:12.5px;color:var(--ink-3);margin-top:6px}
+.sheet h2{font:600 28px/1.15 var(--head);letter-spacing:-.02em;margin-top:6px;padding-right:48px}
+.sheet .desc{font-size:14.5px;color:var(--ink-2);margin-top:12px}
+.sheet .pr{display:flex;align-items:baseline;gap:8px;margin-top:18px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.sheet .pr b{font:600 24px/1 var(--head)}
+.sheet .pr small{font-size:12.5px;color:var(--ink-3)}
+.opt{padding:18px 0 0}
+.opt h5{font-size:13px;font-weight:500;color:var(--ink-2);margin-bottom:10px}
+.opt h5 b{font-weight:600;color:var(--ink)}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{height:38px;padding:0 14px;border:1px solid var(--line-2);border-radius:6px;font-size:13.5px;color:var(--ink-2)}
+.seg button:hover{border-color:var(--ink-2)}
+.seg button.on{border-color:var(--ink);color:var(--ink);background:var(--soft);font-weight:500}
+.spec{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:22px}
+.spec td{padding:9px 0;border-top:1px solid var(--line);vertical-align:top}
+.spec td:first-child{color:var(--ink-3);width:42%}
+.msg{margin-top:22px;background:var(--soft);border-radius:6px;padding:14px 16px;font-size:13px;color:var(--ink-2);white-space:pre-line;line-height:1.55}
+.msg b{display:block;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);margin-bottom:6px}
+.next{margin-top:22px;font-size:13px;color:var(--ink-2);display:grid;gap:8px}
+.next div{display:grid;grid-template-columns:22px 1fr}
+.next span{color:var(--accent);font-weight:600}
+.sheet .foot{position:sticky;bottom:0;background:#fff;border-top:1px solid var(--line);margin:28px -36px 0;padding:16px 36px 20px;display:grid;grid-template-columns:1fr auto;gap:10px}
+.sheet .foot .city{grid-column:span 2;display:flex;gap:10px;align-items:center;font-size:13px;color:var(--ink-2)}
+.sheet .foot .city input{flex:1;height:38px;border:1px solid var(--line-2);border-radius:6px;padding:0 12px;font:inherit;font-size:13.5px;outline:0}
+.sheet .foot .city input:focus{border-color:var(--ink)}
+
+/* mobile action bar */
+.mbar{display:none}
 
 
-/* ===== Figma-safe overrides: static 1440 frame, no pseudo-elements, no sticky/fixed, no transforms ===== */
-html{scroll-behavior:auto}
-body{width:1440px;min-width:1440px;margin:0}
+/* ===== Figma-safe overrides ===== */
+body{width:1440px;min-width:1440px;margin:0;padding:0}
 header{position:relative;top:auto}
 *,*::before,*::after{transition:none!important;animation:none!important}
-.util span+span::before,.logo i::after,.card .stock::before,.perks p::before,.tile.dark::after{content:none!important;display:none!important}
-.sep{font-style:normal;margin:0 12px;color:#4a4744}
-.logo-bar{position:absolute;left:8px;right:8px;bottom:8px;height:9px;background:#F2501F;border-radius:2px}
-.sdot{width:6px;height:6px;border-radius:50%;background:#2F9E5B;display:inline-block;flex:none}
-.stock.mto .sdot{background:#C9A227}
-.arr{color:#F2501F}
-.shade{position:absolute;left:0;top:0;width:100%;height:100%;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,0) 65%,rgba(0,0,0,.45) 100%);z-index:0}
-.depts .wrap,.tabs,.trust .wrap{overflow:visible}
-.index{columns:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(8,auto);grid-auto-flow:column;column-gap:48px}
-.index a .lead{transform:none;position:relative;top:-4px;border-bottom:1px dashed #CFCAC2}
-.quote{font:400 18px/1.4 "Inter Tight","Inter",sans-serif;letter-spacing:-.01em}
-h1{font-size:60.48px}
-h2{font-size:44px}
-.fld-t{overflow:hidden;text-overflow:ellipsis}
+.hero li::before{content:none!important;display:none!important}
+.dash{width:14px;height:1px;background:#121212;flex:none}
 </style>
 </head>
 <body>
 
-<div class="util mono">
+
+
+<div class="top">
   <div class="wrap">
-    <div><span>Manufacturer &amp; supplier since 2006</span><i class="sep">/</i><span>Deoria, Uttar Pradesh</span><i class="sep">/</i><span>GST registered</span><i class="sep">/</i><span>IndiaMART TrustSEAL</span></div>
-    <div class="r"><a href="#">Dealer login</a><a href="#">Catalogue 2026 (PDF, 18 MB)</a><a href="tel:07942598560">079425 98560</a></div>
+    <div class="l"><span>Manufacturer since 2006</span><span>GST registered</span><span>IndiaMART TrustSEAL</span></div>
+    <div class="r"><span>Mon–Sat, 9 am – 8 pm</span><span>Factory: Deoria, Uttar Pradesh</span></div>
   </div>
 </div>
 
 <header>
   <div class="wrap hdr">
-    <a class="logo" href="#"><i><span class="logo-bar"></span></i><span><b>New Kanpur</b> <em>Refrigeration</em></span></a>
-    <div class="search">
-      <div class="fld " style="box-sizing: border-box; padding: 0px; border: 0px; border-radius: 0px; background: transparent; font-family: Inter, system-ui, sans-serif; font-size: 15px; font-weight: 400; line-height: 23.25px; letter-spacing: normal; flex-grow: 1; flex-shrink: 1; min-width: 0px; margin: 0px; width: 453.25px; height: 23.25px; display: flex; align-items: center; justify-content: space-between; overflow: hidden; white-space: nowrap; color: rgb(140, 136, 129);"><span class="fld-t">Search 412 models by name, SKU or size — e.g. “6 ft sweet counter”</span></div>
-      <span class="k">Ctrl K</span>
-      <button>Search</button>
-    </div>
-    <div class="hdr-r">
-      <a class="btn" href="#rfq">RFQ list <span class="count" id="rfqCount" data-n="0">0</span></a>
-      <a class="btn solid" href="#rfq">Request a quote</a>
-    </div>
-  </div>
-  <nav class="depts">
-    <div class="wrap">
+    <a class="logo" href="#"><i><span></span></i><span>New Kanpur Refrigeration<small>Display counters &amp; kitchen equipment</small></span></a>
+    <nav class="main">
+      <a href="#products">Products</a>
       <a href="#industries">Industries</a>
-      <a href="#catalogue">Products<sup>412</sup></a>
-      <a href="#config">Variants</a>
-      <a href="#categories">All categories<sup>22</sup></a>
-      <a href="#process">Process</a>
-      <a href="#work">Work</a>
-      <a href="#trade">Bulk pricing</a>
-      <a href="#reviews">Reviews</a>
-      <span class="sp"></span>
-      <a href="#">Download catalogue (PDF) ↓</a>
-    </div>
-  </nav>
+      <a href="#ordering">How to order</a>
+      <a href="#work">Our work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <span class="sp"></span>
+    <a class="call" href="tel:+917942598560">Call or WhatsApp<b>079425 98560</b></a>
+    <a class="btn wa sm" href="#" data-wa="general"><svg class="wa-ico" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47a9.4 9.4 0 0 1 6.7 2.78 9.41 9.41 0 0 1 2.77 6.7c0 5.22-4.25 9.47-9.47 9.47m8.06-17.53A11.32 11.32 0 0 0 12.05.63C5.77.63.66 5.74.66 12.02c0 2.01.52 3.97 1.52 5.7L.56 23.63l6.04-1.58a11.4 11.4 0 0 0 5.45 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.34-8.06"></path></svg>WhatsApp us</a>
+  </div>
 </header>
 
-<!-- COVER -->
-<div class="cover">
-  <div class="wrap cover-grid">
-    <div>
-      <div class="vol mono"><span>Equipment catalogue</span><span class="muted">Vol. 07 — 2026</span></div>
-      <h1>Commercial kitchen &amp; display equipment, <span>built to your floor plan.</span></h1>
-      <p class="lede">412 models across 22 categories — every one made in our Deoria workshop, in the length, finish and cooling your shop needs. Order one counter or fit out forty outlets.</p>
-      <div class="cta-row">
-        <a class="btn solid" href="#catalogue">Browse the catalogue</a>
-        <a class="btn" href="#">Download PDF catalogue ↓</a>
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-txt">
+      <div class="label">Manufacturer · Deoria, Uttar Pradesh</div>
+      <h1>Display counters &amp; commercial kitchen equipment, made to your size.</h1>
+      <p class="lede">Factory-direct from our own workshop. 22 product categories for sweet shops, bakeries, restaurants and food stalls — delivered and installed across UP and Bihar.</p>
+      <div class="ctas">
+        <a class="btn dark" href="#products">View products</a>
+        <a class="btn wa" href="#" data-wa="general"><svg class="wa-ico" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47a9.4 9.4 0 0 1 6.7 2.78 9.41 9.41 0 0 1 2.77 6.7c0 5.22-4.25 9.47-9.47 9.47m8.06-17.53A11.32 11.32 0 0 0 12.05.63C5.77.63.66 5.74.66 12.02c0 2.01.52 3.97 1.52 5.7L.56 23.63l6.04-1.58a11.4 11.4 0 0 0 5.45 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.34-8.06"></path></svg>Enquire on WhatsApp</a>
       </div>
-      <div class="facts">
-        <div><b>20 yrs</b><small>building counters and kitchens</small></div>
-        <div><b>412</b><small>models, all made to size</small></div>
-        <div><b>10–21 d</b><small>typical lead time</small></div>
-        <div><b>4.3/5</b><small>from 18 verified buyers</small></div>
-      </div>
+      <ul>
+        <li><span class="dash"></span>Written GST quotation within one working day</li>
+        <li><span class="dash"></span>Drawing shared for approval before fabrication</li>
+        <li><span class="dash"></span>Delivery, installation and 1-year warranty included</li>
+      </ul>
     </div>
-    <div class="mosaic">
-      <a class="tile dark" href="#work"><img src="img/i-sweetshop.jpg" alt="Sweet shop fitted with NKR display counters"><span class="shade"></span><span class="tag">Installed · Gorakhpur, 2026</span><span class="cap"><span>24 ft sweet counter run</span><em>NKR-DC-301</em></span></a>
-      <a class="tile" href="#catalogue"><img src="img/p-sweet.jpg" alt="Three-shelf sweet display counter"><span class="tag">NKR-DC-301</span><span class="cap"><span>Sweet display counter</span><em>4–10 ft</em></span></a>
-      <a class="tile" href="#catalogue"><img src="img/p-range.jpg" alt="Three-burner gas range"><span class="tag">NKR-GR-3B</span><span class="cap"><span>Gas range</span><em>2–4 burner</em></span></a>
-    </div>
-  </div>
-
-  <div class="trust">
-    <div class="wrap">
-      <span class="mono muted">Trusted by 1,400+ food businesses across UP &amp; Bihar</span>
-      <span>IndiaMART TrustSEAL</span><span>GST registered</span><span>ISI-grade SS 304</span><span>Payment protected</span><span>1-year warranty</span>
+    <div class="hero-img">
+      <a href="#" data-open="NKR-DC-301"><img src="img/p-sweet.jpg" alt="Sweet display counter"><span>Sweet display counter</span></a>
+      <a href="#" data-open="NKR-BC-210"><img src="img/p-bakery.jpg" alt="Cake display counter"><span>Cake display counter</span></a>
+      <a href="#" data-open="NKR-WT-DS"><img src="img/p-table.jpg" alt="Double-bowl sink unit"><span>Double-bowl sink unit</span></a>
+      <a href="#" data-open="NKR-RC-2D"><img src="img/p-chiller.jpg" alt="Upright chiller"><span>Upright chiller</span></a>
     </div>
   </div>
 </div>
 
-<!-- 01 INDUSTRIES -->
+<div class="facts">
+  <div class="wrap">
+    <div><b>20 years</b><span>in fabrication</span></div>
+    <div><b>1,400+</b><span>shops and kitchens fitted</span></div>
+    <div><b>22</b><span>product categories</span></div>
+    <div><b>10–21 days</b><span>typical delivery</span></div>
+    <div><b>4.3 / 5</b><span>18 verified IndiaMART buyers</span></div>
+  </div>
+</div>
+
+<!-- PRODUCTS -->
+<section id="products">
+  <div class="wrap">
+    <div class="sh">
+      <div class="t"><div class="label">01 · Products</div><h2>Our products</h2></div>
+      <p>Open any product to see sizes, finishes and specifications. Choose what you need and send it to us on WhatsApp — we reply with photos, a drawing and the price.</p>
+    </div>
+    <div class="tabs" id="tabs">
+      <button class="on" data-c="all">All products</button>
+      <button data-c="display">Display counters</button>
+      <button data-c="cooking">Cooking</button>
+      <button data-c="baking">Baking</button>
+      <button data-c="cold">Refrigeration</button>
+      <button data-c="carts">Food carts</button>
+      <button data-c="prep">Prep &amp; washing</button>
+    </div>
+    <div class="grid" id="grid">
+<article class="card" data-cat="display" data-open="NKR-DC-301">
+  <div class="ph"><img src="img/p-sweet.jpg" alt="Three-shelf sweet display counter"></div>
+  <div class="code">NKR-DC-301</div>
+  <h3>Three-shelf sweet display counter</h3>
+  <div class="sizes">Length: 4 ft / 5 ft / 6 ft / 8 ft / 10 ft</div>
+  <div class="price"><b>From ₹9,000</b> <small>per running ft</small></div>
+  <div class="acts"><button class="btn" data-open="NKR-DC-301">View details</button><a class="btn wa" href="#" data-wa-code="NKR-DC-301" aria-label="Ask about Three-shelf sweet display counter on WhatsApp"><svg class="wa-ico" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47a9.4 9.4 0 0 1 6.7 2.78 9.41 9.41 0 0 1 2.77 6.7c0 5.22-4.25 9.47-9.47 9.47m8.06-17.53A11.32 11.32 0 0 0 12.05.63C5.77.63.66 5.74.66 12.02c0 2.01.52 3.97 1.52 5.7L.56 23.63l6.04-1.58a11.4 11.4 0 0 0 5.45 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.34-8.06"></path></svg></a></div>
+</article>
+<article class="card" data-cat="display" data-open="NKR-BC-210">
+  <div class="ph"><img src="img/p-bakery.jpg" alt="Curved-glass cake display counter"></div>
+  <div class="code">NKR-BC-210</div>
+  <h3>Curved-glass cake display counter</h3>
+  <div class="sizes">Length: 4 ft / 5 ft / 6 ft</div>
+  <div class="price"><b>From ₹8,000</b> <small>per running ft</small></div>
+  <div class="acts"><button class="btn" data-open="NKR-BC-210">View details</button><a class="btn wa" href="#" data-wa-code="NKR-BC-210" aria-label="Ask about Curved-glass cake display counter on WhatsApp"><svg class="wa-ico" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47a9.4 9.4 0 0 1 6.7 2.78 9.41 9.41 0 0 1 2.77 6.7c0 5.22-4.25 9.47-9.47 9.47m8.06-17.53A11.32 11.32 0 0 0 12.05.63C5.77.63.66 5.74.66 12.02c0 2.01.52 3.97 1.52 5.7L.56 23.63l6.04-1.58a11.4 11.4 0 0 0 5.45 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.34-8.06"></path></svg></a></div>
+</article>
+<article class="card" data-cat="cooking" data-open="NKR-GR-3B">
+  <div class="ph"><img src="img/p-range.jpg" alt="Three-burner commercial gas range"></div>
+  <div class="code">NKR-GR-3B</div>
+  <h3>Three-burner commercial gas range</h3>
+  <div class="sizes">Burners: 2 / 3 / 4</div>
+  <div class="price"><b>From ₹28,000</b> <small>ex-GST</small></div>
+  <div class="acts"><button class="btn" data-open="NKR-GR-3B">View details</button><a class="btn wa" href="#" data-wa-code="NKR-GR-3B" aria-label="Ask about Three-burner commercial gas range on WhatsApp"><svg class="wa-ico" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47a9.4 9.4 0 0 1 6.7 2.78 9.41 9.41 0 0 1 2.77 6.7c0 5.22-4.25 9.47-9.47 9.47m8.06-17.53A11.32 11.32 0 0 0 12.05.63C5.77.63.66 5.74.66 12.02c0 2.01.52 3.97 1.52 5.7L.56 23.63l6.04-1.58a11.4 11.4 0 0 0 5.45 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.34-8.06"></path></svg></a></div>
+</article>
+<article class="card" data-cat="baking" data-open="NKR-OV-DD2">
+  <div class="ph"><img src="img/p-oven.jpg" alt="Double-deck baking oven"></div>
+  <div class="code">NKR-OV-DD2</div>
+  <h3>Double-deck baking oven</h3>
+  <div class="sizes">Fuel: Gas / Electric</div>
+  <div class="price"><b>From ₹50,000</b> <small>ex-GST</small></div>
+  <div class="acts"><button class="btn" data-open="NKR-OV-DD2">View details</button><a class="btn wa" href="#" data-wa-code="NKR-OV-DD2" aria-label="Ask about Double-deck baking oven on WhatsApp"><svg class="wa-ico" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47a9.4 9.4 0 0 1 6.7 2.78 9.41 9.41 0 0 1 2.77 6.7c0 5.22-4.25 9.47-9.47 9.47m8.06-17.53A11.32 11.32 0 0 0 12.05.63C5.77.63.66 5.74.66 12.02c0 2.01.52 3.97 1.52 5.7L.56 23.63l6.04-1.58a11.4 11.4 0 0 0 5.45 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.34-8.06"></path></svg></a></div>
+</article>
+<article class="card" data-cat="carts" data-open="NKR-FC-120">
+  <div class="ph"><img src="img/p-chaat.jpg" alt="Chaat &amp; street-food counter"></div>
+  <div class="code">NKR-FC-120</div>
+  <h3>Chaat &amp; street-food counter</h3>
+  <div class="sizes">Length: 4 ft / 5 ft / 6 ft</div>
+  <div class="price"><b>From ₹38,000</b> <small>ex-GST</small></div>
+  <div class="acts"><button class="btn" data-open="NKR-FC-120">View details</button><a class="btn wa" href="#" data-wa-code="NKR-FC-120" aria-label="Ask about Chaat &amp; street-food counter on WhatsApp"><svg class="wa-ico" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47a9.4 9.4 0 0 1 6.7 2.78 9.41 9.41 0 0 1 2.77 6.7c0 5.22-4.25 9.47-9.47 9.47m8.06-17.53A11.32 11.32 0 0 0 12.05.63C5.77.63.66 5.74.66 12.02c0 2.01.52 3.97 1.52 5.7L.56 23.63l6.04-1.58a11.4 11.4 0 0 0 5.45 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.34-8.06"></path></svg></a></div>
+</article>
+<article class="card" data-cat="display" data-open="NKR-KA-150">
+  <div class="ph"><img src="img/p-korean.jpg" alt="Korean acrylic display counter"></div>
+  <div class="code">NKR-KA-150</div>
+  <h3>Korean acrylic display counter</h3>
+  <div class="sizes">Length: 4 ft / 6 ft / 8 ft</div>
+  <div class="price"><b>From ₹11,000</b> <small>per running ft</small></div>
+  <div class="acts"><button class="btn" data-open="NKR-KA-150">View details</button><a class="btn wa" href="#" data-wa-code="NKR-KA-150" aria-label="Ask about Korean acrylic display counter on WhatsApp"><svg class="wa-ico" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47a9.4 9.4 0 0 1 6.7 2.78 9.41 9.41 0 0 1 2.77 6.7c0 5.22-4.25 9.47-9.47 9.47m8.06-17.53A11.32 11.32 0 0 0 12.05.63C5.77.63.66 5.74.66 12.02c0 2.01.52 3.97 1.52 5.7L.56 23.63l6.04-1.58a11.4 11.4 0 0 0 5.45 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.34-8.06"></path></svg></a></div>
+</article>
+<article class="card" data-cat="cold" data-open="NKR-RC-2D">
+  <div class="ph"><img src="img/p-chiller.jpg" alt="Two-door upright chiller"></div>
+  <div class="code">NKR-RC-2D</div>
+  <h3>Two-door upright chiller</h3>
+  <div class="sizes">Doors: 2 / 3 / 4</div>
+  <div class="price"><b>From ₹62,000</b> <small>ex-GST</small></div>
+  <div class="acts"><button class="btn" data-open="NKR-RC-2D">View details</button><a class="btn wa" href="#" data-wa-code="NKR-RC-2D" aria-label="Ask about Two-door upright chiller on WhatsApp"><svg class="wa-ico" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47a9.4 9.4 0 0 1 6.7 2.78 9.41 9.41 0 0 1 2.77 6.7c0 5.22-4.25 9.47-9.47 9.47m8.06-17.53A11.32 11.32 0 0 0 12.05.63C5.77.63.66 5.74.66 12.02c0 2.01.52 3.97 1.52 5.7L.56 23.63l6.04-1.58a11.4 11.4 0 0 0 5.45 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.34-8.06"></path></svg></a></div>
+</article>
+<article class="card" data-cat="prep" data-open="NKR-WT-DS">
+  <div class="ph"><img src="img/p-table.jpg" alt="Double-bowl sink unit"></div>
+  <div class="code">NKR-WT-DS</div>
+  <h3>Double-bowl sink unit</h3>
+  <div class="sizes">Length: 4 ft / 5 ft / 6 ft</div>
+  <div class="price"><b>From ₹18,000</b> <small>ex-GST</small></div>
+  <div class="acts"><button class="btn" data-open="NKR-WT-DS">View details</button><a class="btn wa" href="#" data-wa-code="NKR-WT-DS" aria-label="Ask about Double-bowl sink unit on WhatsApp"><svg class="wa-ico" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47a9.4 9.4 0 0 1 6.7 2.78 9.41 9.41 0 0 1 2.77 6.7c0 5.22-4.25 9.47-9.47 9.47m8.06-17.53A11.32 11.32 0 0 0 12.05.63C5.77.63.66 5.74.66 12.02c0 2.01.52 3.97 1.52 5.7L.56 23.63l6.04-1.58a11.4 11.4 0 0 0 5.45 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.34-8.06"></path></svg></a></div>
+</article></div>
+    <div class="more">
+      <span>Showing 8 popular products. We build 22 categories in all sizes.</span>
+      <a class="btn" href="#categories">See all categories</a>
+    </div>
+  </div>
+</section>
+
+<!-- INDUSTRIES -->
 <section id="industries">
   <div class="wrap">
     <div class="sh">
-      <div><div class="eyebrow mono"><span class="dot"></span>01 &nbsp;Our clientele</div><h2>Built for every kind of food business.</h2></div>
-      <p>Tell us what you run. We recommend the right counters and equipment — sized to your shop, and priced per running foot so you can plan before you call.</p>
+      <div class="t"><div class="label">02 · Industries</div><h2>Who we build for</h2></div>
+      <p>We recommend the right counters and equipment for your type of business and the size of your shop.</p>
     </div>
     <div class="ind">
-      <a class="ic" href="#catalogue" data-go="display"><div class="ph"><img src="img/i-sweetshop.jpg" alt="Sweet shop interior"></div><div class="row"><span class="mono muted">01</span><span class="mono muted">96 models</span></div><h3>Sweet shops</h3><p>Display counters, Korean acrylic and chilled counters, freezers.</p><b>From ₹9,000 / ft <i>→</i></b></a>
-      <a class="ic" href="#catalogue" data-go="baking"><div class="ph"><img src="img/i-bakery.jpg" alt="Bakery interior"></div><div class="row"><span class="mono muted">02</span><span class="mono muted">71 models</span></div><h3>Bakeries &amp; cake shops</h3><p>Cake and pastry chillers, deck ovens, rack ovens, prep tables.</p><b>From ₹8,000 / ft <i>→</i></b></a>
-      <a class="ic" href="#catalogue" data-go="cooking"><div class="ph"><img src="img/i-kitchen.jpg" alt="Restaurant kitchen line"></div><div class="row"><span class="mono muted">03</span><span class="mono muted">118 models</span></div><h3>Restaurants &amp; hotels</h3><p>Full kitchen lines — ranges, tandoors, hoods, sinks and cold rooms.</p><b>From ₹28,000 <i>→</i></b></a>
-      <a class="ic" href="#catalogue" data-go="carts"><div class="ph"><img src="img/i-street.jpg" alt="Street food counter at dusk"></div><div class="row"><span class="mono muted">04</span><span class="mono muted">46 models</span></div><h3>Fast food &amp; street stalls</h3><p>Chaat, dosa, pav bhaji and shawarma counters, food carts.</p><b>From ₹38,000 <i>→</i></b></a>
+      <a href="#products" data-go="display"><div class="ph"><img src="img/p-korean.jpg" alt="Sweet shop display counter"></div><h3>Sweet shops</h3><p>Display counters, Korean acrylic counters, freezers</p><span class="go">View products →</span></a>
+      <a href="#products" data-go="baking"><div class="ph"><img src="img/p-oven.jpg" alt="Bakery deck oven"></div><h3>Bakeries &amp; cake shops</h3><p>Cake counters, deck ovens, prep tables</p><span class="go">View products →</span></a>
+      <a href="#products" data-go="cooking"><div class="ph"><img src="img/p-range.jpg" alt="Restaurant gas range"></div><h3>Restaurants &amp; hotels</h3><p>Gas ranges, tandoors, hoods, sinks, chillers</p><span class="go">View products →</span></a>
+      <a href="#products" data-go="carts"><div class="ph"><img src="img/p-chaat.jpg" alt="Chaat counter"></div><h3>Food stalls &amp; carts</h3><p>Chaat, dosa, pav bhaji and shawarma counters</p><span class="go">View products →</span></a>
     </div>
   </div>
 </section>
 
-<!-- 02 CATALOGUE -->
-<section id="catalogue">
-  <div class="wrap">
-    <div class="sh">
-      <div><div class="eyebrow mono"><span class="dot"></span>02 &nbsp;Our products</div><h2>The catalogue, in stock and made to size.</h2></div>
-      <p>Pick a category, choose the variant on any card and add it to your RFQ list. We reply with a written GST quotation within one working day.</p>
-    </div>
-    <div class="tabs" id="tabs">
-      <button class="on" data-c="all">All<sup>412</sup></button>
-      <button data-c="display">Display counters<sup>128</sup></button>
-      <button data-c="cooking">Cooking<sup>64</sup></button>
-      <button data-c="baking">Baking<sup>41</sup></button>
-      <button data-c="cold">Refrigeration<sup>57</sup></button>
-      <button data-c="carts">Food carts<sup>46</sup></button>
-      <button data-c="prep">Prep &amp; storage<sup>76</sup></button>
-      <span class="sp"></span>
-      <span class="mono muted" id="showing">8 featured of 412</span>
-    </div>
-    <div class="grid four" id="grid">
-<article class="card" data-cat="display">
-  <div class="ph"><img src="img/p-sweet.jpg" alt="Three-shelf sweet display counter"><span class="sku">NKR-DC-301</span><span class="stock "><span class="sdot"></span>Ready stock</span></div>
-  <div class="body">
-    <span class="cat">Display / Sweet</span>
-    <h3>Three-shelf sweet display counter</h3>
-    <span class="spec">8 mm glass · warm LED · chilled</span>
-    <div class="var"><button class="">4 ft</button><button class="on">5 ft</button><button class="">6 ft</button><button class="">8 ft</button><button class="more">+ custom</button></div>
-    <div class="meta"><span>MOQ 1</span><span>Lead 12–14 d</span><span>1 yr warranty</span></div>
-    <div class="foot"><div class="price"><b>₹9,000</b> <span class="muted" style="font-size:13px">/ ft</span><small>from, ex-GST</small></div><button class="add" data-i="0">+ Add to RFQ</button></div>
-  </div>
-</article>
-<article class="card" data-cat="display">
-  <div class="ph"><img src="img/p-bakery.jpg" alt="Curved-glass cake display counter"><span class="sku">NKR-BC-210</span><span class="stock "><span class="sdot"></span>Ready stock</span></div>
-  <div class="body">
-    <span class="cat">Display / Bakery</span>
-    <h3>Curved-glass cake display counter</h3>
-    <span class="spec">Fog-free curved glass · 2–8 °C</span>
-    <div class="var"><button class="">4 ft</button><button class="on">5 ft</button><button class="">6 ft</button><button class="more">+ custom</button></div>
-    <div class="meta"><span>MOQ 1</span><span>Lead 10–12 d</span><span>1 yr warranty</span></div>
-    <div class="foot"><div class="price"><b>₹8,000</b> <span class="muted" style="font-size:13px">/ ft</span><small>from, ex-GST</small></div><button class="add" data-i="1">+ Add to RFQ</button></div>
-  </div>
-</article>
-<article class="card" data-cat="cooking">
-  <div class="ph"><img src="img/p-range.jpg" alt="Three-burner commercial gas range"><span class="sku">NKR-GR-3B</span><span class="stock "><span class="sdot"></span>Ready stock</span></div>
-  <div class="body">
-    <span class="cat">Cooking / Ranges</span>
-    <h3>Three-burner commercial gas range</h3>
-    <span class="spec">SS 304 · cast-iron pan supports</span>
-    <div class="var"><button class="">2 B</button><button class="on">3 B</button><button class="">4 B</button><button class="more">+ custom</button></div>
-    <div class="meta"><span>MOQ 1</span><span>Lead 7 d</span><span>1 yr warranty</span></div>
-    <div class="foot"><div class="price"><b>₹28,000</b> <span class="muted" style="font-size:13px"></span><small>from, ex-GST</small></div><button class="add" data-i="2">+ Add to RFQ</button></div>
-  </div>
-</article>
-<article class="card" data-cat="baking">
-  <div class="ph"><img src="img/p-oven.jpg" alt="Double-deck baking oven"><span class="sku">NKR-OV-DD2</span><span class="stock mto"><span class="sdot"></span>Made to order</span></div>
-  <div class="body">
-    <span class="cat">Baking / Ovens</span>
-    <h3>Double-deck baking oven</h3>
-    <span class="spec">Gas or electric · 2 trays per deck</span>
-    <div class="var"><button class="on">Gas</button><button class="on">Elec.</button><button class="more">+ custom</button></div>
-    <div class="meta"><span>MOQ 1</span><span>Lead 14–18 d</span><span>1 yr warranty</span></div>
-    <div class="foot"><div class="price"><b>₹50,000</b> <span class="muted" style="font-size:13px"></span><small>from, ex-GST</small></div><button class="add" data-i="3">+ Add to RFQ</button></div>
-  </div>
-</article>
-<article class="card" data-cat="carts">
-  <div class="ph"><img src="img/p-chaat.jpg" alt="Chaat &amp; street-food counter"><span class="sku">NKR-FC-120</span><span class="stock "><span class="sdot"></span>Ready stock</span></div>
-  <div class="body">
-    <span class="cat">Food carts / Chaat</span>
-    <h3>Chaat &amp; street-food counter</h3>
-    <span class="spec">SS top · sneeze guard · storage</span>
-    <div class="var"><button class="">4 ft</button><button class="on">5 ft</button><button class="">6 ft</button><button class="more">+ custom</button></div>
-    <div class="meta"><span>MOQ 1</span><span>Lead 8–10 d</span><span>1 yr warranty</span></div>
-    <div class="foot"><div class="price"><b>₹38,000</b> <span class="muted" style="font-size:13px"></span><small>from, ex-GST</small></div><button class="add" data-i="4">+ Add to RFQ</button></div>
-  </div>
-</article>
-<article class="card" data-cat="display">
-  <div class="ph"><img src="img/p-korean.jpg" alt="Korean acrylic display counter"><span class="sku">NKR-KA-150</span><span class="stock mto"><span class="sdot"></span>Made to order</span></div>
-  <div class="body">
-    <span class="cat">Display / Korean</span>
-    <h3>Korean acrylic display counter</h3>
-    <span class="spec">Corian-look acrylic · backlit plinth</span>
-    <div class="var"><button class="">4 ft</button><button class="on">6 ft</button><button class="">8 ft</button><button class="more">+ custom</button></div>
-    <div class="meta"><span>MOQ 1</span><span>Lead 16–21 d</span><span>1 yr warranty</span></div>
-    <div class="foot"><div class="price"><b>₹11,000</b> <span class="muted" style="font-size:13px">/ ft</span><small>from, ex-GST</small></div><button class="add" data-i="5">+ Add to RFQ</button></div>
-  </div>
-</article>
-<article class="card" data-cat="cold">
-  <div class="ph"><img src="img/p-chiller.jpg" alt="Two-door upright reverse chiller"><span class="sku">NKR-RC-2D</span><span class="stock "><span class="sdot"></span>Ready stock</span></div>
-  <div class="body">
-    <span class="cat">Refrigeration / Upright</span>
-    <h3>Two-door upright reverse chiller</h3>
-    <span class="spec">1000 L · glass doors · −2 to 8 °C</span>
-    <div class="var"><button class="">2 D</button><button class="on">3 D</button><button class="">4 D</button><button class="more">+ custom</button></div>
-    <div class="meta"><span>MOQ 1</span><span>Lead 10 d</span><span>1 yr warranty</span></div>
-    <div class="foot"><div class="price"><b>₹62,000</b> <span class="muted" style="font-size:13px"></span><small>from, ex-GST</small></div><button class="add" data-i="6">+ Add to RFQ</button></div>
-  </div>
-</article>
-<article class="card" data-cat="prep">
-  <div class="ph"><img src="img/p-table.jpg" alt="Work table with double sink"><span class="sku">NKR-WT-DS</span><span class="stock "><span class="sdot"></span>Ready stock</span></div>
-  <div class="body">
-    <span class="cat">Prep / Work tables</span>
-    <h3>Work table with double sink</h3>
-    <span class="spec">16 g SS 304 · undershelf · backsplash</span>
-    <div class="var"><button class="">4 ft</button><button class="on">5 ft</button><button class="">6 ft</button><button class="more">+ custom</button></div>
-    <div class="meta"><span>MOQ 1</span><span>Lead 7 d</span><span>1 yr warranty</span></div>
-    <div class="foot"><div class="price"><b>₹18,000</b> <span class="muted" style="font-size:13px"></span><small>from, ex-GST</small></div><button class="add" data-i="7">+ Add to RFQ</button></div>
-  </div>
-</article></div>
-    <div class="loadmore">
-      <span class="mono muted">Prices ex-GST · MOQ 1 · delivery across UP, Bihar &amp; Jharkhand</span>
-      <a class="btn" href="#categories">See all 22 categories →</a>
-    </div>
-  </div>
-</section>
-
-<!-- CONFIGURATOR -->
-<section id="config">
-  <div class="wrap">
-    <div class="sh">
-      <div><div class="eyebrow mono"><span class="dot"></span>03 &nbsp;Variants</div><h2>Every model, in every variant.</h2></div>
-      <p>Configure length, finish and cooling, see the spec and the working price before you enquire. Anything outside these options — we build it too.</p>
-    </div>
-    <div class="config">
-      <div class="pv">
-        <img src="img/p-sweet.jpg" alt="Three-shelf sweet display counter" id="cfgImg">
-        <span class="sku mono">NKR-DC-301 · Configurable</span>
-        <div class="thumbs">
-          <span class="on" style="background-image:url(img/p-sweet.jpg)"></span>
-          <span style="background-image:url(img/p-bakery.jpg)"></span>
-          <span style="background-image:url(img/p-korean.jpg)"></span>
-        </div>
-      </div>
-      <div class="pane">
-        <div>
-          <div class="mono muted" style="margin-bottom:10px">Display counters / Sweet</div>
-          <h3>Three-shelf sweet display counter</h3>
-        </div>
-        <div class="opt" data-k="len">
-          <h5>Length <b id="vLen">6 ft</b></h5>
-          <div class="seg"><button data-v="4">4 ft</button><button data-v="5">5 ft</button><button data-v="6" class="on">6 ft</button><button data-v="8">8 ft</button><button data-v="10">10 ft</button></div>
-        </div>
-        <div class="opt" data-k="fin">
-          <h5>Frame finish <b id="vFin">Brushed SS 304</b></h5>
-          <div class="seg">
-            <button class="on" data-v="0" data-n="Brushed SS 304"><span class="sw" style="background:linear-gradient(135deg,#d9d9d6,#a9aaa7)"></span>Brushed SS</button>
-            <button data-v="1200" data-n="Gold PVD"><span class="sw" style="background:linear-gradient(135deg,#e3c98a,#b38b3e)"></span>Gold PVD</button>
-            <button data-v="1500" data-n="Matte black"><span class="sw" style="background:#222"></span>Matte black</button>
-          </div>
-        </div>
-        <div class="opt" data-k="cool">
-          <h5>Cooling <b id="vCool">Chilled 2–8 °C</b></h5>
-          <div class="seg">
-            <button data-v="-2500" data-n="Ambient">Ambient</button>
-            <button class="on" data-v="0" data-n="Chilled 2–8 °C">Chilled 2–8 °C</button>
-            <button data-v="1800" data-n="Chilled + front fog-free glass">Fog-free</button>
-          </div>
-        </div>
-        <table>
-          <tbody><tr><td>Shelves</td><td>3 × 8 mm toughened glass</td></tr>
-          <tr><td>Lighting</td><td>Warm 3000 K LED, per shelf</td></tr>
-          <tr><td>Compressor</td><td>Emerson / Kirloskar, R290</td></tr>
-          <tr><td>Dimensions</td><td id="vDim">1830 × 760 × 1350 mm</td></tr>
-          <tr><td>Lead time · Warranty</td><td>12–14 days · 1 year</td></tr>
-        </tbody></table>
-        <div class="total">
-          <div><small style="margin:0 0 6px">Working price, ex-GST</small><b id="vPrice">₹54,000</b></div>
-          <button class="btn accent" id="cfgAdd">Add to RFQ list</button>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- INDEX -->
+<!-- CATEGORIES -->
 <section id="categories">
   <div class="wrap">
     <div class="sh">
-      <div><div class="eyebrow mono"><span class="dot"></span>04 &nbsp;Full range</div><h2>All 22 product categories.</h2></div>
-      <p>The full range, indexed. Model counts include every standard size; custom builds are quoted separately.</p>
+      <div class="t"><div class="label">03 · Range</div><h2>All 22 product categories</h2></div>
+      <p>Every category is made in standard sizes and to order. Tap a category to ask about it on WhatsApp.</p>
     </div>
-    <div class="index" id="index"><a href="#catalogue"><span class="n">01</span>Display counters<span class="lead"></span><span class="c">44</span></a><a href="#catalogue"><span class="n">02</span>Sweet counters<span class="lead"></span><span class="c">31</span></a><a href="#catalogue"><span class="n">03</span>Bakery &amp; cake counters<span class="lead"></span><span class="c">24</span></a><a href="#catalogue"><span class="n">04</span>Korean acrylic counters<span class="lead"></span><span class="c">17</span></a><a href="#catalogue"><span class="n">05</span>Chaat &amp; street-food counters<span class="lead"></span><span class="c">22</span></a><a href="#catalogue"><span class="n">06</span>Food carts &amp; kiosks<span class="lead"></span><span class="c">24</span></a><a href="#catalogue"><span class="n">07</span>Gas cooking ranges<span class="lead"></span><span class="c">28</span></a><a href="#catalogue"><span class="n">08</span>Tandoors<span class="lead"></span><span class="c">9</span></a><a href="#catalogue"><span class="n">09</span>Dosa &amp; tawa plates<span class="lead"></span><span class="c">11</span></a><a href="#catalogue"><span class="n">10</span>Chinese wok ranges<span class="lead"></span><span class="c">16</span></a><a href="#catalogue"><span class="n">11</span>Deck ovens<span class="lead"></span><span class="c">14</span></a><a href="#catalogue"><span class="n">12</span>Rotary &amp; convection ovens<span class="lead"></span><span class="c">9</span></a><a href="#catalogue"><span class="n">13</span>Pizza ovens<span class="lead"></span><span class="c">6</span></a><a href="#catalogue"><span class="n">14</span>Upright chillers<span class="lead"></span><span class="c">19</span></a><a href="#catalogue"><span class="n">15</span>Deep freezers<span class="lead"></span><span class="c">21</span></a><a href="#catalogue"><span class="n">16</span>Visi coolers<span class="lead"></span><span class="c">17</span></a><a href="#catalogue"><span class="n">17</span>Ice-cream counters<span class="lead"></span><span class="c">12</span></a><a href="#catalogue"><span class="n">18</span>Work tables<span class="lead"></span><span class="c">23</span></a><a href="#catalogue"><span class="n">19</span>Sinks &amp; dishwash<span class="lead"></span><span class="c">18</span></a><a href="#catalogue"><span class="n">20</span>Exhaust hoods<span class="lead"></span><span class="c">15</span></a><a href="#catalogue"><span class="n">21</span>Storage racks<span class="lead"></span><span class="c">20</span></a><a href="#catalogue"><span class="n">22</span>Bain-marie &amp; hot cases<span class="lead"></span><span class="c">16</span></a></div>
+    <div class="cats" id="cats"><a href="#" data-wa-cat="Sweet display counters">Sweet display counters<span>31 models</span></a><a href="#" data-wa-cat="Bakery &amp; cake counters">Bakery &amp; cake counters<span>24 models</span></a><a href="#" data-wa-cat="Korean acrylic counters">Korean acrylic counters<span>17 models</span></a><a href="#" data-wa-cat="Display counters (general)">Display counters (general)<span>44 models</span></a><a href="#" data-wa-cat="Chaat &amp; street-food counters">Chaat &amp; street-food counters<span>22 models</span></a><a href="#" data-wa-cat="Food carts &amp; kiosks">Food carts &amp; kiosks<span>24 models</span></a><a href="#" data-wa-cat="Gas cooking ranges">Gas cooking ranges<span>28 models</span></a><a href="#" data-wa-cat="Chinese wok ranges">Chinese wok ranges<span>16 models</span></a><a href="#" data-wa-cat="Tandoors">Tandoors<span>9 models</span></a><a href="#" data-wa-cat="Dosa &amp; tawa plates">Dosa &amp; tawa plates<span>11 models</span></a><a href="#" data-wa-cat="Deck ovens">Deck ovens<span>14 models</span></a><a href="#" data-wa-cat="Rotary &amp; convection ovens">Rotary &amp; convection ovens<span>9 models</span></a><a href="#" data-wa-cat="Pizza ovens">Pizza ovens<span>6 models</span></a><a href="#" data-wa-cat="Upright chillers">Upright chillers<span>19 models</span></a><a href="#" data-wa-cat="Deep freezers">Deep freezers<span>21 models</span></a><a href="#" data-wa-cat="Visi coolers">Visi coolers<span>17 models</span></a><a href="#" data-wa-cat="Ice-cream counters">Ice-cream counters<span>12 models</span></a><a href="#" data-wa-cat="Work tables">Work tables<span>23 models</span></a><a href="#" data-wa-cat="Sinks &amp; dishwash units">Sinks &amp; dishwash units<span>18 models</span></a><a href="#" data-wa-cat="Exhaust hoods">Exhaust hoods<span>15 models</span></a><a href="#" data-wa-cat="Storage racks">Storage racks<span>20 models</span></a><a href="#" data-wa-cat="Bain-marie &amp; hot cases">Bain-marie &amp; hot cases<span>16 models</span></a></div>
   </div>
 </section>
 
-<!-- TRADE -->
-<section id="trade">
-  <div class="wrap trade">
-    <div>
-      <div class="eyebrow mono"><span class="dot"></span>05 &nbsp;For dealers, chains &amp; project buyers</div>
-      <h2>Better rates the more you fit out.</h2>
-      <p style="color:var(--ink-2);margin-top:18px;max-width:420px">Tiered pricing applies across the catalogue and mixes freely — counters, ranges and cold storage all count towards the same order.</p>
-    </div>
-    <div>
-      <div class="tiers">
-        <div><span class="mono muted">1–4 units</span><b>List</b><small>Standard quotation, 50% advance</small></div>
-        <div class="hl"><span class="mono">5–19 units</span><b>−8%</b><small>Plus free site measurement within 150 km</small></div>
-        <div><span class="mono muted">20+ units</span><b>−14%</b><small>Dedicated project manager, staged billing</small></div>
-      </div>
-      <div class="perks">
-        <p><span class="arr">→</span>GST invoice &amp; e-way bill on every order</p>
-        <p><span class="arr">→</span>Dispatch across UP, Bihar, Jharkhand &amp; Nepal border</p>
-        <p><span class="arr">→</span>Spares and service kept in stock for 7 years</p>
-        <p><span class="arr">→</span>Drawings shared for approval before fabrication</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PROCESS -->
-<div class="proc" id="process">
+<!-- HOW TO ORDER -->
+<section id="ordering">
   <div class="wrap">
     <div class="sh">
-      <div><div class="eyebrow mono" style="color:#9d978e"><span class="dot"></span>06 &nbsp;Process</div><h2>From your measurements to a fitted counter.</h2></div>
-      <p><span style="color:var(--accent)">One workshop</span> handles design, fabrication and delivery, so you deal with one team from start to finish.</p>
+      <div class="t"><div class="label">04 · How to order</div><h2>From enquiry to installation</h2></div>
+      <p>One workshop handles design, fabrication, delivery and fitting, so you deal with one team from start to finish.</p>
     </div>
     <div class="steps">
-      <div><div class="num">01</div><h4>Share your size</h4><p>Send your shop's length, width and a few photos on WhatsApp, or add models to your RFQ list.</p></div>
-      <div><div class="num">02</div><h4>Drawing &amp; quote</h4><p>Pick glass, shelves, lighting and cooling. We send a drawing and a written GST quotation.</p></div>
-      <div><div class="num">03</div><h4>Fabrication</h4><p>Built in our Deoria workshop, with progress photos at each stage.</p></div>
-      <div><div class="num">04</div><h4>Delivery &amp; fitting</h4><p>We deliver, install and commission on site — ready to use the same day.</p></div>
+      <div><div class="n">01</div><h4>Send your requirement</h4><p>Choose a product here or send your shop size and photos on WhatsApp.</p></div>
+      <div><div class="n">02</div><h4>Drawing &amp; quotation</h4><p>We share a drawing and a written GST quotation within one working day.</p></div>
+      <div><div class="n">03</div><h4>Fabrication</h4><p>Your order is built in our Deoria workshop, with progress photos on WhatsApp.</p></div>
+      <div><div class="n">04</div><h4>Delivery &amp; fitting</h4><p>We deliver, install and test on site. 1-year warranty and service support.</p></div>
     </div>
   </div>
-</div>
+</section>
 
-<!-- 06 WORK -->
+<!-- WORK -->
 <section id="work">
   <div class="wrap">
     <div class="sh">
-      <div><div class="eyebrow mono"><span class="dot"></span>07 &nbsp;Work</div><h2>Recent installations.</h2></div>
-      <p>A few of the counters, kitchens and stalls we have built for shops in the region — every one from the same catalogue models.</p>
+      <div class="t"><div class="label">05 · Our work</div><h2>Recent installations</h2></div>
+      <p>A few of the shops, bakeries and kitchens we have fitted in the region.</p>
     </div>
     <div class="work">
-      <figure><img src="img/i-sweetshop.jpg" alt="Sweet shop installation"><figcaption><span>Sweet shop · 24 ft counter run</span><span class="mono">Gorakhpur · NKR-DC-301</span></figcaption></figure>
-      <figure><img src="img/i-bakery.jpg" alt="Bakery installation"><figcaption><span>Cake studio</span><span class="mono">Deoria</span></figcaption></figure>
-      <figure><img src="img/i-street.jpg" alt="Street food counter"><figcaption><span>Chaat counter</span><span class="mono">Siwan</span></figcaption></figure>
-      <figure><img src="img/i-kitchen.jpg" alt="Restaurant kitchen line"><figcaption><span>Restaurant kitchen line · 6 ranges, hood, 4 tables</span><span class="mono">Patna · Turnkey</span></figcaption></figure>
+      <figure><div class="ph"><img src="img/i-sweetshop.jpg" alt="Sweet shop installation"></div><figcaption>Sweet shop — counters, racks and chillers<span>Gorakhpur · 24 ft counter run, fitted in 13 days</span></figcaption></figure>
+      <figure><div class="ph"><img src="img/i-bakery.jpg" alt="Bakery installation"></div><figcaption>Bakery — cake counter and deck oven<span>Deoria · supplied and installed</span></figcaption></figure>
     </div>
   </div>
 </section>
+
+<!-- BULK -->
+<div class="bulk">
+  <div class="wrap">
+    <div class="t">
+      <div class="label">06 · Dealers &amp; bulk orders</div>
+      <h2>Fitting out several outlets or supplying as a dealer?</h2>
+      <p>We work with distributors, hotel groups and project contractors. Send us your list and site details on WhatsApp for a combined quotation.</p>
+      <a class="btn wa" href="#" data-wa="bulk"><svg class="wa-ico" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47a9.4 9.4 0 0 1 6.7 2.78 9.41 9.41 0 0 1 2.77 6.7c0 5.22-4.25 9.47-9.47 9.47m8.06-17.53A11.32 11.32 0 0 0 12.05.63C5.77.63.66 5.74.66 12.02c0 2.01.52 3.97 1.52 5.7L.56 23.63l6.04-1.58a11.4 11.4 0 0 0 5.45 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.34-8.06"></path></svg>Send bulk enquiry</a>
+    </div>
+    <ul>
+      <li><b>Volume pricing</b><span>Better rates from 5 units, mixed across categories</span></li>
+      <li><b>Site measurement</b><span>Free within 150 km of Deoria for project orders</span></li>
+      <li><b>Billing</b><span>GST invoice and e-way bill on every order</span></li>
+      <li><b>Delivery area</b><span>Uttar Pradesh, Bihar, Jharkhand and nearby states</span></li>
+      <li><b>After-sales</b><span>Spares and service support for every model we make</span></li>
+    </ul>
+  </div>
+</div>
 
 <!-- REVIEWS -->
 <section id="reviews">
   <div class="wrap">
     <div class="sh">
-      <div><div class="eyebrow mono"><span class="dot"></span>08 &nbsp;Reviews</div><h2>Trusted by shop owners across the region.</h2></div>
-      <div class="rating"><b>4.3</b><span class="muted">/ 5 &nbsp;·&nbsp; 18 verified IndiaMART buyers</span></div>
+      <div class="t"><div class="label">07 · Reviews</div><h2>What our buyers say</h2></div>
+      <p>Rated 4.3 out of 5 by 18 verified buyers on IndiaMART.</p>
     </div>
     <div class="revs">
-      <div class="rev"><div class="quote">Two 8 ft sweet counters and a cake chiller, delivered and fitted in 13 days. Cooling is still perfect after a full summer.</div><small>Sweet shop owner · Gorakhpur</small></div>
-      <div class="rev"><div class="quote">They built the whole kitchen line for our second outlet from the same drawings. Same quality, better rate.</div><small>Restaurant group · Patna</small></div>
-      <div class="rev"><div class="quote">Clear quotation with GST, no surprises. The deck oven runs every day without a problem.</div><small>Bakery · Deoria</small></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>Two 8 ft sweet counters and a cake chiller, delivered and fitted in 13 days. Cooling is still perfect after a full summer.</p><small>Sweet shop owner, Gorakhpur</small></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>They built the whole kitchen line for our second outlet from the same drawings. Same quality, better rate.</p><small>Restaurant owner, Patna</small></div>
+      <div class="rev"><div class="stars">★★★★☆</div><p>Clear quotation with GST, no surprises. The deck oven runs every day without a problem.</p><small>Bakery owner, Deoria</small></div>
     </div>
   </div>
 </section>
 
-<!-- RFQ -->
-<div class="rfq" id="rfq">
-  <div class="wrap rfq-g">
-    <div>
-      <div class="mono muted" style="margin-bottom:18px"><span class="dot"></span>Request for quotation</div>
-      <h2>Send us your list. Get a GST quote in one working day.</h2>
-      <p style="color:var(--ink-2);margin-top:18px;max-width:420px">Or message the workshop directly on WhatsApp with photos of your space.</p>
-      <div class="cta-row" style="margin-top:24px"><a class="btn solid" href="#">WhatsApp the workshop</a><a class="btn" href="tel:07942598560">079425 98560</a></div>
+<!-- CONTACT -->
+<div class="contact" id="contact">
+  <div class="wrap">
+    <div class="t">
+      <div class="label">08 · Contact</div>
+      <h2>Tell us what you need</h2>
+      <p class="muted">Fill this in and tap send — it opens WhatsApp with your message ready, so you can attach photos of your shop.</p>
+      <dl>
+        <dt>Phone</dt><dd>079425 98560</dd>
+        <dt>WhatsApp</dt><dd>079425 98560</dd>
+        <dt>Factory</dt><dd>Deoria, Uttar Pradesh</dd>
+        <dt>Hours</dt><dd>Monday – Saturday, 9 am – 8 pm</dd>
+      </dl>
     </div>
-    <div class="form">
-      <div class="f"><label>Name</label><div class="fld " style="box-sizing: border-box; padding: 12px 14px; border-width: 1px; border-style: solid; border-color: rgb(207, 202, 194); border-radius: 6px; background-color: rgb(255, 255, 255); font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 400; line-height: 21.7px; letter-spacing: normal; flex-grow: 0; flex-shrink: 1; min-width: auto; margin: 0px; width: 357px; height: 47.6875px; display: flex; align-items: center; justify-content: space-between; overflow: hidden; white-space: nowrap; color: rgb(140, 136, 129);"><span class="fld-t">Your name</span></div></div>
-      <div class="f"><label>Business</label><div class="fld " style="box-sizing: border-box; padding: 12px 14px; border-width: 1px; border-style: solid; border-color: rgb(207, 202, 194); border-radius: 6px; background-color: rgb(255, 255, 255); font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 400; line-height: normal; letter-spacing: normal; flex-grow: 0; flex-shrink: 1; min-width: auto; margin: 0px; width: 357px; height: 45px; display: flex; align-items: center; justify-content: space-between; overflow: hidden; white-space: nowrap; color: rgb(0, 0, 0);"><span class="fld-t">Sweet shop</span><svg width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="#55524D" stroke-width="1.4" fill="none"></path></svg></div></div>
-      <div class="f"><label>Phone / WhatsApp</label><div class="fld " style="box-sizing: border-box; padding: 12px 14px; border-width: 1px; border-style: solid; border-color: rgb(207, 202, 194); border-radius: 6px; background-color: rgb(255, 255, 255); font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 400; line-height: 21.7px; letter-spacing: normal; flex-grow: 0; flex-shrink: 1; min-width: auto; margin: 0px; width: 357px; height: 47.6875px; display: flex; align-items: center; justify-content: space-between; overflow: hidden; white-space: nowrap; color: rgb(140, 136, 129);"><span class="fld-t">+91</span></div></div>
-      <div class="f"><label>City</label><div class="fld " style="box-sizing: border-box; padding: 12px 14px; border-width: 1px; border-style: solid; border-color: rgb(207, 202, 194); border-radius: 6px; background-color: rgb(255, 255, 255); font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 400; line-height: 21.7px; letter-spacing: normal; flex-grow: 0; flex-shrink: 1; min-width: auto; margin: 0px; width: 357px; height: 47.6875px; display: flex; align-items: center; justify-content: space-between; overflow: hidden; white-space: nowrap; color: rgb(140, 136, 129);"><span class="fld-t">e.g. Gorakhpur</span></div></div>
-      <div class="f full"><label>Items in your RFQ list</label><div class="fld " style="box-sizing: border-box; padding: 12px 14px; border-width: 1px; border-style: solid; border-color: rgb(207, 202, 194); border-radius: 6px; background-color: rgb(255, 255, 255); font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 400; line-height: 21.7px; letter-spacing: normal; flex-grow: 0; flex-shrink: 1; min-width: auto; margin: 0px; width: 728px; height: 91.0625px; display: flex; align-items: flex-start; justify-content: space-between; overflow: hidden; white-space: nowrap; color: rgb(140, 136, 129);"><span class="fld-t">Add models from the catalogue, or describe what you need</span></div></div>
-      <div class="f full" style="flex-direction:row;justify-content:space-between;align-items:center"><span class="mono muted">GSTIN optional · replies 9 am – 8 pm</span><button class="btn solid">Send RFQ</button></div>
+    <div class="form" id="enq">
+      <div class="f"><label for="eName">Your name</label><div style="box-sizing: border-box; padding: 0px 14px; border-width: 1px; border-style: solid; border-color: rgb(212, 212, 208); border-radius: 6px; background-color: rgb(255, 255, 255); font-family: Inter, system-ui, sans-serif; font-size: 14.5px; font-weight: 400; line-height: 23.2px; flex-grow: 0; flex-shrink: 1; margin: 0px; width: 304px; height: 46px; display: flex; align-items: center; justify-content: space-between; overflow: hidden; white-space: nowrap; color: rgb(134, 133, 127);"><span>Full name</span></div></div>
+      <div class="f"><label for="eCity">City</label><div style="box-sizing: border-box; padding: 0px 14px; border-width: 1px; border-style: solid; border-color: rgb(212, 212, 208); border-radius: 6px; background-color: rgb(255, 255, 255); font-family: Inter, system-ui, sans-serif; font-size: 14.5px; font-weight: 400; line-height: 23.2px; flex-grow: 0; flex-shrink: 1; margin: 0px; width: 304px; height: 46px; display: flex; align-items: center; justify-content: space-between; overflow: hidden; white-space: nowrap; color: rgb(134, 133, 127);"><span>e.g. Gorakhpur</span></div></div>
+      <div class="f full"><label for="eBiz">Type of business</label><div style="box-sizing: border-box; padding: 0px 14px; border-width: 1px; border-style: solid; border-color: rgb(212, 212, 208); border-radius: 6px; background-color: rgb(255, 255, 255); font-family: Inter, system-ui, sans-serif; font-size: 14.5px; font-weight: 400; line-height: normal; flex-grow: 0; flex-shrink: 1; margin: 0px; width: 624px; height: 46px; display: flex; align-items: center; justify-content: space-between; overflow: hidden; white-space: nowrap; color: rgb(18, 18, 18);"><span>Sweet shop</span><svg width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="#4F4F4C" stroke-width="1.4" fill="none"></path></svg></div></div>
+      <div class="f full"><label for="eNeed">What do you need?</label><div style="box-sizing: border-box; padding: 12px 14px; border-width: 1px; border-style: solid; border-color: rgb(212, 212, 208); border-radius: 6px; background-color: rgb(255, 255, 255); font-family: Inter, system-ui, sans-serif; font-size: 14.5px; font-weight: 400; line-height: 23.2px; flex-grow: 0; flex-shrink: 1; margin: 0px; width: 624px; height: 104px; display: flex; align-items: flex-start; justify-content: space-between; overflow: hidden; white-space: nowrap; color: rgb(134, 133, 127);"><span>e.g. 2 sweet counters, 6 ft each, chilled. Shop size 20 × 12 ft.</span></div></div>
+      <div class="note"><span>We reply on WhatsApp during working hours.</span><button class="btn wa" type="submit"><svg class="wa-ico" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47a9.4 9.4 0 0 1 6.7 2.78 9.41 9.41 0 0 1 2.77 6.7c0 5.22-4.25 9.47-9.47 9.47m8.06-17.53A11.32 11.32 0 0 0 12.05.63C5.77.63.66 5.74.66 12.02c0 2.01.52 3.97 1.52 5.7L.56 23.63l6.04-1.58a11.4 11.4 0 0 0 5.45 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.34-8.06"></path></svg>Send on WhatsApp</button></div>
     </div>
   </div>
 </div>
 
 <footer>
-  <div class="wrap"><span>© 2026 New Kanpur Refrigeration · Deoria, Uttar Pradesh</span><span class="mono">Catalogue Vol. 07 · prices ex-GST, indicative</span></div>
+  <div class="wrap"><span>© 2026 New Kanpur Refrigeration, Deoria, Uttar Pradesh</span><span>Prices shown are indicative and exclude GST</span></div>
 </footer>
+
+
+
+<!-- PRODUCT SHEET -->
 
 
 
