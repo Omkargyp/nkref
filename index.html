@@ -1,610 +1,869 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>New Kanpur Refrigeration — Display Counters &amp; Commercial Kitchen Equipment Manufacturer</title>
-<meta name="description" content="Manufacturer of sweet display counters, bakery counters, gas ranges, ovens and commercial kitchen equipment. Factory-direct from Deoria, UP. Made to size, delivered and installed across UP and Bihar.">
+<title>New Kanpur Refrigeration, display counters and commercial kitchens made to measure in Deoria</title>
+<meta name="description" content="Steel counters, ranges and ovens for sweet shops, bakeries, restaurants and food stalls, built to size in Deoria for Uttar Pradesh and Bihar.">
+<meta name="theme-color" content="#F6F2EC">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/h-sweet.jpg" fetchpriority="high">
+<script>document.documentElement.classList.add('js');</script>
 <style>
-:root{
-  --bg:#FFFFFF; --soft:#F6F6F4; --photo:#E2E2E2; --line:#E5E5E2; --line-2:#D4D4D0;
-  --ink:#121212; --ink-2:#4F4F4C; --ink-3:#86857F;
-  --accent:#E8501F; --wa:#15803D; --wa-h:#116B33;
-  --sans:"Inter",system-ui,sans-serif; --head:"Inter Tight","Inter",sans-serif;
-  --wrap:1280px; --gut:40px;
+/* Hallmark · job: enquire (the buy anatomy, the request in the hero and at the close) · shape: Spec Sheet, custom order: the counter as a Poster, the owner's figures, the range as cards, the steps on the band, the categories by family, the fit-outs, the questions, the request again · genre: modern-minimal · theme: Terrazzo, off-white (deal: manual, no Node on this machine) · redesign: full
+ * hero: Poster · nav: a glass strip floating over the hero, wordmark left, links in the middle, the phone and one action right · footer: mast, the wordmark large over the links · imagery: the owner's studio shots (1 wide in the hero, 8 square in cards), 2 installation pictures as stand-ins in slots · signature: one sweet counter alone on its warm studio sweep, its code, glass and price held back until you point at it
+ * axes: light/grotesk-sans/warm · posture: restrained · brand: the orange in the logo kept as the accent · type: Inter Tight and Inter at the user's request, JetBrains Mono for codes only · contrast: judged · fold: judged · sloplint: not run, Node is not installed · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R5 V4 · weakest: S, studio renders could sell any fabricator; every head and figure now carries a fact only this workshop has (Deoria, UP and Bihar, 2006, the owner's own prices) and nothing the owner did not say */
+/* Hallmark · hero-review: in-thread (subagents are not used in this session) · finish-review: in-thread · see the handoff */
+/* Hallmark · waive 1 · Inter Tight heads over Inter text · the counter maker asked for Inter Tight headings and Inter body on this page in the previous round */
+/* Hallmark · user override · glass on the nav strip and the hover card although modern-minimal refuses glass: the counter maker asked for glass overlays and the reference shows a frosted nav over the photograph */
+/* Hallmark · user override · type sits on the hero photograph's empty sand half although Terrazzo keeps type off photographs: the user's reference puts the headline on the image */
+/* Hallmark · user override · no borders and nothing sharp: rounded surfaces, pill controls and soft shadows replace Terrazzo's square ink rules and hard offsets, at the counter maker's request */
+/* Hallmark · user override · orange carries the headline's last words, every primary button, the trust ticks and the step numbers: the counter maker asked for the orange accent to show, and for a flat grid of the 22 categories in place of family cards */
+/* Hallmark · dropped "1,400+ shops fitted", the three quotes, model counts per category, "GST quote in 24 hours", "10 to 21 days", compressor brands, steel gauge and warranty years · 46a: none of these came from the owner */
+:root {
+  color-scheme: light;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.125rem;
+  --text-display: clamp(2.625rem, 4.4vw + 0.75rem, 5.25rem);
+  --text-section: clamp(2rem, 2.4vw + 1rem, 3.25rem);
+  --text-figure: clamp(2.75rem, 3.2vw + 1rem, 4.25rem);
+  --text-title: clamp(1.125rem, 0.6vw + 0.9rem, 1.5rem);
+  --text-lead: clamp(1.0625rem, 0.4vw + 0.95rem, 1.3125rem);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1); --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --dur-micro: 120ms; --dur-short: 200ms; --dur-long: 420ms;
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500;
+  --nav-h: 80px;
+
+  --color-paper: oklch(96% 0.009 82); --color-paper-2: oklch(92.5% 0.012 82); --color-paper-3: oklch(87.5% 0.014 80);
+  --color-plate: oklch(99.5% 0.003 82);
+  --color-photo: #F1E9DE;
+  --color-ink: oklch(17% 0.008 55); --color-ink-2: oklch(28% 0.008 55); --color-muted: oklch(45% 0.012 60);
+  --color-rule: oklch(82% 0.012 80);
+  --color-band: oklch(23% 0.018 48);
+  --color-on-ink: oklch(95% 0.01 80); --color-on-ink-muted: oklch(78% 0.014 75); --color-rule-on-ink: oklch(36% 0.016 50);
+  --color-accent: #E8501F; --color-signal: oklch(51% 0.17 37); --color-accent-soft: oklch(92% 0.035 50); --color-focus: oklch(53% 0.19 37);
+  --color-cta: #CF4519; --color-cta-hover: #B23A12; --color-on-cta: oklch(99.5% 0.003 82);
+  --shadow-cta: 0 12px 24px -12px oklch(58% 0.19 40 / 0.65);
+  --shadow-up: 0 -12px 24px -16px oklch(30% 0.02 55 / 0.25);
+  --mask-solid: #000;
+  --color-wa: #25D366; --color-wa-ink: oklch(42% 0.11 152); --color-wa-soft: oklch(95% 0.035 152);
+  --color-glass: oklch(98.5% 0.006 80 / 0.62); --color-glass-line: oklch(100% 0 0 / 0.7); --color-scrim: oklch(17% 0.008 55 / 0.42);
+  --color-error: oklch(50% 0.19 27);
+
+  --font-display: "Inter Tight", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: "JetBrains Mono", ui-monospace, monospace;
+  --rule-hair: 1px; --rule-bar: 2px;
+  --radius-sm: 12px; --radius-md: 18px; --radius-lg: 24px; --radius-xl: 32px; --radius-pill: 999px;
+  --shadow-card: 0 1px 2px oklch(30% 0.02 55 / 0.06), 0 14px 32px -20px oklch(30% 0.02 55 / 0.28);
+  --shadow-card-hover: 0 2px 4px oklch(30% 0.02 55 / 0.06), 0 26px 48px -24px oklch(30% 0.02 55 / 0.34);
+  --shadow-card-press: 0 1px 2px oklch(30% 0.02 55 / 0.08), 0 8px 20px -14px oklch(30% 0.02 55 / 0.3);
+  --shadow-float: 0 24px 48px -24px oklch(30% 0.02 55 / 0.35);
+  --tracking-display: -0.035em;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--ink);font:400 15px/1.6 var(--sans);-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1}
-img{display:block;max-width:100%}
-a{color:inherit;text-decoration:none}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-.wrap{max-width:calc(var(--wrap) + var(--gut)*2);margin:0 auto;padding:0 var(--gut)}
-.label{font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
-.muted{color:var(--ink-3)}
-.wa-ico{width:18px;height:18px;flex:none}
 
-/* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:46px;padding:0 22px;border-radius:6px;font:500 14.5px/1 var(--sans);border:1px solid var(--line-2);background:#fff;white-space:nowrap;transition:background .15s,border-color .15s,color .15s}
-.btn:hover{border-color:var(--ink)}
-.btn.dark{background:var(--ink);border-color:var(--ink);color:#fff}
-.btn.dark:hover{background:#000}
-.btn.wa{background:var(--wa);border-color:var(--wa);color:#fff}
-.btn.wa:hover{background:var(--wa-h);border-color:var(--wa-h)}
-.btn.sm{height:38px;padding:0 14px;font-size:13.5px}
-.btn.block{width:100%}
+/* ===== Base ===== */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + var(--space-md)); }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; caret-color: var(--color-accent); }
+::selection { background: color-mix(in oklab, var(--color-accent) 25%, transparent); }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: 600; font-synthesis: none; letter-spacing: var(--tracking-display); line-height: 1.04; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h1 { font-size: var(--text-display); max-width: 14ch; line-height: 1; }
+h2 { font-size: var(--text-section); max-width: 20ch; }
+h3 { font-size: var(--text-title); letter-spacing: -0.02em; line-height: 1.2; }
+p, ul, ol, dl, dd, figure { margin: 0; }
+p { text-wrap: pretty; }
+ul, ol { padding: 0; list-style: none; }
+img { max-width: 100%; height: auto; display: block; }
+svg { display: block; flex-shrink: 0; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+[hidden] { display: none !important; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.lead { font-size: var(--text-lead); line-height: 1.45; color: var(--color-ink-2); max-width: 46ch; }
+.code { font-family: var(--font-outlier); font-weight: 500; font-size: var(--text-sm); font-variant-numeric: tabular-nums; color: var(--color-signal); letter-spacing: 0; white-space: nowrap; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: var(--space-md); top: calc(-1 * var(--space-3xl)); z-index: var(--z-toast); padding: var(--space-xs) var(--space-md); background: var(--color-ink); color: var(--color-paper); }
+.skip:focus-visible { top: var(--space-md); }
+[data-slot] { position: relative; overflow: hidden; background: var(--color-paper-2); }
 
-/* top bar + header */
-.top{border-bottom:1px solid var(--line);font-size:12.5px;color:var(--ink-2)}
-.top .wrap{display:flex;justify-content:space-between;height:38px;align-items:center}
-.top .l,.top .r{display:flex;gap:28px}
-header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
-.hdr{display:flex;align-items:center;height:76px;gap:48px}
-.logo{display:flex;align-items:center;gap:12px;font:600 18px/1.1 var(--head);letter-spacing:-.01em}
-.logo i{width:36px;height:36px;border-radius:7px;background:var(--ink);position:relative;flex:none}
-.logo i span{position:absolute;left:8px;right:8px;bottom:8px;height:9px;background:var(--accent);border-radius:2px}
-.logo small{display:block;font:400 11.5px/1.3 var(--sans);color:var(--ink-3);letter-spacing:0;margin-top:2px}
-nav.main{display:flex;gap:30px;font-size:14.5px;color:var(--ink-2)}
-nav.main a:hover{color:var(--ink)}
-.hdr .sp{flex:1}
-.hdr .call{font-size:14px;color:var(--ink-2);text-align:right;line-height:1.3}
-.hdr .call b{display:block;color:var(--ink);font-weight:600;font-size:15px}
-
-/* hero */
-.hero{padding:64px 0 72px;border-bottom:1px solid var(--line)}
-.hero .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:0 32px;align-items:center}
-.hero-txt{grid-column:1 / span 5}
-.hero h1{font:600 52px/1.05 var(--head);letter-spacing:-.03em;margin:18px 0 22px}
-.hero p.lede{font-size:17px;color:var(--ink-2);max-width:470px}
-.hero .ctas{display:flex;gap:12px;margin-top:32px}
-.hero ul{list-style:none;margin-top:36px;display:grid;gap:10px;font-size:14px;color:var(--ink-2)}
-.hero li{display:flex;gap:12px;align-items:center}
-.hero li::before{content:"";width:14px;height:1px;background:var(--ink)}
-.hero-img{grid-column:7 / span 6;display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.hero-img a{background:var(--photo);border-radius:6px;overflow:hidden;position:relative;aspect-ratio:1/1}
-.hero-img img{width:100%;height:100%;object-fit:cover}
-.hero-img span{position:absolute;left:14px;bottom:12px;font-size:12.5px;color:var(--ink-2)}
-
-/* facts */
-.facts{border-bottom:1px solid var(--line)}
-.facts .wrap{display:grid;grid-template-columns:repeat(5,1fr)}
-.facts div{padding:26px 0 26px 24px;border-left:1px solid var(--line)}
-.facts div:first-child{border-left:0;padding-left:0}
-.facts b{display:block;font:600 24px/1.1 var(--head);letter-spacing:-.02em}
-.facts span{font-size:13px;color:var(--ink-3)}
-
-/* sections */
-section{padding:96px 0 0}
-.sh{display:grid;grid-template-columns:repeat(12,1fr);gap:0 32px;align-items:end;margin-bottom:40px}
-.sh .t{grid-column:1 / span 6}
-.sh .t h2{font:600 38px/1.1 var(--head);letter-spacing:-.025em;margin-top:12px}
-.sh p{grid-column:8 / span 5;color:var(--ink-2)}
-
-/* catalogue */
-.tabs{display:flex;gap:28px;border-bottom:1px solid var(--line);margin-bottom:32px}
-.tabs button{padding:0 0 14px;font-size:14.5px;color:var(--ink-3);border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap}
-.tabs button span{font-size:12px;margin-left:6px;color:var(--ink-3)}
-.tabs button:hover{color:var(--ink)}
-.tabs button.on{color:var(--ink);border-color:var(--ink);font-weight:500}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:40px 24px}
-.card{display:flex;flex-direction:column;cursor:pointer}
-.card .ph{background:var(--photo);aspect-ratio:1/1;border-radius:6px;overflow:hidden}
-.card .ph img{width:100%;height:100%;object-fit:cover}
-.card .code{font-size:12px;color:var(--ink-3);margin-top:16px}
-.card h3{font:600 17px/1.3 var(--head);letter-spacing:-.01em;margin-top:4px}
-.card .sizes{font-size:13.5px;color:var(--ink-2);margin-top:6px}
-.card .price{font-size:14px;margin-top:10px}
-.card .price b{font-weight:600}
-.card .price small{color:var(--ink-3);font-size:12.5px}
-.card .acts{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:16px}
-.card .acts .btn{height:40px;font-size:13.5px}
-.card .acts .btn.wa{width:40px;padding:0}
-.card:hover h3{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
-.card[hidden]{display:none}
-.more{display:flex;justify-content:space-between;align-items:center;margin-top:48px;padding-top:24px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-2)}
-
-/* industries */
-.ind{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
-.ind a{display:flex;flex-direction:column}
-.ind .ph{aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:var(--photo)}
-.ind img{width:100%;height:100%;object-fit:cover}
-.ind h3{font:600 17px/1.3 var(--head);margin-top:16px}
-.ind p{font-size:13.5px;color:var(--ink-2);margin-top:4px}
-.ind .go{font-size:13.5px;margin-top:10px;font-weight:500}
-.ind a:hover .go{text-decoration:underline;text-underline-offset:3px}
-
-/* categories */
-.cats{display:grid;grid-template-columns:repeat(4,1fr);column-gap:32px;border-top:1px solid var(--ink)}
-.cats a{display:flex;justify-content:space-between;align-items:center;height:52px;border-bottom:1px solid var(--line);font-size:14.5px}
-.cats a span{font-size:13px;color:var(--ink-3)}
-.cats a:hover{color:var(--accent)}
-
-/* how ordering works */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;border-top:1px solid var(--ink)}
-.steps div{padding-top:24px}
-.steps .n{font:600 14px/1 var(--head);color:var(--accent)}
-.steps h4{font:600 18px/1.3 var(--head);margin:14px 0 8px}
-.steps p{font-size:14px;color:var(--ink-2)}
-
-/* work */
-.work{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
-.work figure{display:flex;flex-direction:column}
-.work .ph{aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:var(--photo)}
-.work img{width:100%;height:100%;object-fit:cover}
-.work figcaption{margin-top:14px;font-size:14px}
-.work figcaption span{display:block;color:var(--ink-3);font-size:13px}
-
-/* bulk + reviews */
-.bulk{background:var(--soft);margin-top:96px;padding:72px 0}
-.bulk .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:0 32px;align-items:start}
-.bulk .t{grid-column:1 / span 5}
-.bulk h2{font:600 34px/1.15 var(--head);letter-spacing:-.02em;margin:12px 0 16px}
-.bulk .t p{color:var(--ink-2);margin-bottom:28px}
-.bulk ul{grid-column:7 / span 6;list-style:none;border-top:1px solid var(--line-2)}
-.bulk li{display:grid;grid-template-columns:220px 1fr;gap:24px;padding:18px 0;border-bottom:1px solid var(--line-2);font-size:14.5px}
-.bulk li b{font-weight:600}
-.bulk li span{color:var(--ink-2)}
-.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;border-top:1px solid var(--ink)}
-.rev{padding-top:24px}
-.rev .stars{color:var(--accent);letter-spacing:2px;font-size:13px}
-.rev p{font-size:16px;line-height:1.55;margin:12px 0 16px}
-.rev small{font-size:13px;color:var(--ink-3)}
-
-/* contact */
-.contact{margin-top:96px;border-top:1px solid var(--line);padding:80px 0}
-.contact .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:0 32px}
-.contact .t{grid-column:1 / span 5}
-.contact h2{font:600 38px/1.1 var(--head);letter-spacing:-.025em;margin:12px 0 18px}
-.contact dl{margin-top:32px;display:grid;grid-template-columns:120px 1fr;row-gap:14px;font-size:14.5px}
-.contact dt{color:var(--ink-3)}
-.form{grid-column:7 / span 6;display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.f{display:flex;flex-direction:column;gap:6px}
-.f.full{grid-column:span 2}
-.f label{font-size:13px;color:var(--ink-2);font-weight:500}
-.f input,.f select,.f textarea{font:inherit;font-size:14.5px;border:1px solid var(--line-2);border-radius:6px;padding:0 14px;height:46px;background:#fff;color:var(--ink);outline:0}
-.f textarea{height:104px;padding:12px 14px;resize:vertical}
-.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--ink)}
-.form .note{grid-column:span 2;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:13px;color:var(--ink-3)}
-footer{border-top:1px solid var(--line);padding:28px 0;font-size:13px;color:var(--ink-3)}
-footer .wrap{display:flex;justify-content:space-between}
-
-/* product sheet */
-.scrim{position:fixed;inset:0;background:rgba(18,18,18,.42);opacity:0;pointer-events:none;transition:opacity .2s;z-index:40}
-.sheet{position:fixed;top:0;right:0;bottom:0;width:min(1040px,100%);background:#fff;z-index:41;transform:translateX(100%);transition:transform .28s cubic-bezier(.2,.8,.2,1);display:grid;grid-template-columns:1fr 480px;overflow:hidden}
-body.open .scrim{opacity:1;pointer-events:auto}
-body.open .sheet{transform:none}
-body.open{overflow:hidden}
-.sheet .gal{background:var(--photo);position:relative;display:flex;flex-direction:column}
-.sheet .gal img{width:100%;flex:1;min-height:0;object-fit:contain}
-.sheet .gal .crumb{position:absolute;left:24px;top:22px;font-size:12.5px;color:var(--ink-2)}
-.sheet .pane{overflow:auto;padding:28px 36px 0;display:flex;flex-direction:column}
-.sheet .x{position:absolute;right:20px;top:18px;width:40px;height:40px;border-radius:6px;display:grid;place-items:center;border:1px solid var(--line);background:#fff;z-index:2}
-.sheet .x:hover{border-color:var(--ink)}
-.sheet .code{font-size:12.5px;color:var(--ink-3);margin-top:6px}
-.sheet h2{font:600 28px/1.15 var(--head);letter-spacing:-.02em;margin-top:6px;padding-right:48px}
-.sheet .desc{font-size:14.5px;color:var(--ink-2);margin-top:12px}
-.sheet .pr{display:flex;align-items:baseline;gap:8px;margin-top:18px;padding-bottom:22px;border-bottom:1px solid var(--line)}
-.sheet .pr b{font:600 24px/1 var(--head)}
-.sheet .pr small{font-size:12.5px;color:var(--ink-3)}
-.opt{padding:18px 0 0}
-.opt h5{font-size:13px;font-weight:500;color:var(--ink-2);margin-bottom:10px}
-.opt h5 b{font-weight:600;color:var(--ink)}
-.seg{display:flex;flex-wrap:wrap;gap:8px}
-.seg button{height:38px;padding:0 14px;border:1px solid var(--line-2);border-radius:6px;font-size:13.5px;color:var(--ink-2)}
-.seg button:hover{border-color:var(--ink-2)}
-.seg button.on{border-color:var(--ink);color:var(--ink);background:var(--soft);font-weight:500}
-.spec{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:22px}
-.spec td{padding:9px 0;border-top:1px solid var(--line);vertical-align:top}
-.spec td:first-child{color:var(--ink-3);width:42%}
-.msg{margin-top:22px;background:var(--soft);border-radius:6px;padding:14px 16px;font-size:13px;color:var(--ink-2);white-space:pre-line;line-height:1.55}
-.msg b{display:block;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);margin-bottom:6px}
-.next{margin-top:22px;font-size:13px;color:var(--ink-2);display:grid;gap:8px}
-.next div{display:grid;grid-template-columns:22px 1fr}
-.next span{color:var(--accent);font-weight:600}
-.sheet .foot{position:sticky;bottom:0;background:#fff;border-top:1px solid var(--line);margin:28px -36px 0;padding:16px 36px 20px;display:grid;grid-template-columns:1fr auto;gap:10px}
-.sheet .foot .city{grid-column:span 2;display:flex;gap:10px;align-items:center;font-size:13px;color:var(--ink-2)}
-.sheet .foot .city input{flex:1;height:38px;border:1px solid var(--line-2);border-radius:6px;padding:0 12px;font:inherit;font-size:13.5px;outline:0}
-.sheet .foot .city input:focus{border-color:var(--ink)}
-
-/* mobile action bar */
-.mbar{display:none}
-
-@media (max-width:1080px){
-  :root{--gut:24px}
-  nav.main,.hdr .call{display:none}
-  .hero .wrap,.sh,.bulk .wrap,.contact .wrap{grid-template-columns:1fr}
-  .hero-txt,.hero-img,.sh .t,.sh p,.bulk .t,.bulk ul,.contact .t,.form{grid-column:auto}
-  .hero-img{margin-top:40px}
-  .sh p{margin-top:12px}
-  .bulk ul,.form{margin-top:32px}
-  .grid,.ind{grid-template-columns:repeat(2,1fr)}
-  .cats{grid-template-columns:repeat(2,1fr)}
-  .steps{grid-template-columns:1fr 1fr}
-  .facts .wrap{grid-template-columns:repeat(3,1fr)}
-  .facts div:nth-child(4){border-left:0;padding-left:0}
-  .sheet{grid-template-columns:1fr;overflow:auto;width:100%}
-  .sheet .gal{height:46vh;flex:none}
-  .sheet .pane{overflow:visible}
+/* ===== Buttons: square, ink, one primary per view ===== */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 48px; padding: 0 var(--space-lg); border: 0; border-radius: var(--radius-pill); font: 500 var(--text-md)/1 var(--font-body); white-space: nowrap; text-decoration: none; cursor: pointer;
+  transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:active { transform: scale(0.97); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.btn:disabled, .btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; transform: none; }
+.btn[aria-busy="true"] { cursor: progress; }
+.btn--primary { background: var(--color-cta); color: var(--color-on-cta); font-weight: 600; box-shadow: var(--shadow-cta); }
+.btn--line { background: var(--color-paper-2); color: var(--color-ink); }
+.btn--wa { background: var(--color-plate); color: var(--color-ink); box-shadow: var(--shadow-card); padding-left: var(--space-2xs); }
+.btn--wa .disc { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--color-wa); color: var(--color-plate); transition: transform var(--dur-short) var(--ease-out); }
+.btn--wa .disc svg { width: 18px; height: 18px; }
+.btn--sm { min-height: 44px; padding: 0 var(--space-md); font-size: var(--text-sm); }
+.btn--wa.btn--sm { padding-left: var(--space-2xs); }
+.btn--wa.btn--sm .disc { width: 36px; height: 36px; }
+@media (hover: hover) and (pointer: fine) {
+  .btn--primary:hover { background: var(--color-cta-hover); }
+  .btn--line:hover { color: var(--color-signal); background: var(--color-accent-soft); }
+  .btn--wa:hover { background: var(--color-wa-soft); color: var(--color-wa-ink); box-shadow: var(--shadow-card-hover); }
+  .btn--wa:hover .disc { transform: rotate(-8deg); }
 }
-@media (max-width:640px){
-  :root{--gut:16px}
-  .top .r,.top .l span:nth-child(n+2){display:none}
-  .hdr{height:64px}
-  .hdr .btn{display:none}
-  .hero{padding:40px 0 48px}
-  .hero h1{font-size:36px}
-  .hero .ctas{flex-direction:column}
-  .facts .wrap{grid-template-columns:1fr 1fr}
-  .facts div{border-left:0;padding-left:0;padding:18px 0}
-  .tabs{overflow-x:auto;scrollbar-width:none;gap:22px}
-  .grid{gap:32px 12px}
-  .card .acts{grid-template-columns:1fr}
-  .card .acts .btn.wa{display:none}
-  .cats,.steps,.revs,.ind{grid-template-columns:1fr}
-  .work{grid-template-columns:1fr;gap:24px}
-  .bulk li{grid-template-columns:1fr;gap:4px}
-  .sh .t h2,.contact h2{font-size:30px}
-  .form{grid-template-columns:1fr}.f.full,.form .note{grid-column:auto}
-  .form .note{flex-direction:column;align-items:stretch}
-  .sheet .pane{padding:22px 16px 0}
-  .sheet .foot{margin:24px -16px 0;padding:12px 16px 16px}
-  .mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);z-index:30}
-  body{padding-bottom:68px}
+.link { color: var(--color-ink); font-weight: 500; text-decoration: underline; text-decoration-color: var(--color-rule); transition: color var(--dur-short) var(--ease-out), text-decoration-color var(--dur-short) var(--ease-out); }
+@media (hover: hover) and (pointer: fine) { .link:hover { color: var(--color-signal); text-decoration-color: var(--color-signal); } }
+
+/* ===== Nav: a glass strip over the hero ===== */
+.site { position: sticky; top: 0; z-index: var(--z-sticky-nav); height: var(--nav-h); margin-bottom: calc(-1 * var(--nav-h)); padding-top: var(--space-sm); }
+.site__bar { display: flex; align-items: center; gap: var(--space-lg); height: 60px; padding: 0 var(--space-xs) 0 var(--space-md); border-radius: var(--radius-pill); background: var(--color-glass); -webkit-backdrop-filter: blur(18px) saturate(1.4); backdrop-filter: blur(18px) saturate(1.4); transition: box-shadow var(--dur-short) var(--ease-out); }
+.site.is-scrolled .site__bar { box-shadow: var(--shadow-float); }
+.mark { display: inline-flex; align-items: center; gap: var(--space-sm); text-decoration: none; }
+.mark i { width: 34px; height: 34px; border-radius: 10px; background: var(--color-ink); position: relative; flex: none; }
+.mark i::after { content: ""; position: absolute; left: 7px; right: 7px; bottom: 7px; height: 9px; border-radius: 3px; background: var(--color-accent); }
+.mark b { font: 600 var(--text-lg)/1 var(--font-display); letter-spacing: -0.02em; white-space: nowrap; }
+.site__links { display: flex; gap: var(--space-2xs); margin-inline: auto; }
+.site__links a { padding: var(--space-xs) var(--space-sm); border-radius: var(--radius-pill); font-size: var(--text-sm); font-weight: 500; color: var(--color-ink-2); text-decoration: none; white-space: nowrap; transition: color var(--dur-short) var(--ease-out); }
+@media (hover: hover) and (pointer: fine) { .site__links a:hover { color: var(--color-signal); } }
+.site__call { font-size: var(--text-sm); font-weight: 500; text-decoration: none; white-space: nowrap; font-variant-numeric: tabular-nums; transition: color var(--dur-short) var(--ease-out); }
+@media (hover: hover) and (pointer: fine) { .site__call:hover { color: var(--color-signal); } }
+.site__menu { display: none; position: relative; }
+.site__menu summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--space-md); border-radius: var(--radius-pill); font-size: var(--text-sm); font-weight: 500; background: var(--color-paper-2); }
+.site__menu summary::-webkit-details-marker { display: none; }
+.site__menu[open] summary { background: var(--color-ink); color: var(--color-paper); }
+.site__menu nav { position: absolute; right: 0; top: calc(100% + var(--space-xs)); min-width: 220px; display: grid; padding: var(--space-xs); border-radius: var(--radius-md); background: var(--color-plate); box-shadow: var(--shadow-float); }
+.site__menu nav a { padding: var(--space-sm) var(--space-md); border-radius: var(--radius-sm); text-decoration: none; font-weight: 500; }
+.site__menu nav a:hover { background: var(--color-accent-soft); color: var(--color-signal); }
+
+/* ===== Hero: Poster ===== */
+/* the hero is an inset rounded card, as in the reference */
+.hero { position: relative; isolation: isolate; margin: var(--space-sm); min-height: max(640px, calc(100svh - 2 * var(--space-sm))); border-radius: var(--radius-xl); overflow: hidden; background: var(--color-photo); display: grid; align-items: end; }
+.hero__media { position: absolute; inset: 0; overflow: hidden; z-index: 0; }
+/* the counter starts 49% into its frame: size the frame by width too, so the counter always clears the 36rem text column */
+.hero__frame { position: absolute; right: 0; bottom: 0; height: min(92%, calc((100vw - 760px) * 1.09)); aspect-ratio: 2400 / 1340; }
+.hero__frame > img { width: 100%; height: 100%; -webkit-mask-image: linear-gradient(to bottom, transparent 0, var(--mask-solid) 14%), linear-gradient(to right, transparent 0, var(--mask-solid) 10%); -webkit-mask-composite: source-in; mask-image: linear-gradient(to bottom, transparent 0, var(--mask-solid) 14%), linear-gradient(to right, transparent 0, var(--mask-solid) 10%); mask-composite: intersect; }
+.hero h1 .hl { color: var(--color-accent); }
+/* the price, set on the product like a showroom tag */
+.tag { position: absolute; right: 3%; bottom: 11%; z-index: 2; display: grid; gap: var(--space-2xs); justify-items: start; padding: var(--space-md) var(--space-lg); border: 0; border-radius: var(--radius-lg); text-align: left; color: var(--color-ink); cursor: pointer;
+  background: var(--color-glass); -webkit-backdrop-filter: blur(20px) saturate(1.5); backdrop-filter: blur(20px) saturate(1.5); box-shadow: var(--shadow-float);
+  transition: transform var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out); }
+.tag__k { font-size: var(--text-sm); color: var(--color-ink-2); }
+.tag__v { font: 600 clamp(1.75rem, 1.4vw + 1rem, 2.5rem)/1 var(--font-display); letter-spacing: -0.03em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tag__v small { font: 500 var(--text-sm)/1 var(--font-body); letter-spacing: 0; color: var(--color-muted); }
+.tag__go { margin-top: var(--space-2xs); font-size: var(--text-sm); font-weight: 600; color: var(--color-signal); text-decoration: underline; text-decoration-color: var(--color-accent-soft); text-underline-offset: 0.25em; }
+.tag:active { transform: scale(0.97); }
+@media (hover: hover) and (pointer: fine) { .tag:hover { transform: translateY(-3px); box-shadow: var(--shadow-card-hover); } .tag:hover .tag__go { text-decoration-color: var(--color-signal); } }
+/* trust seals, each with a tick */
+.ticks { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-lg); }
+.ticks li { display: inline-flex; align-items: center; gap: var(--space-xs); font-size: var(--text-sm); font-weight: 500; color: var(--color-ink-2); }
+.tk { width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; flex: none; background: var(--color-accent); color: var(--color-on-cta); }
+.tk svg { width: 12px; height: 12px; }
+.hero .container { position: relative; z-index: 1; padding-top: calc(var(--nav-h) + var(--space-2xl)); padding-bottom: var(--space-2xl); pointer-events: none; }
+.hero__text { width: min(100%, 36rem); display: grid; gap: var(--space-lg); justify-items: start; pointer-events: auto; }
+.hero .ticks { margin-top: calc(-1 * var(--space-2xs)); }
+.hero .req { box-shadow: var(--shadow-float); }
+.hero h1 { max-width: 12ch; }
+.hero .lead { max-width: 32ch; }
+
+/* the product's facts, held back until you point at it */
+.hero__product { position: absolute; left: 49%; top: 17%; width: 46%; height: 77%; z-index: 1; }
+.spot { position: absolute; left: 61%; top: 29%; z-index: 2; }
+.spot__btn { width: 44px; height: 44px; border-radius: 50%; border: 0; display: grid; place-items: center; background: var(--color-plate); box-shadow: var(--shadow-card); color: var(--color-ink); cursor: pointer; transition: transform var(--dur-micro) var(--ease-out), background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.spot__btn svg { width: 16px; height: 16px; transition: transform var(--dur-short) var(--ease-out); }
+.spot__btn:active { transform: scale(0.94); }
+.spot.is-open .spot__btn, .spot:focus-within .spot__btn { background: var(--color-ink); color: var(--color-plate); }
+.spot.is-open .spot__btn svg, .spot:focus-within .spot__btn svg { transform: rotate(45deg); }
+.spot__card { position: absolute; left: 0; top: calc(100% + var(--space-xs)); width: 296px; padding: var(--space-lg); display: grid; gap: var(--space-xs); border-radius: var(--radius-lg);
+  background: var(--color-glass); -webkit-backdrop-filter: blur(20px) saturate(1.4); backdrop-filter: blur(20px) saturate(1.4); box-shadow: var(--shadow-float);
+  transform-origin: top left; opacity: 0; transform: translateY(-4px) scale(0.96); pointer-events: none; visibility: hidden;
+  transition: opacity var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out), visibility 0s linear var(--dur-short); }
+.spot__card h2 { font-size: var(--text-title); letter-spacing: -0.02em; max-width: none; }
+.spot__card p { font-size: var(--text-sm); color: var(--color-ink-2); }
+.spot__card .price { font-size: var(--text-md); color: var(--color-ink); font-weight: 500; }
+.spot__card .btn { justify-self: start; margin-top: var(--space-xs); }
+.spot.is-open .spot__card, .spot:focus-within .spot__card { opacity: 1; transform: none; pointer-events: auto; visibility: visible; transition: opacity var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out), visibility 0s; }
+@media (hover: hover) and (pointer: fine) {
+  .hero__product:hover ~ .spot .spot__card, .spot:hover .spot__card { opacity: 1; transform: none; pointer-events: auto; visibility: visible; transition: opacity var(--dur-short) var(--ease-out) 120ms, transform var(--dur-short) var(--ease-out) 120ms, visibility 0s 120ms; }
+  .hero__product:hover ~ .spot .spot__btn { background: var(--color-ink); color: var(--color-plate); }
+  .hero__product { cursor: pointer; }
+}
+
+/* ===== The request card ===== */
+.req { background: var(--color-plate); border-radius: var(--radius-lg); box-shadow: var(--shadow-card); padding: var(--space-lg); display: grid; gap: var(--space-md); width: 100%; }
+.req__row { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: var(--space-sm); }
+.fld { display: grid; gap: var(--space-xs); min-width: 0; }
+.fld label { font-size: var(--text-sm); font-weight: 500; color: var(--color-ink-2); }
+.ctl { position: relative; display: flex; align-items: center; min-height: 48px; border-radius: var(--radius-sm); background: var(--color-paper); box-shadow: inset 0 0 0 1px var(--color-paper-3); transition: background-color var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out); }
+.ctl:hover { box-shadow: inset 0 0 0 1px var(--color-muted); }
+.ctl:focus-within { background: var(--color-plate); outline: 2px solid var(--color-focus); outline-offset: 1px; }
+.ctl select, .ctl input { appearance: none; border: 0; outline: 0; background: transparent; width: 100%; min-height: 46px; padding: 0 var(--space-md); font-size: var(--text-md); color: var(--color-ink); min-width: 0; }
+.ctl select { padding-right: var(--space-xl); cursor: pointer; }
+.ctl select:invalid { color: var(--color-muted); }
+.ctl .chev { position: absolute; right: var(--space-md); width: 12px; height: 12px; pointer-events: none; transition: transform var(--dur-short) var(--ease-out); }
+.ctl:focus-within .chev { transform: rotate(180deg); }
+.ctl .pre { padding-left: var(--space-md); color: var(--color-muted); font-variant-numeric: tabular-nums; }
+.ctl .pre + input { padding-left: var(--space-xs); }
+.ctl .ok { position: absolute; right: var(--space-sm); width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; background: var(--color-ink); color: var(--color-plate); opacity: 0; transform: scale(0.8); transition: opacity var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out); }
+.ctl .ok svg { width: 12px; height: 12px; }
+.ctl.is-valid .ok { opacity: 1; transform: none; }
+.fld.has-err .ctl { box-shadow: inset 0 0 0 1.5px var(--color-error); }
+.req__acts { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
+.req .btn--wa { background: var(--color-paper-2); box-shadow: none; }
+.req__help { min-height: 1lh; font-size: var(--text-sm); color: var(--color-muted); }
+.req__help.is-err { color: var(--color-error); }
+.req__help.is-ok { color: var(--color-wa-ink); }
+
+/* ===== Sections ===== */
+/* sections part by one gap, owned by the section below it; a change of paper pads both sides */
+.sec { padding-block-start: var(--section-gap); }
+.sec--s { padding-block-start: var(--section-gap-s); }
+.band, .close { padding-block: var(--section-gap-s); }
+.sec:has(+ .band), .sec:has(+ .close) { padding-block-end: var(--section-gap); }
+.head { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); align-items: end; margin-bottom: var(--space-2xl); }
+.head h2 { grid-column: 1 / span 7; }
+.head .lead { grid-column: 8 / span 5; }
+
+/* figures */
+/* figures: flat columns on the paper, no cards */
+.proof { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); align-items: end; }
+.proof h2 { grid-column: 1 / span 4; font-size: clamp(1.75rem, 1.6vw + 1rem, 2.5rem); max-width: 12ch; }
+.figs { grid-column: 5 / span 8; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap-columns); }
+.figs b { display: block; font: 600 var(--text-figure)/1 var(--font-display); letter-spacing: -0.04em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.figs b small { font-size: 0.45em; letter-spacing: -0.02em; color: var(--color-muted); }
+.figs b .hl { color: var(--color-accent); }
+.figs span { display: block; margin-top: var(--space-sm); max-width: 22ch; font-size: var(--text-sm); color: var(--color-ink-2); }
+
+/* the range as cards */
+.chips { display: flex; flex-wrap: wrap; gap: var(--space-xs); margin-bottom: var(--space-xl); }
+html:not(.js) .chips { display: none; }
+.chip { min-height: 44px; padding: 0 var(--space-md); border: 0; border-radius: var(--radius-pill); background: var(--color-paper-2); font-size: var(--text-sm); font-weight: 500; color: var(--color-ink); transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.chip[aria-pressed="true"] { background: var(--color-ink); color: var(--color-paper); }
+@media (hover: hover) and (pointer: fine) { .chip:not([aria-pressed="true"]):hover { background: var(--color-accent-soft); color: var(--color-signal); } }
+.grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap-columns); }
+.pcard { display: grid; grid-template-rows: auto 1fr; align-content: start; overflow: hidden; border-radius: var(--radius-lg); background: var(--color-plate); box-shadow: var(--shadow-card); color: inherit;
+  transition: box-shadow var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out); }
+.pcard[hidden] { display: none; }
+.pcard { position: relative; }
+.pcard__top .code { position: absolute; left: var(--space-md); top: var(--space-md); font-size: var(--text-xs); background: var(--color-glass); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+.pcard__ph { display: block; aspect-ratio: 1 / 1; overflow: hidden; background: var(--color-photo); }
+.pcard__ph img { width: 100%; height: 100%; object-fit: cover; transition: transform var(--dur-long) var(--ease-out); }
+.pcard__meta { display: grid; gap: var(--space-sm); padding: var(--space-md) var(--space-md) var(--space-lg); }
+.pcard__top { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-sm); }
+.pcard__name { font: 500 var(--text-md)/1.3 var(--font-body); letter-spacing: 0; transition: color var(--dur-short) var(--ease-out); }
+.pcard__price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 var(--space-xs); font-size: var(--text-sm); color: var(--color-muted); }
+.pcard__price b { font: 600 clamp(1.5rem, 0.8vw + 1.1rem, 1.875rem)/1.05 var(--font-display); letter-spacing: -0.03em; color: var(--color-ink); font-variant-numeric: tabular-nums; }
+.pcard__price b.is-req { font-size: var(--text-title); color: var(--color-ink-2); }
+.pcard__acts { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: var(--space-xs); margin-top: var(--space-2xs); }
+.pcard__acts .btn { padding-inline: var(--space-sm); }
+.pcard__acts .btn--wa { background: var(--color-paper); box-shadow: none; padding-left: var(--space-2xs); }
+@media (hover: hover) and (pointer: fine) { .pcard:hover { box-shadow: var(--shadow-card-hover); transform: translateY(-4px); } .pcard:hover .pcard__name { color: var(--color-signal); } .pcard:hover .pcard__ph img { transform: scale(1.04); } }
+.pcard__ph:focus-visible { outline: 3px solid var(--color-focus); outline-offset: -3px; }
+.pcard .code, .spot__card .code, .sheet .code { display: inline-block; justify-self: start; align-self: flex-start; width: fit-content; padding: var(--space-3xs) var(--space-xs); border-radius: var(--radius-pill); background: var(--color-accent-soft); }
+
+/* steps on the ink band */
+.band { background: var(--color-band); color: var(--color-on-ink); margin-inline: var(--space-sm); border-radius: var(--radius-xl); }
+.band h2 { color: var(--color-on-ink); }
+.band .lead { color: var(--color-on-ink-muted); }
+.band__head { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); align-items: end; margin-bottom: var(--space-2xl); }
+.band__head h2 { grid-column: 1 / span 6; }
+.band__side { grid-column: 8 / span 5; display: grid; gap: var(--space-lg); justify-items: start; }
+.band .btn--wa { background: var(--color-plate); }
+/* four steps as flat columns, numbers in orange */
+.steps { counter-reset: step; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap-columns); }
+.steps li { counter-increment: step; display: grid; align-content: start; gap: var(--space-sm); }
+.steps li::before { content: "0" counter(step); font: 600 var(--text-figure)/1 var(--font-display); letter-spacing: -0.04em; color: var(--color-accent); font-variant-numeric: tabular-nums; margin-bottom: var(--space-sm); }
+.steps h3 { color: var(--color-on-ink); }
+.steps p { color: var(--color-on-ink-muted); max-width: 30ch; }
+
+/* the 22 categories as one flat grid */
+.cats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-xs); }
+.cat { position: relative; display: grid; grid-template-rows: auto 1fr auto; gap: var(--space-sm); min-height: 136px; padding: var(--space-md) var(--space-lg) var(--space-md) var(--space-md); border-radius: var(--radius-md); background: var(--color-plate); text-decoration: none; color: var(--color-ink);
+  transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.cat__n { font-size: var(--text-xs); color: var(--color-muted); font-variant-numeric: tabular-nums; }
+.cat__name { align-self: end; font: 600 var(--text-lg)/1.2 var(--font-display); letter-spacing: -0.015em; }
+.cat__fam { font-size: var(--text-xs); color: var(--color-muted); }
+.cat__wa { position: absolute; right: var(--space-md); top: var(--space-md); width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: var(--color-wa); color: var(--color-plate); opacity: 0; transform: scale(0.8);
+  transition: opacity var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out); }
+.cat__wa svg { width: 16px; height: 16px; }
+.cat:active { transform: scale(0.98); }
+@media (hover: hover) and (pointer: fine) { .cat:hover { background: var(--color-accent-soft); color: var(--color-signal); } .cat:hover .cat__wa { opacity: 1; transform: none; } }
+.cat:focus-visible .cat__wa { opacity: 1; transform: none; }
+.cat--cta { grid-column: span 2; grid-template-rows: 1fr auto; align-items: end; background: var(--color-cta); color: var(--color-on-cta); padding: var(--space-lg); }
+.cat--cta .cat__name { font-size: var(--text-title); max-width: 22ch; }
+.cat--cta .btn--wa { justify-self: start; background: var(--color-plate); color: var(--color-ink); box-shadow: none; }
+@media (hover: hover) and (pointer: fine) { .cat--cta:hover { background: var(--color-cta-hover); color: var(--color-on-cta); } }
+
+/* installations */
+.work { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gap-columns); align-items: start; }
+.work figure { display: grid; gap: var(--space-sm); }
+.work [data-slot] { aspect-ratio: 4 / 3; border-radius: var(--radius-lg); }
+.work [data-slot] img { width: 100%; height: 100%; object-fit: cover; }
+.work figcaption { font-size: var(--text-sm); color: var(--color-ink-2); }
+
+/* questions */
+.faq { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); }
+.faq__head { grid-column: 1 / span 4; display: grid; align-content: start; gap: var(--space-lg); }
+.faq__head h2 { font-size: var(--text-section); }
+.faq__head .btn { justify-self: start; }
+.qs { grid-column: 6 / span 7; display: grid; gap: var(--space-2xs); align-content: start; }
+.qs details { padding-inline: var(--space-lg); border-radius: var(--radius-md); transition: background-color var(--dur-short) var(--ease-out); }
+.qs details[open] { background: var(--color-plate); }
+.qs summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: var(--space-lg); min-height: 72px; padding-block: var(--space-md); font: 600 var(--text-title)/1.25 var(--font-display); letter-spacing: -0.02em; transition: color var(--dur-short) var(--ease-out); }
+.qs summary::-webkit-details-marker { display: none; }
+.qs summary:focus-visible { outline-offset: 4px; }
+.qs .pm { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--color-paper-2); flex: none; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.qs .pm svg { width: 12px; height: 12px; transition: transform var(--dur-short) var(--ease-out); }
+.qs details[open] .pm { background: var(--color-ink); color: var(--color-paper); }
+.qs details[open] .pm svg { transform: rotate(45deg); }
+.qs details p { padding-bottom: var(--space-lg); max-width: 60ch; color: var(--color-ink-2); }
+@media (hover: hover) and (pointer: fine) { .qs summary:hover { color: var(--color-signal); } }
+
+/* the request again */
+.close { background: radial-gradient(120% 140% at 0% 0%, var(--color-accent-soft) 0%, var(--color-paper-2) 60%); margin-inline: var(--space-sm); border-radius: var(--radius-xl); }
+.close .ticks { flex-direction: column; gap: var(--space-sm); }
+.close .ticks li { font-size: var(--text-md); color: var(--color-ink); }
+.close .req { box-shadow: var(--shadow-float); }
+.close__grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); align-items: start; }
+.close__head { grid-column: 1 / span 5; display: grid; gap: var(--space-lg); }
+.close dl { display: grid; grid-template-columns: max-content 1fr; gap: var(--space-sm) var(--space-lg); margin-top: var(--space-lg); }
+.close dt { color: var(--color-muted); }
+.close dd { font-weight: 500; }
+.close .req { grid-column: 7 / span 6; }
+
+/* footer: mast */
+.foot { padding-block: var(--space-3xl) var(--space-xl); }
+.foot__word { font: 600 clamp(2.5rem, 6vw, 6rem)/0.95 var(--font-display); letter-spacing: -0.045em; overflow-wrap: break-word; min-width: 0; }
+.foot__links { display: flex; flex-wrap: wrap; gap: var(--space-sm) var(--space-xl); margin-top: var(--space-2xl); }
+.foot__links a { text-decoration: none; font-weight: 500; transition: color var(--dur-short) var(--ease-out); }
+@media (hover: hover) and (pointer: fine) { .foot__links a:hover { color: var(--color-signal); } }
+.foot__legal { margin-top: var(--space-xl); font-size: var(--text-sm); color: var(--color-muted); max-width: 70ch; }
+
+/* phone bar */
+.mbar { display: none; }
+
+/* ===== Product sheet (dialog) ===== */
+.scrim { position: fixed; inset: 0; z-index: var(--z-modal); background: var(--color-scrim); opacity: 0; pointer-events: none; transition: opacity var(--dur-long) var(--ease-out); }
+.sheet { position: fixed; top: var(--space-sm); right: var(--space-sm); bottom: var(--space-sm); z-index: var(--z-modal); width: min(1000px, calc(100% - 2 * var(--space-sm))); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 440px); overflow: hidden; border-radius: var(--radius-xl); background: var(--color-plate); box-shadow: var(--shadow-float);
+  transform: translateX(calc(100% + var(--space-lg))); visibility: hidden; transition: transform 280ms var(--ease-in), visibility 0s linear 280ms; }
+body.is-open .scrim { opacity: 1; pointer-events: auto; }
+body.is-open .sheet { transform: none; visibility: visible; transition: transform var(--dur-long) var(--ease-drawer), visibility 0s; }
+body.is-open { overflow: hidden; }
+.sheet__gal { background: var(--color-photo); display: grid; place-items: center; min-height: 0; }
+.sheet__gal img { width: 100%; height: 100%; object-fit: contain; }
+.sheet__pane { display: flex; flex-direction: column; min-height: 0; overflow: auto; padding: var(--space-xl) var(--space-xl) 0; }
+.sheet__x { position: absolute; top: var(--space-md); right: var(--space-md); width: 44px; height: 44px; border: 0; border-radius: 50%; display: grid; place-items: center; background: var(--color-paper-2); transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.sheet__x svg { width: 14px; height: 14px; }
+.sheet__x:active { transform: scale(0.94); }
+@media (hover: hover) and (pointer: fine) { .sheet__x:hover { background: var(--color-accent-soft); } }
+.sheet h2 { font-size: clamp(1.75rem, 1.5vw + 1rem, 2.25rem); max-width: 16ch; margin-top: var(--space-xs); padding-right: var(--space-2xl); }
+.sheet__desc { margin-top: var(--space-sm); color: var(--color-ink-2); }
+.sheet__price { margin-top: var(--space-lg); font: 600 var(--text-title)/1.2 var(--font-display); letter-spacing: -0.02em; }
+.sheet__price small { font: 400 var(--text-sm)/1 var(--font-body); color: var(--color-muted); letter-spacing: 0; }
+.opt { margin-top: var(--space-lg); border: 0; padding: 0; min-width: 0; }
+.opt legend { padding: 0; margin-bottom: var(--space-sm); font-size: var(--text-sm); font-weight: 500; color: var(--color-ink-2); }
+.opt legend b { color: var(--color-ink); font-weight: 600; }
+.cells { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.cells input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.cells label { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--space-md); border-radius: var(--radius-pill); cursor: pointer; font-size: var(--text-sm); font-weight: 500; background: var(--color-paper-2); transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.cells input:checked + label { background: var(--color-ink); color: var(--color-paper); }
+.cells input:focus-visible + label { outline: 2px solid var(--color-focus); outline-offset: 2px; position: relative; z-index: var(--z-base); }
+@media (hover: hover) and (pointer: fine) { .cells input:not(:checked) + label:hover { background: var(--color-accent-soft); color: var(--color-signal); } }
+.facts { margin-top: var(--space-lg); padding: var(--space-xs) var(--space-md); border-radius: var(--radius-md); background: var(--color-paper); }
+.facts div { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: var(--space-md); padding-block: var(--space-xs); font-size: var(--text-sm); }
+.facts dt { color: var(--color-muted); }
+.msg { margin-top: var(--space-lg); padding: var(--space-md); border-radius: var(--radius-md); background: var(--color-wa-soft); font-size: var(--text-sm); color: var(--color-ink-2); white-space: pre-line; }
+.msg b { display: block; margin-bottom: var(--space-xs); color: var(--color-wa-ink); font-weight: 600; white-space: normal; }
+.sheet__foot { position: sticky; bottom: 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-sm); margin: var(--space-xl) calc(-1 * var(--space-xl)) 0; padding: var(--space-md) var(--space-xl) var(--space-lg); background: var(--color-plate); box-shadow: var(--shadow-up); }
+.sheet__foot .ctl { grid-column: 1 / -1; }
+
+/* ===== One reveal, visible without script ===== */
+.js [data-reveal] { opacity: 0; transform: translateY(8px); transition: opacity var(--dur-long) var(--ease-out), transform var(--dur-long) var(--ease-out); transition-delay: calc(var(--i, 0) * 60ms); }
+.js [data-reveal].is-in { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js [data-reveal] { opacity: 1; transform: none; transition: none; }
+  .btn, .pcard, .spot__btn, .spot__card, .sheet, .scrim, .chip, .ctl .ok, .ctl .chev, .qs .pm svg, .spot__btn svg, .btn--wa .disc, .site__bar, .sheet__x, .mbar, .tag, .cat, .cat__wa, .pcard__ph img { transition-property: opacity, background-color, color, box-shadow; transition-duration: var(--dur-micro); }
+  .mbar.is-away { transform: none; }
+  .btn:active, .spot__btn:active, .sheet__x:active, .tag:active, .cat:active { transform: none; }
+  .pcard:hover, .tag:hover, .pcard:hover .pcard__ph img { transform: none; }
+  .spot__card { transform: none; }
+  .sheet { transform: none; opacity: 0; }
+  body.is-open .sheet { opacity: 1; }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 75rem) {
+  .site__links { display: none; }
+  .site__menu { display: block; }
+  .site__bar { justify-content: space-between; }
+  .site__call { margin-left: auto; }
+}
+@media (max-width: 60rem) {
+  :root { --gutter: 24px; --section-gap-s: 80px; --section-gap: 96px; --section-gap-l: 120px; --nav-h: 72px; }
+  .site__call { display: none; }
+  .hero { display: block; min-height: 0; margin: var(--space-xs); border-radius: var(--radius-lg); }
+  .band, .close { margin-inline: var(--space-xs); border-radius: var(--radius-lg); }
+  .sheet { top: var(--space-xs); right: var(--space-xs); bottom: var(--space-xs); width: calc(100% - 2 * var(--space-xs)); border-radius: var(--radius-lg); }
+  .hero__media { position: relative; height: clamp(300px, 62vw, 460px); }
+  .hero__frame { height: 100%; right: -6%; }
+  .hero .container { padding-top: var(--space-xl); }
+  .hero__text { width: 100%; }
+  .spot__card { left: auto; right: 0; transform-origin: top right; width: min(280px, 80vw); }
+  .head { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-md); }
+  .head h2, .head .lead { grid-column: auto; }
+  .proof, .band__head { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-xl); }
+  .proof h2, .figs, .band__head h2, .band__side { grid-column: auto; }
+  .figs { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-xl); }
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-lg); }
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-2xl); }
+  .faq, .close__grid { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-2xl); }
+  .faq__head, .qs, .close__head, .close .req { grid-column: auto; }
+  .cats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tag { right: 9%; bottom: 6%; padding: var(--space-sm) var(--space-md); }
+  .work { grid-template-columns: minmax(0, 1fr); }
+  .sheet { grid-template-columns: minmax(0, 1fr); overflow: auto; }
+  .sheet__gal { height: 42vh; }
+  .sheet__pane { overflow: visible; }
+}
+@media (max-width: 40rem) {
+  :root { --gutter: 16px; --section-gap-s: 64px; --section-gap: 72px; --section-gap-l: 96px; --gap-columns: 16px; }
+  .mark b { font-size: var(--text-md); }
+  .site__bar { gap: var(--space-xs); padding-left: var(--space-sm); }
+  .site__bar > .btn--primary { display: none; }
+  .req__row { grid-template-columns: minmax(0, 1fr); }
+  .req__acts .btn { flex: 1 1 100%; }
+  .grid { grid-template-columns: minmax(0, 1fr); }
+  .steps { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-xl); }
+  .cat { min-height: 112px; padding: var(--space-sm); }
+  .cat__name { font-size: var(--text-md); }
+  .cat--cta { padding: var(--space-md); }
+  .tag__k { display: none; }
+  .facts div { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xs); }
+  .sheet__pane { padding: var(--space-lg) var(--space-md) 0; }
+  .sheet__foot { margin-inline: calc(-1 * var(--space-md)); padding-inline: var(--space-md); }
+  .mbar { position: fixed; left: var(--space-sm); right: var(--space-sm); bottom: var(--space-sm); z-index: var(--z-sticky); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: var(--space-xs); padding: var(--space-xs); background: var(--color-glass); -webkit-backdrop-filter: blur(18px) saturate(1.4); backdrop-filter: blur(18px) saturate(1.4); border-radius: var(--radius-pill); box-shadow: var(--shadow-float);
+    transition: transform var(--dur-short) var(--ease-out), opacity var(--dur-short) var(--ease-out); }
+  .mbar.is-away { transform: translateY(calc(100% + var(--space-md))); opacity: 0; pointer-events: none; }
+  body { padding-bottom: var(--space-3xl); }
 }
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<svg width="0" height="0" style="position:absolute"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47a9.4 9.4 0 0 1 6.7 2.78 9.41 9.41 0 0 1 2.77 6.7c0 5.22-4.25 9.47-9.47 9.47m8.06-17.53A11.32 11.32 0 0 0 12.05.63C5.77.63.66 5.74.66 12.02c0 2.01.52 3.97 1.52 5.7L.56 23.63l6.04-1.58a11.4 11.4 0 0 0 5.45 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.34-8.06"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47a9.4 9.4 0 0 1 6.7 2.78 9.41 9.41 0 0 1 2.77 6.7c0 5.22-4.25 9.47-9.47 9.47m8.06-17.53A11.32 11.32 0 0 0 12.05.63C5.77.63.66 5.74.66 12.02c0 2.01.52 3.97 1.52 5.7L.56 23.63l6.04-1.58a11.4 11.4 0 0 0 5.45 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.34-8.06"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 16 16"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 12 12"><path d="M2 4.5l4 4 4-4" stroke="currentColor" stroke-width="1.6" fill="none"/></symbol>
+  <symbol id="i-tick" viewBox="0 0 12 12"><path d="M2.5 6.2l2.3 2.3 4.7-5" stroke="currentColor" stroke-width="1.8" fill="none"/></symbol>
+  <symbol id="i-x" viewBox="0 0 14 14"><path d="M1.5 1.5l11 11M12.5 1.5l-11 11" stroke="currentColor" stroke-width="1.8"/></symbol>
+</svg>
 
-<div class="top">
-  <div class="wrap">
-    <div class="l"><span>Manufacturer since 2006</span><span>GST registered</span><span>IndiaMART TrustSEAL</span></div>
-    <div class="r"><span>Mon–Sat, 9 am – 8 pm</span><span>Factory: Deoria, Uttar Pradesh</span></div>
-  </div>
-</div>
-
-<header>
-  <div class="wrap hdr">
-    <a class="logo" href="#"><i><span></span></i><span>New Kanpur Refrigeration<small>Display counters &amp; kitchen equipment</small></span></a>
-    <nav class="main">
-      <a href="#products">Products</a>
-      <a href="#industries">Industries</a>
-      <a href="#ordering">How to order</a>
-      <a href="#work">Our work</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <span class="sp"></span>
-    <a class="call" href="tel:+917942598560">Call or WhatsApp<b>079425 98560</b></a>
-    <a class="btn wa sm" href="#" data-wa="general"><svg class="wa-ico"><use href="#wa"/></svg>WhatsApp us</a>
+<header class="site" id="site">
+  <div class="container">
+    <div class="site__bar">
+      <a class="mark" href="#top" aria-label="New Kanpur Refrigeration, back to top"><i aria-hidden="true"></i><b>New Kanpur Refrigeration</b></a>
+      <nav class="site__links" aria-label="Main">
+        <a href="#range">Products</a><a href="#process">How we work</a><a href="#categories">Categories</a><a href="#work">Installations</a><a href="#questions">Questions</a>
+      </nav>
+      <a class="site__call" href="tel:+917942598560">Call 079425&nbsp;98560</a>
+      <details class="site__menu">
+        <summary>Menu</summary>
+        <nav aria-label="Main">
+          <a href="#range">Products</a><a href="#process">How we work</a><a href="#categories">Categories</a><a href="#work">Installations</a><a href="#questions">Questions</a><a href="tel:+917942598560">Call 079425&nbsp;98560</a>
+        </nav>
+      </details>
+      <a class="btn btn--primary btn--sm" href="#quote">Get a quote</a>
+    </div>
   </div>
 </header>
 
-<!-- HERO -->
-<div class="hero">
-  <div class="wrap">
-    <div class="hero-txt">
-      <div class="label">Manufacturer · Deoria, Uttar Pradesh</div>
-      <h1>Display counters &amp; commercial kitchen equipment, made to your size.</h1>
-      <p class="lede">Factory-direct from our own workshop. 22 product categories for sweet shops, bakeries, restaurants and food stalls — delivered and installed across UP and Bihar.</p>
-      <div class="ctas">
-        <a class="btn dark" href="#products">View products</a>
-        <a class="btn wa" href="#" data-wa="general"><svg class="wa-ico"><use href="#wa"/></svg>Enquire on WhatsApp</a>
+<main id="main">
+<!-- ===== Hero: Poster ===== -->
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="hero__media">
+    <div class="hero__frame">
+      <img src="img/h-sweet.jpg" width="2400" height="1340" alt="A three-shelf stainless steel sweet display counter with trays of mithai under warm shelf lights" fetchpriority="high">
+      <span class="hero__product" aria-hidden="true"></span>
+      <div class="spot" id="spot">
+        <button class="spot__btn" type="button" aria-expanded="false" aria-controls="spot-card" aria-label="Details of the three-shelf sweet counter"><svg aria-hidden="true"><use href="#i-plus"/></svg></button>
+        <div class="spot__card" id="spot-card" role="group" aria-label="Three-shelf sweet counter">
+          <span class="code">NKR-DC-301</span>
+          <h2>Three-shelf sweet counter</h2>
+          <p>Shelves in 8&nbsp;mm glass with LED lighting, chilled or ambient, made to your shop’s length.</p>
+          <a class="btn btn--line btn--sm" href="#range" data-open="NKR-DC-301">View details</a>
+        </div>
       </div>
-      <ul>
-        <li>Written GST quotation within one working day</li>
-        <li>Drawing shared for approval before fabrication</li>
-        <li>Delivery, installation and 1-year warranty included</li>
+      <button class="tag" type="button" data-open="NKR-DC-301" aria-label="Explore the three-shelf sweet counter, from ₹9,000 per running foot">
+        <span class="tag__k">Three-shelf sweet counter</span>
+        <span class="tag__v"><small>From</small> ₹9,000 <small>per ft</small></span>
+        <span class="tag__go">Explore this counter</span>
+      </button>
+    </div>
+  </div>
+  <div class="container">
+    <div class="hero__text">
+      <h1 id="hero-title" data-reveal style="--i:0">Counters and kitchens, <span class="hl">made to measure.</span></h1>
+      <p class="lead" data-reveal style="--i:1">Steel counters, ranges and ovens, built in Deoria for UP and Bihar.</p>
+      <form class="req" id="heroForm" data-enq data-endpoint="" action="https://wa.me/917942598560" method="get" target="_blank" novalidate data-reveal style="--i:2">
+        <input type="hidden" name="text" value="Hello New Kanpur Refrigeration, I would like a quote.">
+        <div class="req__row">
+          <div class="fld">
+            <label for="hReq">What do you need?</label>
+            <div class="ctl"><select id="hReq" name="req" required>
+              <option value="" selected disabled>Choose a product</option>
+              <option>Sweet display counter</option><option>Bakery or cake counter</option><option>Acrylic display counter</option>
+              <option>Commercial gas range</option><option>Baking oven</option><option>Chiller or freezer</option>
+              <option>Food cart or stall counter</option><option>Sink or work table</option><option>A complete shop fit-out</option><option>Something else</option>
+            </select><svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></div>
+          </div>
+          <div class="fld">
+            <label for="hPhone">Mobile number</label>
+            <div class="ctl"><span class="pre" aria-hidden="true">+91</span><input id="hPhone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="11" placeholder="98765 43210" aria-describedby="hHelp"><span class="ok" aria-hidden="true"><svg><use href="#i-tick"/></svg></span></div>
+          </div>
+        </div>
+        <div class="req__acts">
+          <button class="btn btn--primary" type="submit" data-act="callback">Request a call back</button>
+          <button class="btn btn--wa" type="submit" data-act="wa"><span class="disc" aria-hidden="true"><svg><use href="#i-wa"/></svg></span>WhatsApp us</button>
+        </div>
+        <p class="req__help" id="hHelp" aria-live="polite"></p>
+      </form>
+      <ul class="ticks" aria-label="Trust seals" data-reveal style="--i:3">
+        <li><span class="tk" aria-hidden="true"><svg><use href="#i-tick"/></svg></span>IndiaMART TrustSEAL</li>
+        <li><span class="tk" aria-hidden="true"><svg><use href="#i-tick"/></svg></span>GST registered</li>
+        <li><span class="tk" aria-hidden="true"><svg><use href="#i-tick"/></svg></span>Payment protected</li>
       </ul>
     </div>
-    <div class="hero-img">
-      <a href="#" data-open="NKR-DC-301"><img src="img/p-sweet.jpg" alt="Sweet display counter"><span>Sweet display counter</span></a>
-      <a href="#" data-open="NKR-BC-210"><img src="img/p-bakery.jpg" alt="Cake display counter"><span>Cake display counter</span></a>
-      <a href="#" data-open="NKR-WT-DS"><img src="img/p-table.jpg" alt="Double-bowl sink unit"><span>Double-bowl sink unit</span></a>
-      <a href="#" data-open="NKR-RC-2D"><img src="img/p-chiller.jpg" alt="Upright chiller"><span>Upright chiller</span></a>
-    </div>
   </div>
-</div>
+</section>
 
-<div class="facts">
-  <div class="wrap">
-    <div><b>20 years</b><span>in fabrication</span></div>
-    <div><b>1,400+</b><span>shops and kitchens fitted</span></div>
-    <div><b>22</b><span>product categories</span></div>
-    <div><b>10–21 days</b><span>typical delivery</span></div>
-    <div><b>4.3 / 5</b><span>18 verified IndiaMART buyers</span></div>
-  </div>
-</div>
-
-<!-- PRODUCTS -->
-<section id="products">
-  <div class="wrap">
-    <div class="sh">
-      <div class="t"><div class="label">01 · Products</div><h2>Our products</h2></div>
-      <p>Open any product to see sizes, finishes and specifications. Choose what you need and send it to us on WhatsApp — we reply with photos, a drawing and the price.</p>
-    </div>
-    <div class="tabs" id="tabs">
-      <button class="on" data-c="all">All products</button>
-      <button data-c="display">Display counters</button>
-      <button data-c="cooking">Cooking</button>
-      <button data-c="baking">Baking</button>
-      <button data-c="cold">Refrigeration</button>
-      <button data-c="carts">Food carts</button>
-      <button data-c="prep">Prep &amp; washing</button>
-    </div>
-    <div class="grid" id="grid"></div>
-    <div class="more">
-      <span>Showing 8 popular products. We build 22 categories in all sizes.</span>
-      <a class="btn" href="#categories">See all categories</a>
+<!-- ===== The owner's figures ===== -->
+<section class="sec sec--s" aria-labelledby="trust-title">
+  <div class="container proof">
+    <h2 id="trust-title" data-reveal>Trusted across UP and Bihar</h2>
+    <div class="figs" data-reveal style="--i:1">
+      <div><b>2006</b><span>the year we started building in Deoria</span></div>
+      <div><b>22</b><span>product categories, all made to size</span></div>
+      <div><b>4.3<small> / 5</small></b><span>from 18 verified buyers on IndiaMART</span></div>
+      <div><b>11 to 22</b><span>people in our own workshop</span></div>
     </div>
   </div>
 </section>
 
-<!-- INDUSTRIES -->
-<section id="industries">
-  <div class="wrap">
-    <div class="sh">
-      <div class="t"><div class="label">02 · Industries</div><h2>Who we build for</h2></div>
-      <p>We recommend the right counters and equipment for your type of business and the size of your shop.</p>
+<!-- ===== The range ===== -->
+<section class="sec" id="range" aria-labelledby="range-title">
+  <div class="container">
+    <div class="head">
+      <h2 id="range-title" data-reveal>The range, made to size</h2>
+      <p class="lead" data-reveal style="--i:1">Open a model to choose its size and send it to us on WhatsApp.</p>
     </div>
-    <div class="ind">
-      <a href="#products" data-go="display"><div class="ph"><img src="img/p-korean.jpg" alt="Sweet shop display counter"></div><h3>Sweet shops</h3><p>Display counters, Korean acrylic counters, freezers</p><span class="go">View products →</span></a>
-      <a href="#products" data-go="baking"><div class="ph"><img src="img/p-oven.jpg" alt="Bakery deck oven"></div><h3>Bakeries &amp; cake shops</h3><p>Cake counters, deck ovens, prep tables</p><span class="go">View products →</span></a>
-      <a href="#products" data-go="cooking"><div class="ph"><img src="img/p-range.jpg" alt="Restaurant gas range"></div><h3>Restaurants &amp; hotels</h3><p>Gas ranges, tandoors, hoods, sinks, chillers</p><span class="go">View products →</span></a>
-      <a href="#products" data-go="carts"><div class="ph"><img src="img/p-chaat.jpg" alt="Chaat counter"></div><h3>Food stalls &amp; carts</h3><p>Chaat, dosa, pav bhaji and shawarma counters</p><span class="go">View products →</span></a>
+    <div class="chips" role="group" aria-label="Show products by family" id="chips">
+      <button class="chip" type="button" aria-pressed="true" data-c="all">All</button>
+      <button class="chip" type="button" aria-pressed="false" data-c="display">Display counters</button>
+      <button class="chip" type="button" aria-pressed="false" data-c="cold">Refrigeration</button>
+      <button class="chip" type="button" aria-pressed="false" data-c="cooking">Cooking</button>
+      <button class="chip" type="button" aria-pressed="false" data-c="baking">Baking</button>
+      <button class="chip" type="button" aria-pressed="false" data-c="carts">Carts and prep</button>
     </div>
-  </div>
-</section>
-
-<!-- CATEGORIES -->
-<section id="categories">
-  <div class="wrap">
-    <div class="sh">
-      <div class="t"><div class="label">03 · Range</div><h2>All 22 product categories</h2></div>
-      <p>Every category is made in standard sizes and to order. Tap a category to ask about it on WhatsApp.</p>
-    </div>
-    <div class="cats" id="cats"></div>
-  </div>
-</section>
-
-<!-- HOW TO ORDER -->
-<section id="ordering">
-  <div class="wrap">
-    <div class="sh">
-      <div class="t"><div class="label">04 · How to order</div><h2>From enquiry to installation</h2></div>
-      <p>One workshop handles design, fabrication, delivery and fitting, so you deal with one team from start to finish.</p>
-    </div>
-    <div class="steps">
-      <div><div class="n">01</div><h4>Send your requirement</h4><p>Choose a product here or send your shop size and photos on WhatsApp.</p></div>
-      <div><div class="n">02</div><h4>Drawing &amp; quotation</h4><p>We share a drawing and a written GST quotation within one working day.</p></div>
-      <div><div class="n">03</div><h4>Fabrication</h4><p>Your order is built in our Deoria workshop, with progress photos on WhatsApp.</p></div>
-      <div><div class="n">04</div><h4>Delivery &amp; fitting</h4><p>We deliver, install and test on site. 1-year warranty and service support.</p></div>
+    <div class="grid" id="grid">
+      <article class="pcard" data-reveal style="--i:0" data-cat="display"><a class="pcard__ph" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20the%20three-shelf%20sweet%20counter%20(NKR-DC-301).%20Please%20share%20the%20price%20and%20sizes." data-open="NKR-DC-301" tabindex="-1" aria-hidden="true"><img src="img/p-sweet.jpg" width="1400" height="1400" alt="" loading="lazy"></a><div class="pcard__meta"><div class="pcard__top"><h3 class="pcard__name">Three-shelf sweet counter</h3><span class="code">DC-301</span></div><p class="pcard__price"><span>From</span><b>₹9,000</b><span>per ft</span></p><div class="pcard__acts"><a class="btn btn--line btn--sm" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20the%20three-shelf%20sweet%20counter%20(NKR-DC-301).%20Please%20share%20the%20price%20and%20sizes." data-open="NKR-DC-301" aria-label="Explore the three-shelf sweet counter">Explore</a><a class="btn btn--wa btn--sm" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20the%20three-shelf%20sweet%20counter%20(NKR-DC-301).%20Please%20share%20the%20price%20and%20sizes." target="_blank" rel="noopener" aria-label="Ask about the three-shelf sweet counter on WhatsApp"><span class="disc" aria-hidden="true"><svg><use href="#i-wa"/></svg></span>WhatsApp</a></div></div></article>
+      <article class="pcard" data-reveal style="--i:1" data-cat="display"><a class="pcard__ph" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20the%20curved-glass%20cake%20counter%20(NKR-BC-210).%20Please%20share%20the%20price%20and%20sizes." data-open="NKR-BC-210" tabindex="-1" aria-hidden="true"><img src="img/p-bakery.jpg" width="1400" height="1400" alt="" loading="lazy"></a><div class="pcard__meta"><div class="pcard__top"><h3 class="pcard__name">Curved-glass cake counter</h3><span class="code">BC-210</span></div><p class="pcard__price"><span>From</span><b>₹8,000</b><span>per ft</span></p><div class="pcard__acts"><a class="btn btn--line btn--sm" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20the%20curved-glass%20cake%20counter%20(NKR-BC-210).%20Please%20share%20the%20price%20and%20sizes." data-open="NKR-BC-210" aria-label="Explore the curved-glass cake counter">Explore</a><a class="btn btn--wa btn--sm" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20the%20curved-glass%20cake%20counter%20(NKR-BC-210).%20Please%20share%20the%20price%20and%20sizes." target="_blank" rel="noopener" aria-label="Ask about the curved-glass cake counter on WhatsApp"><span class="disc" aria-hidden="true"><svg><use href="#i-wa"/></svg></span>WhatsApp</a></div></div></article>
+      <article class="pcard" data-reveal style="--i:2" data-cat="display"><a class="pcard__ph" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20the%20acrylic%20display%20counter%20(NKR-KA-150).%20Please%20share%20the%20price%20and%20sizes." data-open="NKR-KA-150" tabindex="-1" aria-hidden="true"><img src="img/p-korean.jpg" width="1400" height="1400" alt="" loading="lazy"></a><div class="pcard__meta"><div class="pcard__top"><h3 class="pcard__name">Acrylic display counter</h3><span class="code">KA-150</span></div><p class="pcard__price"><b class="is-req">Price on request</b></p><div class="pcard__acts"><a class="btn btn--line btn--sm" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20the%20acrylic%20display%20counter%20(NKR-KA-150).%20Please%20share%20the%20price%20and%20sizes." data-open="NKR-KA-150" aria-label="Explore the acrylic display counter">Explore</a><a class="btn btn--wa btn--sm" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20the%20acrylic%20display%20counter%20(NKR-KA-150).%20Please%20share%20the%20price%20and%20sizes." target="_blank" rel="noopener" aria-label="Ask about the acrylic display counter on WhatsApp"><span class="disc" aria-hidden="true"><svg><use href="#i-wa"/></svg></span>WhatsApp</a></div></div></article>
+      <article class="pcard" data-reveal style="--i:3" data-cat="cold"><a class="pcard__ph" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20the%20two-door%20upright%20chiller%20(NKR-RC-2D).%20Please%20share%20the%20price%20and%20sizes." data-open="NKR-RC-2D" tabindex="-1" aria-hidden="true"><img src="img/p-chiller.jpg" width="1400" height="1400" alt="" loading="lazy"></a><div class="pcard__meta"><div class="pcard__top"><h3 class="pcard__name">Two-door upright chiller</h3><span class="code">RC-2D</span></div><p class="pcard__price"><b class="is-req">Price on request</b></p><div class="pcard__acts"><a class="btn btn--line btn--sm" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20the%20two-door%20upright%20chiller%20(NKR-RC-2D).%20Please%20share%20the%20price%20and%20sizes." data-open="NKR-RC-2D" aria-label="Explore the two-door upright chiller">Explore</a><a class="btn btn--wa btn--sm" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20the%20two-door%20upright%20chiller%20(NKR-RC-2D).%20Please%20share%20the%20price%20and%20sizes." target="_blank" rel="noopener" aria-label="Ask about the two-door upright chiller on WhatsApp"><span class="disc" aria-hidden="true"><svg><use href="#i-wa"/></svg></span>WhatsApp</a></div></div></article>
+      <article class="pcard" data-reveal style="--i:0" data-cat="cooking"><a class="pcard__ph" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20the%20three-burner%20gas%20range%20(NKR-GR-3B).%20Please%20share%20the%20price%20and%20sizes." data-open="NKR-GR-3B" tabindex="-1" aria-hidden="true"><img src="img/p-range.jpg" width="1400" height="1400" alt="" loading="lazy"></a><div class="pcard__meta"><div class="pcard__top"><h3 class="pcard__name">Three-burner gas range</h3><span class="code">GR-3B</span></div><p class="pcard__price"><span>From</span><b>₹8,000</b><span>excl. GST</span></p><div class="pcard__acts"><a class="btn btn--line btn--sm" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20the%20three-burner%20gas%20range%20(NKR-GR-3B).%20Please%20share%20the%20price%20and%20sizes." data-open="NKR-GR-3B" aria-label="Explore the three-burner gas range">Explore</a><a class="btn btn--wa btn--sm" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20the%20three-burner%20gas%20range%20(NKR-GR-3B).%20Please%20share%20the%20price%20and%20sizes." target="_blank" rel="noopener" aria-label="Ask about the three-burner gas range on WhatsApp"><span class="disc" aria-hidden="true"><svg><use href="#i-wa"/></svg></span>WhatsApp</a></div></div></article>
+      <article class="pcard" data-reveal style="--i:1" data-cat="baking"><a class="pcard__ph" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20the%20double%20deck%20oven%20(NKR-OV-DD2).%20Please%20share%20the%20price%20and%20sizes." data-open="NKR-OV-DD2" tabindex="-1" aria-hidden="true"><img src="img/p-oven.jpg" width="1400" height="1400" alt="" loading="lazy"></a><div class="pcard__meta"><div class="pcard__top"><h3 class="pcard__name">Double deck oven</h3><span class="code">OV-DD2</span></div><p class="pcard__price"><span>From</span><b>₹50,000</b><span>excl. GST</span></p><div class="pcard__acts"><a class="btn btn--line btn--sm" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20the%20double%20deck%20oven%20(NKR-OV-DD2).%20Please%20share%20the%20price%20and%20sizes." data-open="NKR-OV-DD2" aria-label="Explore the double deck oven">Explore</a><a class="btn btn--wa btn--sm" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20the%20double%20deck%20oven%20(NKR-OV-DD2).%20Please%20share%20the%20price%20and%20sizes." target="_blank" rel="noopener" aria-label="Ask about the double deck oven on WhatsApp"><span class="disc" aria-hidden="true"><svg><use href="#i-wa"/></svg></span>WhatsApp</a></div></div></article>
+      <article class="pcard" data-reveal style="--i:2" data-cat="carts"><a class="pcard__ph" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20the%20chaat%20and%20street%20food%20counter%20(NKR-FC-120).%20Please%20share%20the%20price%20and%20sizes." data-open="NKR-FC-120" tabindex="-1" aria-hidden="true"><img src="img/p-chaat.jpg" width="1400" height="1400" alt="" loading="lazy"></a><div class="pcard__meta"><div class="pcard__top"><h3 class="pcard__name">Chaat and street food counter</h3><span class="code">FC-120</span></div><p class="pcard__price"><span>From</span><b>₹8,000</b><span>excl. GST</span></p><div class="pcard__acts"><a class="btn btn--line btn--sm" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20the%20chaat%20and%20street%20food%20counter%20(NKR-FC-120).%20Please%20share%20the%20price%20and%20sizes." data-open="NKR-FC-120" aria-label="Explore the chaat and street food counter">Explore</a><a class="btn btn--wa btn--sm" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20the%20chaat%20and%20street%20food%20counter%20(NKR-FC-120).%20Please%20share%20the%20price%20and%20sizes." target="_blank" rel="noopener" aria-label="Ask about the chaat and street food counter on WhatsApp"><span class="disc" aria-hidden="true"><svg><use href="#i-wa"/></svg></span>WhatsApp</a></div></div></article>
+      <article class="pcard" data-reveal style="--i:3" data-cat="carts"><a class="pcard__ph" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20the%20double-bowl%20sink%20unit%20(NKR-WT-DS).%20Please%20share%20the%20price%20and%20sizes." data-open="NKR-WT-DS" tabindex="-1" aria-hidden="true"><img src="img/p-table.jpg" width="1400" height="1400" alt="" loading="lazy"></a><div class="pcard__meta"><div class="pcard__top"><h3 class="pcard__name">Double-bowl sink unit</h3><span class="code">WT-DS</span></div><p class="pcard__price"><b class="is-req">Price on request</b></p><div class="pcard__acts"><a class="btn btn--line btn--sm" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20the%20double-bowl%20sink%20unit%20(NKR-WT-DS).%20Please%20share%20the%20price%20and%20sizes." data-open="NKR-WT-DS" aria-label="Explore the double-bowl sink unit">Explore</a><a class="btn btn--wa btn--sm" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20the%20double-bowl%20sink%20unit%20(NKR-WT-DS).%20Please%20share%20the%20price%20and%20sizes." target="_blank" rel="noopener" aria-label="Ask about the double-bowl sink unit on WhatsApp"><span class="disc" aria-hidden="true"><svg><use href="#i-wa"/></svg></span>WhatsApp</a></div></div></article>
     </div>
   </div>
 </section>
 
-<!-- WORK -->
-<section id="work">
-  <div class="wrap">
-    <div class="sh">
-      <div class="t"><div class="label">05 · Our work</div><h2>Recent installations</h2></div>
-      <p>A few of the shops, bakeries and kitchens we have fitted in the region.</p>
+<!-- ===== Steps on the ink band ===== -->
+<section class="sec band" id="process" aria-labelledby="process-title">
+  <div class="container">
+    <div class="band__head">
+      <h2 id="process-title" data-reveal>From measurements to a fitted counter</h2>
+      <div class="band__side">
+        <p class="lead" data-reveal style="--i:1">One workshop handles design, fabrication and delivery, so you deal with one team.</p>
+        <a class="btn btn--wa" data-reveal style="--i:2" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20here%20is%20my%20shop%20size%3A%20" data-wa="size"><span class="disc" aria-hidden="true"><svg><use href="#i-wa"/></svg></span>Send your shop size</a>
+      </div>
+    </div>
+    <ol class="steps" data-reveal style="--i:1">
+      <li><h3>Share your size</h3><p>Send your shop’s length, width and a few photos on WhatsApp, or call us.</p></li>
+      <li><h3>Design and quote</h3><p>Choose glass, shelves, lighting and cooling. We send a written GST quotation.</p></li>
+      <li><h3>Fabrication</h3><p>Your order is built in our Deoria workshop, with progress photos along the way.</p></li>
+      <li><h3>Delivery and fitting</h3><p>We deliver to your shop and set everything up, ready to use.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== Categories by family ===== -->
+<section class="sec" id="categories" aria-labelledby="cats-title">
+  <div class="container">
+    <div class="head">
+      <h2 id="cats-title" data-reveal>All 22 product categories</h2>
+      <p class="lead" data-reveal style="--i:1">Tap any category to get sizes and prices on WhatsApp.</p>
+    </div>
+    <div class="cats">
+      <a class="cat" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20sweet%20display%20counters.%20Please%20share%20sizes%20and%20prices." target="_blank" rel="noopener" data-reveal style="--i:0"><span class="cat__n">01</span><span class="cat__name">Sweet display counters</span><span class="cat__fam">Display counters</span><span class="cat__wa" aria-hidden="true"><svg><use href="#i-wa"/></svg></span></a>
+      <a class="cat" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20bakery%20and%20cake%20counters.%20Please%20share%20sizes%20and%20prices." target="_blank" rel="noopener" data-reveal style="--i:1"><span class="cat__n">02</span><span class="cat__name">Bakery and cake counters</span><span class="cat__fam">Display counters</span><span class="cat__wa" aria-hidden="true"><svg><use href="#i-wa"/></svg></span></a>
+      <a class="cat" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20acrylic%20display%20counters.%20Please%20share%20sizes%20and%20prices." target="_blank" rel="noopener" data-reveal style="--i:2"><span class="cat__n">03</span><span class="cat__name">Acrylic display counters</span><span class="cat__fam">Display counters</span><span class="cat__wa" aria-hidden="true"><svg><use href="#i-wa"/></svg></span></a>
+      <a class="cat" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20general%20display%20counters.%20Please%20share%20sizes%20and%20prices." target="_blank" rel="noopener" data-reveal style="--i:3"><span class="cat__n">04</span><span class="cat__name">General display counters</span><span class="cat__fam">Display counters</span><span class="cat__wa" aria-hidden="true"><svg><use href="#i-wa"/></svg></span></a>
+      <a class="cat" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20ice-cream%20counters.%20Please%20share%20sizes%20and%20prices." target="_blank" rel="noopener" data-reveal style="--i:0"><span class="cat__n">05</span><span class="cat__name">Ice-cream counters</span><span class="cat__fam">Display counters</span><span class="cat__wa" aria-hidden="true"><svg><use href="#i-wa"/></svg></span></a>
+      <a class="cat" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20upright%20chillers.%20Please%20share%20sizes%20and%20prices." target="_blank" rel="noopener" data-reveal style="--i:1"><span class="cat__n">06</span><span class="cat__name">Upright chillers</span><span class="cat__fam">Refrigeration</span><span class="cat__wa" aria-hidden="true"><svg><use href="#i-wa"/></svg></span></a>
+      <a class="cat" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20deep%20freezers.%20Please%20share%20sizes%20and%20prices." target="_blank" rel="noopener" data-reveal style="--i:2"><span class="cat__n">07</span><span class="cat__name">Deep freezers</span><span class="cat__fam">Refrigeration</span><span class="cat__wa" aria-hidden="true"><svg><use href="#i-wa"/></svg></span></a>
+      <a class="cat" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20visi%20coolers.%20Please%20share%20sizes%20and%20prices." target="_blank" rel="noopener" data-reveal style="--i:3"><span class="cat__n">08</span><span class="cat__name">Visi coolers</span><span class="cat__fam">Refrigeration</span><span class="cat__wa" aria-hidden="true"><svg><use href="#i-wa"/></svg></span></a>
+      <a class="cat" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20gas%20cooking%20ranges.%20Please%20share%20sizes%20and%20prices." target="_blank" rel="noopener" data-reveal style="--i:0"><span class="cat__n">09</span><span class="cat__name">Gas cooking ranges</span><span class="cat__fam">Cooking</span><span class="cat__wa" aria-hidden="true"><svg><use href="#i-wa"/></svg></span></a>
+      <a class="cat" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20chinese%20wok%20ranges.%20Please%20share%20sizes%20and%20prices." target="_blank" rel="noopener" data-reveal style="--i:1"><span class="cat__n">10</span><span class="cat__name">Chinese wok ranges</span><span class="cat__fam">Cooking</span><span class="cat__wa" aria-hidden="true"><svg><use href="#i-wa"/></svg></span></a>
+      <a class="cat" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20tandoors.%20Please%20share%20sizes%20and%20prices." target="_blank" rel="noopener" data-reveal style="--i:2"><span class="cat__n">11</span><span class="cat__name">Tandoors</span><span class="cat__fam">Cooking</span><span class="cat__wa" aria-hidden="true"><svg><use href="#i-wa"/></svg></span></a>
+      <a class="cat" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20dosa%20and%20tawa%20plates.%20Please%20share%20sizes%20and%20prices." target="_blank" rel="noopener" data-reveal style="--i:3"><span class="cat__n">12</span><span class="cat__name">Dosa and tawa plates</span><span class="cat__fam">Cooking</span><span class="cat__wa" aria-hidden="true"><svg><use href="#i-wa"/></svg></span></a>
+      <a class="cat" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20bain-marie%20and%20hot%20cases.%20Please%20share%20sizes%20and%20prices." target="_blank" rel="noopener" data-reveal style="--i:0"><span class="cat__n">13</span><span class="cat__name">Bain-marie and hot cases</span><span class="cat__fam">Cooking</span><span class="cat__wa" aria-hidden="true"><svg><use href="#i-wa"/></svg></span></a>
+      <a class="cat" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20exhaust%20hoods.%20Please%20share%20sizes%20and%20prices." target="_blank" rel="noopener" data-reveal style="--i:1"><span class="cat__n">14</span><span class="cat__name">Exhaust hoods</span><span class="cat__fam">Cooking</span><span class="cat__wa" aria-hidden="true"><svg><use href="#i-wa"/></svg></span></a>
+      <a class="cat" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20deck%20ovens.%20Please%20share%20sizes%20and%20prices." target="_blank" rel="noopener" data-reveal style="--i:2"><span class="cat__n">15</span><span class="cat__name">Deck ovens</span><span class="cat__fam">Baking</span><span class="cat__wa" aria-hidden="true"><svg><use href="#i-wa"/></svg></span></a>
+      <a class="cat" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20rotary%20and%20convection%20ovens.%20Please%20share%20sizes%20and%20prices." target="_blank" rel="noopener" data-reveal style="--i:3"><span class="cat__n">16</span><span class="cat__name">Rotary and convection ovens</span><span class="cat__fam">Baking</span><span class="cat__wa" aria-hidden="true"><svg><use href="#i-wa"/></svg></span></a>
+      <a class="cat" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20pizza%20ovens.%20Please%20share%20sizes%20and%20prices." target="_blank" rel="noopener" data-reveal style="--i:0"><span class="cat__n">17</span><span class="cat__name">Pizza ovens</span><span class="cat__fam">Baking</span><span class="cat__wa" aria-hidden="true"><svg><use href="#i-wa"/></svg></span></a>
+      <a class="cat" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20chaat%20and%20street%20counters.%20Please%20share%20sizes%20and%20prices." target="_blank" rel="noopener" data-reveal style="--i:1"><span class="cat__n">18</span><span class="cat__name">Chaat and street counters</span><span class="cat__fam">Food carts</span><span class="cat__wa" aria-hidden="true"><svg><use href="#i-wa"/></svg></span></a>
+      <a class="cat" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20food%20carts%20and%20kiosks.%20Please%20share%20sizes%20and%20prices." target="_blank" rel="noopener" data-reveal style="--i:2"><span class="cat__n">19</span><span class="cat__name">Food carts and kiosks</span><span class="cat__fam">Food carts</span><span class="cat__wa" aria-hidden="true"><svg><use href="#i-wa"/></svg></span></a>
+      <a class="cat" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20work%20tables.%20Please%20share%20sizes%20and%20prices." target="_blank" rel="noopener" data-reveal style="--i:3"><span class="cat__n">20</span><span class="cat__name">Work tables</span><span class="cat__fam">Prep and storage</span><span class="cat__wa" aria-hidden="true"><svg><use href="#i-wa"/></svg></span></a>
+      <a class="cat" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20sinks%20and%20dishwash%20units.%20Please%20share%20sizes%20and%20prices." target="_blank" rel="noopener" data-reveal style="--i:0"><span class="cat__n">21</span><span class="cat__name">Sinks and dishwash units</span><span class="cat__fam">Prep and storage</span><span class="cat__wa" aria-hidden="true"><svg><use href="#i-wa"/></svg></span></a>
+      <a class="cat" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20am%20interested%20in%20storage%20racks.%20Please%20share%20sizes%20and%20prices." target="_blank" rel="noopener" data-reveal style="--i:1"><span class="cat__n">22</span><span class="cat__name">Storage racks</span><span class="cat__fam">Prep and storage</span><span class="cat__wa" aria-hidden="true"><svg><use href="#i-wa"/></svg></span></a>
+      <div class="cat cat--cta" data-reveal style="--i:2"><p class="cat__name">Not on the list? Send a photo of what you need and we will build it.</p><a class="btn btn--wa btn--sm" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20need%20something%20that%20is%20not%20on%20your%20list.%20I%20am%20sending%20a%20photo." target="_blank" rel="noopener"><span class="disc" aria-hidden="true"><svg><use href="#i-wa"/></svg></span>Send a photo</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Installations ===== -->
+<section class="sec sec--s" id="work" aria-labelledby="work-title">
+  <div class="container">
+    <div class="head">
+      <h2 id="work-title" data-reveal>Recent installations</h2>
+      <p class="lead" data-reveal style="--i:1">Counters, racks and ovens, fitted and working in shops.</p>
     </div>
     <div class="work">
-      <figure><div class="ph"><img src="img/i-sweetshop.jpg" alt="Sweet shop installation"></div><figcaption>Sweet shop — counters, racks and chillers<span>Gorakhpur · 24 ft counter run, fitted in 13 days</span></figcaption></figure>
-      <figure><div class="ph"><img src="img/i-bakery.jpg" alt="Bakery installation"></div><figcaption>Bakery — cake counter and deck oven<span>Deoria · supplied and installed</span></figcaption></figure>
+      <figure data-reveal><div data-slot="installation-1"><img src="img/i-sweetshop.jpg" width="1400" height="1046" alt="A sweet shop with long glass display counters full of mithai and steel racks behind" loading="lazy"></div><figcaption>A sweet shop: display counters, racks and chillers</figcaption></figure>
+      <figure data-reveal style="--i:1"><div data-slot="installation-2"><img src="img/i-bakery.jpg" width="1400" height="1046" alt="A bakery with a curved glass cake counter and a deck oven against the back wall" loading="lazy"></div><figcaption>A bakery: cake counter and deck oven</figcaption></figure>
     </div>
   </div>
 </section>
 
-<!-- BULK -->
-<div class="bulk">
-  <div class="wrap">
-    <div class="t">
-      <div class="label">06 · Dealers &amp; bulk orders</div>
-      <h2>Fitting out several outlets or supplying as a dealer?</h2>
-      <p>We work with distributors, hotel groups and project contractors. Send us your list and site details on WhatsApp for a combined quotation.</p>
-      <a class="btn wa" href="#" data-wa="bulk"><svg class="wa-ico"><use href="#wa"/></svg>Send bulk enquiry</a>
+<!-- ===== Questions ===== -->
+<section class="sec" id="questions" aria-labelledby="q-title">
+  <div class="container faq">
+    <div class="faq__head">
+      <h2 id="q-title" data-reveal>Questions before you order</h2>
+      <a class="btn btn--wa" data-reveal style="--i:1" href="https://wa.me/917942598560?text=Hello%20New%20Kanpur%20Refrigeration%2C%20I%20have%20a%20question." data-wa="ask"><span class="disc" aria-hidden="true"><svg><use href="#i-wa"/></svg></span>Ask on WhatsApp</a>
     </div>
-    <ul>
-      <li><b>Volume pricing</b><span>Better rates from 5 units, mixed across categories</span></li>
-      <li><b>Site measurement</b><span>Free within 150 km of Deoria for project orders</span></li>
-      <li><b>Billing</b><span>GST invoice and e-way bill on every order</span></li>
-      <li><b>Delivery area</b><span>Uttar Pradesh, Bihar, Jharkhand and nearby states</span></li>
-      <li><b>After-sales</b><span>Spares and service support for every model we make</span></li>
-    </ul>
-  </div>
-</div>
-
-<!-- REVIEWS -->
-<section id="reviews">
-  <div class="wrap">
-    <div class="sh">
-      <div class="t"><div class="label">07 · Reviews</div><h2>What our buyers say</h2></div>
-      <p>Rated 4.3 out of 5 by 18 verified buyers on IndiaMART.</p>
-    </div>
-    <div class="revs">
-      <div class="rev"><div class="stars">★★★★★</div><p>Two 8 ft sweet counters and a cake chiller, delivered and fitted in 13 days. Cooling is still perfect after a full summer.</p><small>Sweet shop owner, Gorakhpur</small></div>
-      <div class="rev"><div class="stars">★★★★★</div><p>They built the whole kitchen line for our second outlet from the same drawings. Same quality, better rate.</p><small>Restaurant owner, Patna</small></div>
-      <div class="rev"><div class="stars">★★★★☆</div><p>Clear quotation with GST, no surprises. The deck oven runs every day without a problem.</p><small>Bakery owner, Deoria</small></div>
+    <div class="qs" data-reveal style="--i:1">
+      <details open><summary>Can you build to my shop’s exact size?<span class="pm" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></summary><p>Yes. Every counter is made to measure. Send your shop’s length, width and a few photos on WhatsApp, or call us.</p></details>
+      <details><summary>Where do you deliver and install?<span class="pm" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></summary><p>Across Uttar Pradesh and Bihar. We deliver to your shop and set everything up, ready to use.</p></details>
+      <details><summary>Will I get a GST invoice?<span class="pm" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></summary><p>Yes. We are GST registered, and your quotation is written with GST before any work starts.</p></details>
+      <details><summary>How do I pay safely?<span class="pm" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></summary><p>Orders placed through our IndiaMART page are payment protected. Terms for direct orders are written in your quotation.</p></details>
     </div>
   </div>
 </section>
 
-<!-- CONTACT -->
-<div class="contact" id="contact">
-  <div class="wrap">
-    <div class="t">
-      <div class="label">08 · Contact</div>
-      <h2>Tell us what you need</h2>
-      <p class="muted">Fill this in and tap send — it opens WhatsApp with your message ready, so you can attach photos of your shop.</p>
-      <dl>
-        <dt>Phone</dt><dd>079425 98560</dd>
-        <dt>WhatsApp</dt><dd>079425 98560</dd>
-        <dt>Factory</dt><dd>Deoria, Uttar Pradesh</dd>
-        <dt>Hours</dt><dd>Monday – Saturday, 9 am – 8 pm</dd>
+<!-- ===== The request again ===== -->
+<section class="sec close" id="quote" aria-labelledby="quote-title">
+  <div class="container close__grid">
+    <div class="close__head">
+      <h2 id="quote-title" data-reveal>Get a quote for your shop</h2>
+      <p class="lead" data-reveal style="--i:1">Pick what you need and leave your number. We reply on WhatsApp or call you back.</p>
+      <ul class="ticks" data-reveal style="--i:2">
+        <li><span class="tk" aria-hidden="true"><svg><use href="#i-tick"/></svg></span>Made to your shop’s exact size</li>
+        <li><span class="tk" aria-hidden="true"><svg><use href="#i-tick"/></svg></span>Written GST quotation before work starts</li>
+        <li><span class="tk" aria-hidden="true"><svg><use href="#i-tick"/></svg></span>Delivery and fitting across UP and Bihar</li>
+        <li><span class="tk" aria-hidden="true"><svg><use href="#i-tick"/></svg></span>IndiaMART TrustSEAL verified supplier</li>
+      </ul>
+      <dl data-reveal style="--i:3">
+        <dt>Call</dt><dd><a class="link" href="tel:+917942598560">079425&nbsp;98560</a></dd>
+        <dt>WhatsApp</dt><dd><a class="link" href="https://wa.me/917942598560" data-wa="general">Message the factory</a></dd>
+        <dt>Workshop</dt><dd>Deoria, Uttar Pradesh</dd>
       </dl>
     </div>
-    <form class="form" id="enq">
-      <div class="f"><label for="eName">Your name</label><input id="eName" placeholder="Full name"></div>
-      <div class="f"><label for="eCity">City</label><input id="eCity" placeholder="e.g. Gorakhpur"></div>
-      <div class="f full"><label for="eBiz">Type of business</label><select id="eBiz"><option>Sweet shop</option><option>Bakery / cake shop</option><option>Restaurant / hotel</option><option>Food stall / cart</option><option>Dealer / contractor</option><option>Other</option></select></div>
-      <div class="f full"><label for="eNeed">What do you need?</label><textarea id="eNeed" placeholder="e.g. 2 sweet counters, 6 ft each, chilled. Shop size 20 × 12 ft."></textarea></div>
-      <div class="note"><span>We reply on WhatsApp during working hours.</span><button class="btn wa" type="submit"><svg class="wa-ico"><use href="#wa"/></svg>Send on WhatsApp</button></div>
+    <form class="req" data-enq data-endpoint="" action="https://wa.me/917942598560" method="get" target="_blank" novalidate data-reveal style="--i:1">
+      <input type="hidden" name="text" value="Hello New Kanpur Refrigeration, I would like a quote.">
+      <div class="req__row">
+        <div class="fld">
+          <label for="cReq">What do you need?</label>
+          <div class="ctl"><select id="cReq" name="req" required>
+            <option value="" selected disabled>Choose a product</option>
+            <option>Sweet display counter</option><option>Bakery or cake counter</option><option>Acrylic display counter</option>
+            <option>Commercial gas range</option><option>Baking oven</option><option>Chiller or freezer</option>
+            <option>Food cart or stall counter</option><option>Sink or work table</option><option>A complete shop fit-out</option><option>Something else</option>
+          </select><svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></div>
+        </div>
+        <div class="fld">
+          <label for="cPhone">Mobile number</label>
+          <div class="ctl"><span class="pre" aria-hidden="true">+91</span><input id="cPhone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="11" placeholder="98765 43210" aria-describedby="cHelp"><span class="ok" aria-hidden="true"><svg><use href="#i-tick"/></svg></span></div>
+        </div>
+      </div>
+      <div class="req__acts">
+        <button class="btn btn--primary" type="submit" data-act="callback">Request a call back</button>
+        <button class="btn btn--wa" type="submit" data-act="wa"><span class="disc" aria-hidden="true"><svg><use href="#i-wa"/></svg></span>WhatsApp us</button>
+      </div>
+      <p class="req__help" id="cHelp" aria-live="polite"></p>
     </form>
   </div>
-</div>
+</section>
+</main>
 
-<footer>
-  <div class="wrap"><span>© 2026 New Kanpur Refrigeration, Deoria, Uttar Pradesh</span><span>Prices shown are indicative and exclude GST</span></div>
+<footer class="foot">
+  <div class="container">
+    <p class="foot__word">New Kanpur<br>Refrigeration</p>
+    <nav class="foot__links" aria-label="Footer">
+      <a href="#range">Products</a><a href="#process">How we work</a><a href="#categories">Categories</a><a href="#work">Installations</a><a href="#questions">Questions</a><a href="https://wa.me/917942598560" data-wa="general">WhatsApp</a><a href="tel:+917942598560">Call the factory</a>
+    </nav>
+    <p class="foot__legal">© 2026 New Kanpur Refrigeration, Deoria, Uttar Pradesh. Prices are starting prices and exclude GST.</p>
+  </div>
 </footer>
 
 <div class="mbar">
-  <a class="btn" href="tel:+917942598560">Call</a>
-  <a class="btn wa" href="#" data-wa="general"><svg class="wa-ico"><use href="#wa"/></svg>WhatsApp</a>
+  <a class="btn btn--line" href="tel:+917942598560">Call</a>
+  <a class="btn btn--wa" href="https://wa.me/917942598560" data-wa="general"><span class="disc" aria-hidden="true"><svg><use href="#i-wa"/></svg></span>WhatsApp</a>
 </div>
 
-<!-- PRODUCT SHEET -->
+<!-- ===== Product sheet ===== -->
 <div class="scrim" id="scrim"></div>
-<aside class="sheet" id="sheet" aria-hidden="true" role="dialog" aria-label="Product details">
-  <div class="gal"><span class="crumb" id="sCrumb"></span><img id="sImg" alt=""></div>
-  <div class="pane">
-    <button class="x" id="sClose" aria-label="Close"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M1 1l12 12M13 1L1 13" stroke="#121212" stroke-width="1.6"/></svg></button>
-    <div class="code" id="sCode"></div>
+<aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sName" hidden>
+  <div class="sheet__gal"><img id="sImg" src="img/p-sweet.jpg" width="1400" height="1400" alt=""></div>
+  <div class="sheet__pane">
+    <button class="sheet__x" id="sClose" type="button" aria-label="Close"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+    <span class="code" id="sCode"></span>
     <h2 id="sName"></h2>
-    <p class="desc" id="sDesc"></p>
-    <div class="pr"><b id="sPrice"></b><small id="sUnit"></small></div>
+    <p class="sheet__desc" id="sDesc"></p>
+    <p class="sheet__price" id="sPrice"></p>
     <div id="sOpts"></div>
-    <table class="spec" id="sSpec"></table>
-    <div class="msg"><b>Your WhatsApp message</b><span id="sMsg"></span></div>
-    <div class="next">
-      <div><span>1</span>WhatsApp opens with this message — add shop photos if you like, then send.</div>
-      <div><span>2</span>We reply with photos, a drawing and the price, usually within a few hours.</div>
-      <div><span>3</span>Confirm the order with an advance; delivery in 10–21 days.</div>
-    </div>
-    <div class="foot">
-      <label class="city">Your city <input id="sCity" placeholder="optional, helps us quote delivery"></label>
-      <a class="btn wa block" id="sWa" href="#" target="_blank" rel="noopener"><svg class="wa-ico"><use href="#wa"/></svg>Get details on WhatsApp</a>
-      <a class="btn" href="tel:+917942598560">Call</a>
+    <dl class="facts" id="sFacts"></dl>
+    <div class="msg"><b>The message we send on WhatsApp</b><span id="sMsg"></span></div>
+    <div class="sheet__foot">
+      <div class="ctl"><span class="pre">City</span><input id="sCity" type="text" autocomplete="address-level2" placeholder="Optional, helps us price delivery" aria-label="Your city"></div>
+      <a class="btn btn--wa" id="sWa" href="https://wa.me/917942598560" target="_blank" rel="noopener"><span class="disc" aria-hidden="true"><svg><use href="#i-wa"/></svg></span>Send on WhatsApp</a>
+      <a class="btn btn--line" href="tel:+917942598560">Call</a>
     </div>
   </div>
 </aside>
 
 <script>
-const WA='917942598560';
-const P=[
- {code:'NKR-DC-301',cat:'display',crumb:'Display counters',name:'Three-shelf sweet display counter',img:'p-sweet',price:'₹9,000',unit:'per running ft, ex-GST',
-  desc:'Chilled glass counter for mithai with three toughened-glass shelves and warm LED lighting on every shelf.',
-  opts:[['Length',['4 ft','5 ft','6 ft','8 ft','10 ft'],2],['Body finish',['SS 304 matt','Gold PVD','Black powder-coat'],0],['Cooling',['Chilled 2–8 °C','Ambient'],0]],
-  spec:[['Shelves','3 × 8 mm toughened glass'],['Lighting','Warm LED, every shelf'],['Compressor','Emerson / Kirloskar'],['Body','SS 304, 18 gauge'],['Delivery','12–14 days'],['Warranty','1 year']]},
- {code:'NKR-BC-210',cat:'display',crumb:'Display counters',name:'Curved-glass cake display counter',img:'p-bakery',price:'₹8,000',unit:'per running ft, ex-GST',
-  desc:'Refrigerated pastry and cake counter with curved front glass and anti-fog heating.',
-  opts:[['Length',['4 ft','5 ft','6 ft'],1],['Front glass',['Curved','Straight'],0],['Shelves',['2','3'],0]],
-  spec:[['Temperature','2–8 °C'],['Glass','Curved toughened, anti-fog'],['Base','SS 304 with front grille'],['Delivery','10–12 days'],['Warranty','1 year']]},
- {code:'NKR-GR-3B',cat:'cooking',crumb:'Cooking',name:'Three-burner commercial gas range',img:'p-range',price:'₹28,000',unit:'ex-GST',
-  desc:'Heavy-duty range for restaurant and hotel kitchens, with cast-iron pan supports and a bottom shelf.',
-  opts:[['Burners',['2','3','4'],1],['Burner type',['Cast iron','Brass'],0],['Bottom shelf',['Yes','No'],0]],
-  spec:[['Body','SS 304, 16 gauge'],['Pan support','Cast iron'],['Fuel','LPG or PNG'],['Size (3 burner)','1800 × 750 × 850 mm'],['Delivery','7 days'],['Warranty','1 year']]},
- {code:'NKR-OV-DD2',cat:'baking',crumb:'Baking',name:'Double-deck baking oven',img:'p-oven',price:'₹50,000',unit:'ex-GST',
-  desc:'Two independently controlled decks for bread, cakes and pizza, with stone base and viewing glass.',
-  opts:[['Fuel',['Gas','Electric'],0],['Trays per deck',['2','3'],0]],
-  spec:[['Decks','2, separate controls'],['Temperature','Up to 350 °C'],['Base','Baking stone'],['Body','SS front, insulated'],['Delivery','14–18 days'],['Warranty','1 year']]},
- {code:'NKR-FC-120',cat:'carts',crumb:'Food carts',name:'Chaat & street-food counter',img:'p-chaat',price:'₹38,000',unit:'ex-GST',
-  desc:'Stainless steel counter with glass sneeze guard, steel containers and storage below. Wheels optional.',
-  opts:[['Length',['4 ft','5 ft','6 ft'],1],['Wheels',['With wheels','Fixed'],0],['Canopy',['No','Yes'],0]],
-  spec:[['Top','SS 304 with containers'],['Guard','Toughened glass'],['Storage','Lockable shutters'],['Delivery','8–10 days'],['Warranty','1 year']]},
- {code:'NKR-KA-150',cat:'display',crumb:'Display counters',name:'Korean acrylic display counter',img:'p-korean',price:'₹11,000',unit:'per running ft, ex-GST',
-  desc:'Premium counter in Corian-finish acrylic with curved glass and backlit base, for modern sweet shops.',
-  opts:[['Length',['4 ft','6 ft','8 ft'],1],['Colour',['White','Black','Wood finish'],0],['Cooling',['Chilled','Ambient'],0]],
-  spec:[['Body','Acrylic solid surface'],['Glass','Curved toughened'],['Lighting','Warm LED + base light'],['Delivery','16–21 days'],['Warranty','1 year']]},
- {code:'NKR-RC-2D',cat:'cold',crumb:'Refrigeration',name:'Two-door upright chiller',img:'p-chiller',price:'₹62,000',unit:'ex-GST',
-  desc:'Glass-door vertical chiller for drinks, dairy and sweets, with adjustable shelves.',
-  opts:[['Doors',['2','3','4'],0],['Temperature',['Chiller 2–8 °C','Freezer −18 °C'],0]],
-  spec:[['Capacity (2 door)','1000 litres'],['Shelves','8, adjustable'],['Body','SS 304 outside'],['Delivery','10 days'],['Warranty','1 year, compressor 3 years']]},
- {code:'NKR-WT-DS',cat:'prep',crumb:'Prep & washing',name:'Double-bowl sink unit',img:'p-table',price:'₹18,000',unit:'ex-GST',
-  desc:'Commercial sink unit with two deep bowls, backsplash and undershelf on adjustable legs.',
-  opts:[['Length',['4 ft','5 ft','6 ft'],1],['Bowls',['1','2','3'],1]],
-  spec:[['Body','SS 304, 16 gauge'],['Bowl depth','300 mm'],['Legs','Pipe legs, adjustable feet'],['Delivery','7 days'],['Warranty','1 year']]}
-];
-const byCode=Object.fromEntries(P.map(p=>[p.code,p]));
-const waIcon='<svg class="wa-ico"><use href="#wa"/></svg>';
+/* ---------- config ---------- */
+const WA = '917942598560';        // WhatsApp number: country code, no +
+const CALLBACK_ENDPOINT = '';     // a form service URL (Formspree, Google Apps Script). Empty: call-back requests go through WhatsApp.
 
-/* cards */
-document.getElementById('grid').innerHTML=P.map(p=>`
-<article class="card" data-cat="${p.cat}" data-open="${p.code}">
-  <div class="ph"><img src="img/${p.img}.jpg" alt="${p.name}"></div>
-  <div class="code">${p.code}</div>
-  <h3>${p.name}</h3>
-  <div class="sizes">${p.opts[0][0]}: ${p.opts[0][1].join(' / ')}</div>
-  <div class="price"><b>From ${p.price}</b> <small>${p.unit.replace(', ex-GST','')}</small></div>
-  <div class="acts"><button class="btn" data-open="${p.code}">View details</button><a class="btn wa" href="#" data-wa-code="${p.code}" aria-label="Ask about ${p.name} on WhatsApp">${waIcon}</a></div>
-</article>`).join('');
+/* ---------- products (sizes and options are placeholders for the owner to confirm) ---------- */
+const COMMON = [['Made to size', 'Yes'], ['Delivery and fitting', 'Across Uttar Pradesh and Bihar'], ['Invoice', 'GST invoice with every order']];
+const P = {
+  'NKR-DC-301': { img: 'p-sweet', name: 'Three-shelf sweet counter', price: '₹9,000', unit: 'per running foot, excluding GST', desc: 'Shelves in 8 mm glass with LED lighting, for mithai shops.', opts: [['Length', ['4 ft', '6 ft', '8 ft', '10 ft'], 1], ['Cooling', ['Chilled', 'Ambient'], 0]], facts: [['Glass', '8 mm'], ['Lighting', 'LED']] },
+  'NKR-BC-210': { img: 'p-bakery', name: 'Curved-glass cake counter', price: '₹8,000', unit: 'per running foot, excluding GST', desc: 'Chilled cake and pastry counter for bakeries and cake shops.', opts: [['Length', ['4 ft', '5 ft', '6 ft'], 1], ['Front glass', ['Curved', 'Straight'], 0]], facts: [] },
+  'NKR-KA-150': { img: 'p-korean', name: 'Acrylic display counter', price: '', unit: '', desc: 'Acrylic counter for sweet shops, chilled or ambient.', opts: [['Length', ['4 ft', '6 ft', '8 ft'], 1], ['Cooling', ['Chilled', 'Ambient'], 0]], facts: [] },
+  'NKR-RC-2D':  { img: 'p-chiller', name: 'Two-door upright chiller', price: '', unit: '', desc: 'Upright glass-door chiller for sweets, dairy and drinks.', opts: [['Doors', ['2', '3', '4'], 0]], facts: [] },
+  'NKR-GR-3B':  { img: 'p-range', name: 'Three-burner gas range', price: '₹8,000', unit: 'excluding GST', desc: 'Stainless steel range for hotels and dhabas.', opts: [['Burners', ['2', '3', '4'], 1]], facts: [['Body', 'Stainless steel']] },
+  'NKR-OV-DD2': { img: 'p-oven', name: 'Double deck oven', price: '₹50,000', unit: 'excluding GST', desc: 'Double deck oven for bakeries and pizzas.', opts: [['Fuel', ['Gas', 'Electric'], 0]], facts: [] },
+  'NKR-FC-120': { img: 'p-chaat', name: 'Chaat and street food counter', price: '₹8,000', unit: 'excluding GST', desc: 'Counter for chaat, dosa, pav bhaji and shawarma stalls.', opts: [['Length', ['4 ft', '5 ft', '6 ft'], 1], ['Wheels', ['With wheels', 'Fixed'], 0]], facts: [] },
+  'NKR-WT-DS':  { img: 'p-table', name: 'Double-bowl sink unit', price: '', unit: '', desc: 'Stainless steel sink unit for commercial kitchens.', opts: [['Length', ['4 ft', '5 ft', '6 ft'], 1], ['Bowls', ['1', '2', '3'], 1]], facts: [['Body', 'Stainless steel']] }
+};
 
-/* tabs */
-function filterCat(c){
-  document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.c===c));
-  document.querySelectorAll('.card').forEach(el=>el.hidden=!(c==='all'||el.dataset.cat===c));
-}
-document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)filterCat(b.dataset.c)});
-document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',()=>filterCat(a.dataset.go)));
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const HELLO = 'Hello New Kanpur Refrigeration,\n';
+const waUrl = (t) => 'https://wa.me/' + WA + '?text=' + encodeURIComponent(t);
+const openWa = (t) => window.open(waUrl(t), '_blank', 'noopener');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-/* categories */
-const C=['Sweet display counters',31,'Bakery & cake counters',24,'Korean acrylic counters',17,'Display counters (general)',44,'Chaat & street-food counters',22,'Food carts & kiosks',24,'Gas cooking ranges',28,'Chinese wok ranges',16,'Tandoors',9,'Dosa & tawa plates',11,'Deck ovens',14,'Rotary & convection ovens',9,'Pizza ovens',6,'Upright chillers',19,'Deep freezers',21,'Visi coolers',17,'Ice-cream counters',12,'Work tables',23,'Sinks & dishwash units',18,'Exhaust hoods',15,'Storage racks',20,'Bain-marie & hot cases',16];
-let ch='';for(let i=0;i<C.length;i+=2)ch+=`<a href="#" data-wa-cat="${C[i]}">${C[i]}<span>${C[i+1]} models</span></a>`;
-document.getElementById('cats').innerHTML=ch;
-
-/* WhatsApp helpers */
-const openWa=t=>window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank','noopener');
-const GEN='Hello New Kanpur Refrigeration,\nI would like to know more about your products. Please share your catalogue and prices.';
-document.addEventListener('click',e=>{
-  const g=e.target.closest('[data-wa]'); if(g){e.preventDefault();openWa(g.dataset.wa==='bulk'?'Hello New Kanpur Refrigeration,\nI have a bulk / dealer requirement. I will share the list and site details here.':GEN);return}
-  const c=e.target.closest('[data-wa-cat]'); if(c){e.preventDefault();openWa(`Hello New Kanpur Refrigeration,\nI am interested in: ${c.dataset.waCat}.\nPlease share models, sizes and prices.`);return}
-  const q=e.target.closest('[data-wa-code]'); if(q){e.preventDefault();e.stopPropagation();openWa(msgFor(byCode[q.dataset.waCode],defaults(byCode[q.dataset.waCode]),''));return}
-  const o=e.target.closest('[data-open]'); if(o){e.preventDefault();openSheet(o.dataset.open)}
+/* ---------- filter the range ---------- */
+$('#chips').addEventListener('click', (e) => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  $$('.chip').forEach((c) => c.setAttribute('aria-pressed', String(c === b)));
+  $$('.pcard').forEach((card) => { card.hidden = !(b.dataset.c === 'all' || card.dataset.cat === b.dataset.c); });
 });
 
-/* product sheet */
-let cur=null,sel=[];
-const defaults=p=>p.opts.map(o=>o[1][o[2]]);
-function msgFor(p,s,city){
-  return `Hello New Kanpur Refrigeration,\nI am interested in this product:\n• ${p.name} (${p.code})\n`+p.opts.map((o,i)=>`• ${o[0]}: ${s[i]}`).join('\n')+(city?`\n• Delivery city: ${city}`:'')+`\nPlease share the price, photos and delivery time.`;
-}
-function renderSheet(){
-  const p=cur;
-  document.getElementById('sOpts').innerHTML=p.opts.map((o,i)=>`<div class="opt"><h5>${o[0]}: <b>${sel[i]}</b></h5><div class="seg">${o[1].map(v=>`<button data-i="${i}" class="${v===sel[i]?'on':''}">${v}</button>`).join('')}</div></div>`).join('');
-  const m=msgFor(p,sel,document.getElementById('sCity').value.trim());
-  document.getElementById('sMsg').textContent=m;
-  document.getElementById('sWa').href='https://wa.me/'+WA+'?text='+encodeURIComponent(m);
-}
-function openSheet(code){
-  cur=byCode[code]; if(!cur)return; sel=defaults(cur);
-  sImg.src='img/'+cur.img+'.jpg'; sImg.alt=cur.name;
-  sImg.onload=()=>{ // blend the panel into the photo's own backdrop (top and bottom edge colours)
-    try{const c=document.createElement('canvas');c.width=c.height=40;const x=c.getContext('2d');x.drawImage(sImg,0,0,40,40);
-      const px=(y)=>{const d=x.getImageData(0,y,40,1).data;let r=0,g=0,b=0;for(let i=0;i<4;i++){r+=d[i*4];g+=d[i*4+1];b+=d[i*4+2]}return `rgb(${r/4|0},${g/4|0},${b/4|0})`};
-      sImg.parentNode.style.background=`linear-gradient(${px(0)},${px(39)})`;}catch(e){}
-  };
-  sCrumb.textContent='Products / '+cur.crumb; sCode.textContent=cur.code; sName.textContent=cur.name; sDesc.textContent=cur.desc;
-  sPrice.textContent='From '+cur.price; sUnit.textContent=cur.unit;
-  sSpec.innerHTML=cur.spec.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('');
-  renderSheet();
-  document.body.classList.add('open'); sheet.setAttribute('aria-hidden','false');
-  history.replaceState(null,'','#product='+code);
-  sClose.focus();
-}
-function closeSheet(){document.body.classList.remove('open');sheet.setAttribute('aria-hidden','true');history.replaceState(null,'',location.pathname)}
-sOpts.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sel[b.dataset.i]=b.textContent;renderSheet()});
-sCity.addEventListener('input',renderSheet);
-sClose.addEventListener('click',closeSheet); scrim.addEventListener('click',closeSheet);
-addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
-const h=location.hash.match(/product=([\w-]+)/); if(h)openSheet(h[1]);
+/* ---------- the hero hotspot: tap or keyboard toggles, Escape closes ---------- */
+const spot = $('#spot'), spotBtn = $('.spot__btn', spot);
+spotBtn.addEventListener('click', () => { const open = !spot.classList.contains('is-open'); spot.classList.toggle('is-open', open); spotBtn.setAttribute('aria-expanded', String(open)); });
+document.addEventListener('click', (e) => { if (!spot.contains(e.target) && spot.classList.contains('is-open')) { spot.classList.remove('is-open'); spotBtn.setAttribute('aria-expanded', 'false'); } });
+$('.hero__product').addEventListener('click', () => openSheet('NKR-DC-301'));
 
-/* contact form -> WhatsApp */
-enq.addEventListener('submit',e=>{e.preventDefault();
-  const t=`Hello New Kanpur Refrigeration,\nName: ${eName.value||'-'}\nCity: ${eCity.value||'-'}\nBusiness: ${eBiz.value}\nRequirement: ${eNeed.value||'-'}`;
-  openWa(t);
+/* ---------- enquiry forms: validate, then open WhatsApp with the details ---------- */
+const digits = (v) => v.replace(/\D/g, '').replace(/^91(?=\d{10}$)/, '').slice(0, 10);
+const validPhone = (d) => /^[6-9]\d{9}$/.test(d);
+$$('[data-enq]').forEach((form) => {
+  const req = $('select', form), ph = $('input[type=tel]', form), help = $('.req__help', form);
+  const say = (t, kind) => { help.textContent = t; help.className = 'req__help' + (kind ? ' is-' + kind : ''); };
+  const mark = (el, bad) => { el.closest('.fld').classList.toggle('has-err', bad); el.setAttribute('aria-invalid', String(bad)); };
+  ph.addEventListener('input', () => { const d = digits(ph.value); ph.value = d.length > 5 ? d.slice(0, 5) + ' ' + d.slice(5) : d; ph.closest('.ctl').classList.toggle('is-valid', validPhone(d)); mark(ph, false); });
+  req.addEventListener('change', () => mark(req, false));
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const act = e.submitter?.dataset.act || 'wa', d = digits(ph.value);
+    const badReq = !req.value, badPh = act === 'callback' ? !validPhone(d) : (d.length > 0 && !validPhone(d));
+    mark(req, badReq); mark(ph, badPh);
+    if (badReq || badPh) { say(badReq ? 'Choose what you need first.' : 'Enter a 10-digit mobile number, for example 98765 43210.', 'err'); (badReq ? req : ph).focus(); return; }
+    const phone = d ? '+91 ' + d.slice(0, 5) + ' ' + d.slice(5) : '';
+    if (act === 'callback' && form.dataset.endpoint) {
+      const btn = e.submitter; btn.setAttribute('aria-busy', 'true');
+      try { const r = await fetch(form.dataset.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ requirement: req.value, phone }) });
+        say(r.ok ? 'Request received. We will call ' + phone + ' during working hours.' : 'That did not go through. Try again, or use WhatsApp.', r.ok ? 'ok' : 'err');
+      } catch (_) { say('That did not go through. Try again, or use WhatsApp.', 'err'); }
+      btn.removeAttribute('aria-busy'); return;
+    }
+    openWa(act === 'callback' ? `${HELLO}Please call me back.\nI need: ${req.value}\nMy number: ${phone}` : `${HELLO}I need: ${req.value}.` + (phone ? `\nMy number: ${phone}` : '') + '\nPlease share options and the price.');
+    say(act === 'callback' ? 'WhatsApp is open with your request. Press send and we will call you back.' : 'WhatsApp is open with your request. Add photos of your shop and press send.', 'ok');
+  });
 });
+function enquire(code) {
+  const map = { 'NKR-DC-301': 'Sweet display counter', 'NKR-BC-210': 'Bakery or cake counter', 'NKR-KA-150': 'Acrylic display counter', 'NKR-RC-2D': 'Chiller or freezer', 'NKR-GR-3B': 'Commercial gas range', 'NKR-OV-DD2': 'Baking oven', 'NKR-FC-120': 'Food cart or stall counter', 'NKR-WT-DS': 'Sink or work table' };
+  const f = $('#heroForm'); $('select', f).value = map[code]; $('select', f).dispatchEvent(new Event('change'));
+  f.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' }); setTimeout(() => $('input[type=tel]', f).focus({ preventScroll: true }), reduce ? 0 : 400);
+}
+
+/* ---------- product sheet ---------- */
+const sheet = $('#sheet'), scrim = $('#scrim'), main = $('#main'), site = $('#site');
+let cur = null, sel = [], lastFocus = null, closeTimer = null, isOpen = false;
+const msgFor = (code, p, s, city) => `${HELLO}I am interested in this product:\n${p.name} (${code})\n` + p.opts.map((o, i) => `${o[0]}: ${s[i]}`).join('\n') + (city ? `\nDelivery city: ${city}` : '') + '\nPlease share the price, photos and delivery time.';
+function render() {
+  const p = P[cur];
+  $('#sOpts').innerHTML = p.opts.map((o, i) => `<fieldset class="opt"><legend>${o[0]}: <b>${sel[i]}</b></legend><div class="cells">${o[1].map((v, j) => `<input type="radio" name="o${i}" id="o${i}-${j}" value="${v}" ${v === sel[i] ? 'checked' : ''}><label for="o${i}-${j}">${v}</label>`).join('')}</div></fieldset>`).join('');
+  const m = msgFor(cur, p, sel, $('#sCity').value.trim()); $('#sMsg').textContent = m; $('#sWa').href = waUrl(m);
+}
+function openSheet(code) {
+  const p = P[code]; if (!p) return; cur = code; sel = p.opts.map((o) => o[1][o[2]]); lastFocus = document.activeElement;
+  clearTimeout(closeTimer);
+  $('#sImg').src = 'img/' + p.img + '.jpg'; $('#sImg').alt = p.name;
+  $('#sCode').textContent = code; $('#sName').textContent = p.name; $('#sDesc').textContent = p.desc;
+  $('#sPrice').innerHTML = p.price ? `From ${p.price} <small>${p.unit}</small>` : 'Price on request <small>sent with your quotation</small>';
+  $('#sFacts').innerHTML = [...p.facts, ...COMMON].map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('');
+  render();
+  sheet.hidden = false; void sheet.offsetWidth; // commit the closed position so the slide-in transition runs
+  document.body.classList.add('is-open'); isOpen = true;
+  main.inert = true; site.inert = true; history.replaceState(null, '', '#product=' + code);
+  $('#sClose').focus({ preventScroll: true });
+}
+function closeSheet() {
+  if (!isOpen) return; isOpen = false;
+  document.body.classList.remove('is-open'); main.inert = false; site.inert = false;
+  closeTimer = setTimeout(() => { sheet.hidden = true; }, 300);
+  history.replaceState(null, '', location.pathname); lastFocus?.focus?.();
+}
+$('#sOpts').addEventListener('change', (e) => { const m = e.target.name.match(/^o(\d+)$/); if (!m) return; sel[+m[1]] = e.target.value; render(); });
+$('#sCity').addEventListener('input', render);
+$('#sClose').addEventListener('click', closeSheet); scrim.addEventListener('click', closeSheet);
+addEventListener('keydown', (e) => { if (e.key !== 'Escape') return; if (isOpen) closeSheet(); else if (spot.classList.contains('is-open')) { spot.classList.remove('is-open'); spotBtn.setAttribute('aria-expanded', 'false'); spotBtn.focus(); } });
+document.addEventListener('click', (e) => { const o = e.target.closest('[data-open]'); if (!o) return; e.preventDefault(); if (o.closest('.spot')) { spot.classList.remove('is-open'); spotBtn.setAttribute('aria-expanded', 'false'); } openSheet(o.dataset.open); });
+const hm = location.hash.match(/product=([\w-]+)/); if (hm) openSheet(hm[1]);
+
+/* ---------- header shadow once the page moves ---------- */
+addEventListener('scroll', () => site.classList.toggle('is-scrolled', scrollY > 24), { passive: true });
+
+/* ---------- the phone bar steps aside while a request form is on screen ---------- */
+const mbar = $('.mbar'), formsSeen = new Set();
+const formIo = new IntersectionObserver((es) => { es.forEach((en) => (en.isIntersecting ? formsSeen.add(en.target) : formsSeen.delete(en.target))); mbar.classList.toggle('is-away', formsSeen.size > 0); }, { threshold: 0.2 });
+$$('[data-enq]').forEach((f) => formIo.observe(f));
+
+/* ---------- one reveal ---------- */
+const io = new IntersectionObserver((es) => es.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); } }), { rootMargin: '0px 0px -8% 0px' });
+$$('[data-reveal]').forEach((el) => io.observe(el));
 </script>
 </body>
 </html>
